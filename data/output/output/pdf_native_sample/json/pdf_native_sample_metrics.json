@@ -1,0 +1,385 @@
+{
+  "doc_stem": "pdf_native_sample",
+  "pdf_type": "native",
+  "input_pdf": "P:\\Granite Docling v2\\data\\input\\native\\pdf_native_sample.pdf",
+  "inspection": {
+    "file_path": "P:\\Granite Docling v2\\data\\input\\native\\pdf_native_sample.pdf",
+    "num_pages": 3,
+    "total_embedded_chars": 2404,
+    "classification": "native",
+    "pages": [
+      {
+        "page_no": 1,
+        "width_pt": 595.28,
+        "height_pt": 841.89,
+        "embedded_char_count": 1193,
+        "embedded_text_preview": "Bengaluru Urban Mobility: A Sample Data Report Native PDF sample containing selectable text, embedded images, tables, charts and a process diagram 1. Executive Summary This report presents a fictional",
+        "object_count": 43
+      },
+      {
+        "page_no": 2,
+        "width_pt": 595.28,
+        "height_pt": 841.89,
+        "embedded_char_count": 92,
+        "embedded_text_preview": "Month Ridership (thousand passengers) Change from previous month May 63 +8.6% June 71 +12.7%",
+        "object_count": 22
+      },
+      {
+        "page_no": 3,
+        "width_pt": 595.28,
+        "height_pt": 841.89,
+        "embedded_char_count": 1119,
+        "embedded_text_preview": "4. Estimated Travel Mode Share The pie chart illustrates a hypothetical distribution of daily travel modes. Bus and metro together account for 70% of the sample distribution. Figure 3. Estimated trave",
+        "object_count": 37
+      }
+    ]
+  },
+  "status": "success",
+  "errors": [],
+  "model_name": "Granite-Docling-v2-500M",
+  "model_repo_id": "ibm-granite/granite-docling-v2-500m",
+  "model_preset": "granite_docling_v2_500m",
+  "response_format": "doclang",
+  "converter_init_time_sec": 27.577,
+  "conversion_time_sec": 443.12,
+  "total_vlm_generation_time_sec": 436.115,
+  "baseline_rss_mb": 1649.48,
+  "peak_rss_mb": 2521.53,
+  "delta_rss_mb": 872.05,
+  "end_rss_mb": 1841.81,
+  "num_pages": 3,
+  "total_tokens_generated": 731,
+  "tokens_per_second": 1.68,
+  "page_metrics": [
+    {
+      "page_no": 1,
+      "width_pt": 595.28,
+      "height_pt": 841.89,
+      "vlm_generation_time_sec": 145.372,
+      "num_tokens": 399,
+      "stop_reason": "unspecified",
+      "raw_doclang_chars": 3549,
+      "has_doclang_root": true,
+      "raw_doclang_path": "P:\\Granite Docling v2\\data\\output\\native\\pdf_native_sample\\raw_doclang\\page_001.doclang.xml"
+    },
+    {
+      "page_no": 2,
+      "width_pt": 595.28,
+      "height_pt": 841.89,
+      "vlm_generation_time_sec": 145.372,
+      "num_tokens": 47,
+      "stop_reason": "unspecified",
+      "raw_doclang_chars": 285,
+      "has_doclang_root": true,
+      "raw_doclang_path": "P:\\Granite Docling v2\\data\\output\\native\\pdf_native_sample\\raw_doclang\\page_002.doclang.xml"
+    },
+    {
+      "page_no": 3,
+      "width_pt": 595.28,
+      "height_pt": 841.89,
+      "vlm_generation_time_sec": 145.372,
+      "num_tokens": 285,
+      "stop_reason": "unspecified",
+      "raw_doclang_chars": 2397,
+      "has_doclang_root": true,
+      "raw_doclang_path": "P:\\Granite Docling v2\\data\\output\\native\\pdf_native_sample\\raw_doclang\\page_003.doclang.xml"
+    }
+  ],
+  "element_counts": {
+    "total_items": 30,
+    "texts": 24,
+    "tables": 3,
+    "pictures": 3,
+    "groups": 0,
+    "key_value_items": 0,
+    "form_items": 0,
+    "label_caption": 1,
+    "label_picture": 3,
+    "label_section_header": 7,
+    "label_table": 3,
+    "label_text": 16
+  },
+  "output_paths": {
+    "raw_doclang_dir": "P:\\Granite Docling v2\\data\\output\\native\\pdf_native_sample\\raw_doclang",
+    "combined_raw_doclang": "P:\\Granite Docling v2\\data\\output\\native\\pdf_native_sample\\raw_doclang\\combined_raw_doclang.txt",
+    "assembled_doclang": "P:\\Granite Docling v2\\data\\output\\native\\pdf_native_sample\\raw_doclang\\document_assembled.doclang.xml",
+    "markdown": "P:\\Granite Docling v2\\data\\output\\native\\pdf_native_sample\\markdown\\pdf_native_sample.md",
+    "markdown_with_images": "P:\\Granite Docling v2\\data\\output\\native\\pdf_native_sample\\markdown\\pdf_native_sample_with_images.md",
+    "json": "P:\\Granite Docling v2\\data\\output\\native\\pdf_native_sample\\json\\pdf_native_sample.json",
+    "images_dir": "P:\\Granite Docling v2\\data\\output\\native\\pdf_native_sample\\images",
+    "saved_page_images": [
+      "P:\\Granite Docling v2\\data\\output\\native\\pdf_native_sample\\images\\page_001.png",
+      "P:\\Granite Docling v2\\data\\output\\native\\pdf_native_sample\\images\\page_002.png",
+      "P:\\Granite Docling v2\\data\\output\\native\\pdf_native_sample\\images\\page_003.png"
+    ],
+    "saved_picture_images": [
+      "P:\\Granite Docling v2\\data\\output\\native\\pdf_native_sample\\images\\picture_001.png",
+      "P:\\Granite Docling v2\\data\\output\\native\\pdf_native_sample\\images\\picture_002.png",
+      "P:\\Granite Docling v2\\data\\output\\native\\pdf_native_sample\\images\\picture_003.png"
+    ]
+  },
+  "chart_extraction_time_sec": 31.065,
+  "charts_extracted": 2,
+  "chart_details": [
+    {
+      "is_chart": false,
+      "is_diagram": true,
+      "chart_type": "flow_chart",
+      "title": "",
+      "x_axis_label": "",
+      "y_axis_label": "",
+      "legends": [],
+      "categories": [
+        "Residential areas",
+        "Feeder bus",
+        "Metro station",
+        "Workplace / destination"
+      ],
+      "panels": [],
+      "diagram_type": "flow_chart",
+      "extracted_text": [
+        "Residential areas",
+        "Feeder bus",
+        "Metro station",
+        "Workplace / destination",
+        "Residential",
+        "Feeder",
+        "Metro",
+        "Workplace /",
+        "areas",
+        "bus",
+        "station",
+        "destination"
+      ],
+      "nodes": [
+        {
+          "node_id": "N1",
+          "node_text": "Residential areas",
+          "node_shape": "box",
+          "x0": 0,
+          "y0": 4,
+          "x1": 118,
+          "y1": 63
+        },
+        {
+          "node_id": "N2",
+          "node_text": "Feeder bus",
+          "node_shape": "box",
+          "x0": 249,
+          "y0": 4,
+          "x1": 330,
+          "y1": 63
+        },
+        {
+          "node_id": "N3",
+          "node_text": "Metro station",
+          "node_shape": "box",
+          "x0": 480,
+          "y0": 4,
+          "x1": 561,
+          "y1": 63
+        },
+        {
+          "node_id": "N4",
+          "node_text": "Workplace / destination",
+          "node_shape": "box",
+          "x0": 680,
+          "y0": 4,
+          "x1": 804,
+          "y1": 63
+        }
+      ],
+      "connections": [
+        {
+          "source_id": "N1",
+          "source_text": "Residential areas",
+          "target_id": "N2",
+          "target_text": "Feeder bus",
+          "directed": true,
+          "relation": "leads_to"
+        },
+        {
+          "source_id": "N2",
+          "source_text": "Feeder bus",
+          "target_id": "N3",
+          "target_text": "Metro station",
+          "directed": true,
+          "relation": "leads_to"
+        },
+        {
+          "source_id": "N3",
+          "source_text": "Metro station",
+          "target_id": "N4",
+          "target_text": "Workplace / destination",
+          "directed": true,
+          "relation": "leads_to"
+        }
+      ],
+      "relationships": [
+        "Residential areas -> Feeder bus (leads_to)",
+        "Feeder bus -> Metro station (leads_to)",
+        "Metro station -> Workplace / destination (leads_to)"
+      ],
+      "labels_detected": [
+        "Residential areas",
+        "Feeder bus",
+        "Metro station",
+        "Workplace / destination",
+        "Residential",
+        "Feeder",
+        "Metro",
+        "Workplace /",
+        "areas",
+        "bus",
+        "station",
+        "destination"
+      ]
+    },
+    {
+      "is_chart": true,
+      "is_diagram": false,
+      "chart_type": "bar_chart",
+      "title": "Monthly Public Transport Ridership",
+      "x_axis_label": "Month",
+      "y_axis_label": "Ridership (thousand passengers)",
+      "legends": [
+        "Series 1"
+      ],
+      "categories": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun"
+      ],
+      "panels": [
+        {
+          "chart_type": "bar_chart",
+          "title": "Monthly Public Transport Ridership",
+          "x_axis_label": "Month",
+          "y_axis_label": "Ridership (thousand passengers)",
+          "legends": [
+            "Series 1"
+          ],
+          "categories": [
+            "Jan",
+            "Feb",
+            "Mar",
+            "Apr",
+            "May",
+            "Jun"
+          ],
+          "data_series": [
+            {
+              "series_name": "Series 1",
+              "points": [
+                {
+                  "point_label": "Jun",
+                  "point_value": "71.212",
+                  "percentage": "21.3"
+                },
+                {
+                  "point_label": "May",
+                  "point_value": "63.03",
+                  "percentage": "18.9"
+                },
+                {
+                  "point_label": "Apr",
+                  "point_value": "58.182",
+                  "percentage": "17.4"
+                },
+                {
+                  "point_label": "Mar",
+                  "point_value": "51.212",
+                  "percentage": "15.3"
+                },
+                {
+                  "point_label": "Feb",
+                  "point_value": "48.182",
+                  "percentage": "14.4"
+                },
+                {
+                  "point_label": "Jan",
+                  "point_value": "42.121",
+                  "percentage": "12.6"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "is_chart": true,
+      "is_diagram": false,
+      "chart_type": "pie_chart",
+      "title": "Estimated Mode Share",
+      "x_axis_label": "",
+      "y_axis_label": "",
+      "legends": [
+        "Bus",
+        "Walking/Cycling",
+        "Private vehicle",
+        "Metro"
+      ],
+      "categories": [
+        "Bus",
+        "Walking/Cycling",
+        "Private vehicle",
+        "Metro"
+      ],
+      "panels": [
+        {
+          "chart_type": "pie_chart",
+          "title": "Estimated Mode Share",
+          "x_axis_label": "",
+          "y_axis_label": "",
+          "legends": [
+            "Bus",
+            "Walking/Cycling",
+            "Private vehicle",
+            "Metro"
+          ],
+          "categories": [
+            "Bus",
+            "Walking/Cycling",
+            "Private vehicle",
+            "Metro"
+          ],
+          "data_series": [
+            {
+              "series_name": "slices",
+              "points": [
+                {
+                  "point_label": "Bus",
+                  "point_value": "38.0",
+                  "percentage": "38.0",
+                  "share_pct_est": "37.5"
+                },
+                {
+                  "point_label": "Walking/Cycling",
+                  "point_value": "8.0",
+                  "percentage": "8.0",
+                  "share_pct_est": "7.5"
+                },
+                {
+                  "point_label": "Private vehicle",
+                  "point_value": "22.0",
+                  "percentage": "22.0",
+                  "share_pct_est": "21.5"
+                },
+                {
+                  "point_label": "Metro",
+                  "point_value": "32.0",
+                  "percentage": "32.0",
+                  "share_pct_est": "31.8"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

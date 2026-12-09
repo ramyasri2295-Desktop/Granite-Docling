@@ -1,0 +1,389 @@
+{
+  "doc_stem": "pdf_scanned_sample",
+  "pdf_type": "scanned",
+  "input_pdf": "P:\\Granite Docling v2\\data\\input\\scanned\\pdf_scanned_sample.pdf",
+  "inspection": {
+    "file_path": "P:\\Granite Docling v2\\data\\input\\scanned\\pdf_scanned_sample.pdf",
+    "num_pages": 3,
+    "total_embedded_chars": 0,
+    "classification": "scanned",
+    "pages": [
+      {
+        "page_no": 1,
+        "width_pt": 595.28,
+        "height_pt": 841.89,
+        "embedded_char_count": 0,
+        "embedded_text_preview": "",
+        "object_count": 1
+      },
+      {
+        "page_no": 2,
+        "width_pt": 595.28,
+        "height_pt": 841.89,
+        "embedded_char_count": 0,
+        "embedded_text_preview": "",
+        "object_count": 1
+      },
+      {
+        "page_no": 3,
+        "width_pt": 595.28,
+        "height_pt": 841.89,
+        "embedded_char_count": 0,
+        "embedded_text_preview": "",
+        "object_count": 1
+      }
+    ]
+  },
+  "status": "success",
+  "errors": [],
+  "model_name": "Granite-Docling-v2-500M",
+  "model_repo_id": "ibm-granite/granite-docling-v2-500m",
+  "model_preset": "granite_docling_v2_500m",
+  "response_format": "doclang",
+  "converter_init_time_sec": 26.875,
+  "conversion_time_sec": 360.567,
+  "total_vlm_generation_time_sec": 353.238,
+  "baseline_rss_mb": 1650.67,
+  "peak_rss_mb": 2519.32,
+  "delta_rss_mb": 868.65,
+  "end_rss_mb": 1856.62,
+  "num_pages": 3,
+  "total_tokens_generated": 501,
+  "tokens_per_second": 1.42,
+  "page_metrics": [
+    {
+      "page_no": 1,
+      "width_pt": 595.28,
+      "height_pt": 841.89,
+      "vlm_generation_time_sec": 117.746,
+      "num_tokens": 166,
+      "stop_reason": "unspecified",
+      "raw_doclang_chars": 1598,
+      "has_doclang_root": true,
+      "raw_doclang_path": "P:\\Granite Docling v2\\data\\output\\scanned\\pdf_scanned_sample\\raw_doclang\\page_001.doclang.xml"
+    },
+    {
+      "page_no": 2,
+      "width_pt": 595.28,
+      "height_pt": 841.89,
+      "vlm_generation_time_sec": 117.746,
+      "num_tokens": 217,
+      "stop_reason": "unspecified",
+      "raw_doclang_chars": 1846,
+      "has_doclang_root": true,
+      "raw_doclang_path": "P:\\Granite Docling v2\\data\\output\\scanned\\pdf_scanned_sample\\raw_doclang\\page_002.doclang.xml"
+    },
+    {
+      "page_no": 3,
+      "width_pt": 595.28,
+      "height_pt": 841.89,
+      "vlm_generation_time_sec": 117.746,
+      "num_tokens": 118,
+      "stop_reason": "unspecified",
+      "raw_doclang_chars": 1324,
+      "has_doclang_root": true,
+      "raw_doclang_path": "P:\\Granite Docling v2\\data\\output\\scanned\\pdf_scanned_sample\\raw_doclang\\page_003.doclang.xml"
+    }
+  ],
+  "element_counts": {
+    "total_items": 27,
+    "texts": 24,
+    "tables": 1,
+    "pictures": 3,
+    "groups": 1,
+    "key_value_items": 0,
+    "form_items": 0,
+    "label_caption": 3,
+    "label_list_item": 3,
+    "label_picture": 3,
+    "label_section_header": 9,
+    "label_table": 1,
+    "label_text": 8
+  },
+  "output_paths": {
+    "raw_doclang_dir": "P:\\Granite Docling v2\\data\\output\\scanned\\pdf_scanned_sample\\raw_doclang",
+    "combined_raw_doclang": "P:\\Granite Docling v2\\data\\output\\scanned\\pdf_scanned_sample\\raw_doclang\\combined_raw_doclang.txt",
+    "assembled_doclang": "P:\\Granite Docling v2\\data\\output\\scanned\\pdf_scanned_sample\\raw_doclang\\document_assembled.doclang.xml",
+    "markdown": "P:\\Granite Docling v2\\data\\output\\scanned\\pdf_scanned_sample\\markdown\\pdf_scanned_sample.md",
+    "markdown_with_images": "P:\\Granite Docling v2\\data\\output\\scanned\\pdf_scanned_sample\\markdown\\pdf_scanned_sample_with_images.md",
+    "json": "P:\\Granite Docling v2\\data\\output\\scanned\\pdf_scanned_sample\\json\\pdf_scanned_sample.json",
+    "images_dir": "P:\\Granite Docling v2\\data\\output\\scanned\\pdf_scanned_sample\\images",
+    "saved_page_images": [
+      "P:\\Granite Docling v2\\data\\output\\scanned\\pdf_scanned_sample\\images\\page_001.png",
+      "P:\\Granite Docling v2\\data\\output\\scanned\\pdf_scanned_sample\\images\\page_002.png",
+      "P:\\Granite Docling v2\\data\\output\\scanned\\pdf_scanned_sample\\images\\page_003.png"
+    ],
+    "saved_picture_images": [
+      "P:\\Granite Docling v2\\data\\output\\scanned\\pdf_scanned_sample\\images\\picture_001.png",
+      "P:\\Granite Docling v2\\data\\output\\scanned\\pdf_scanned_sample\\images\\picture_002.png",
+      "P:\\Granite Docling v2\\data\\output\\scanned\\pdf_scanned_sample\\images\\picture_003.png"
+    ]
+  },
+  "chart_extraction_time_sec": 51.692,
+  "charts_extracted": 1,
+  "chart_details": [
+    {
+      "is_chart": false,
+      "is_diagram": false,
+      "chart_type": "illustration",
+      "title": "Typical two-lane access road (illustrative)",
+      "x_axis_label": "",
+      "y_axis_label": "",
+      "legends": [],
+      "categories": [],
+      "panels": [],
+      "labels_detected": [
+        "Figure 1. Typical two-lane access road (illustrative)"
+      ]
+    },
+    {
+      "is_chart": true,
+      "is_diagram": false,
+      "chart_type": "bar_chart",
+      "title": "Count of surveyed segments by condition",
+      "x_axis_label": "",
+      "y_axis_label": "",
+      "legends": [
+        "Value"
+      ],
+      "categories": [
+        "Good",
+        "Fair",
+        "Poor",
+        "Very poor"
+      ],
+      "panels": [
+        {
+          "chart_type": "bar_chart",
+          "title": "Count of surveyed segments by condition",
+          "x_axis_label": "",
+          "y_axis_label": "",
+          "legends": [
+            "Value"
+          ],
+          "categories": [
+            "Good",
+            "Fair",
+            "Poor",
+            "Very poor"
+          ],
+          "data_series": [
+            {
+              "series_name": "Value",
+              "points": [
+                {
+                  "point_label": "Fair",
+                  "point_value": "11.0",
+                  "percentage": "34.4"
+                },
+                {
+                  "point_label": "Very poor",
+                  "point_value": "9.0",
+                  "percentage": "28.1"
+                },
+                {
+                  "point_label": "Good",
+                  "point_value": "7.0",
+                  "percentage": "21.9"
+                },
+                {
+                  "point_label": "Poor",
+                  "point_value": "5.0",
+                  "percentage": "15.6"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "is_chart": false,
+      "is_diagram": true,
+      "chart_type": "flow_chart",
+      "title": "Technical Review Report | Page 3",
+      "x_axis_label": "",
+      "y_axis_label": "",
+      "legends": [],
+      "categories": [
+        "J2",
+        "J4",
+        "Q",
+        "J3",
+        ")J7",
+        "J5",
+        "J6"
+      ],
+      "panels": [],
+      "diagram_type": "flow_chart",
+      "extracted_text": [
+        "J2",
+        "J4",
+        "Q",
+        "J3",
+        ")J7",
+        "J5",
+        "J6"
+      ],
+      "nodes": [
+        {
+          "node_id": "N1",
+          "node_text": "J2",
+          "node_shape": "circle",
+          "x0": 392,
+          "y0": 4,
+          "x1": 430,
+          "y1": 42
+        },
+        {
+          "node_id": "N2",
+          "node_text": "J4",
+          "node_shape": "circle",
+          "x0": 990,
+          "y0": 11,
+          "x1": 1034,
+          "y1": 55
+        },
+        {
+          "node_id": "N3",
+          "node_text": "Q",
+          "node_shape": "circle",
+          "x0": 92,
+          "y0": 75,
+          "x1": 130,
+          "y1": 113
+        },
+        {
+          "node_id": "N4",
+          "node_text": "J3",
+          "node_shape": "circle",
+          "x0": 688,
+          "y0": 101,
+          "x1": 734,
+          "y1": 147
+        },
+        {
+          "node_id": "N5",
+          "node_text": ")J7",
+          "node_shape": "circle",
+          "x0": 973,
+          "y0": 235,
+          "x1": 1011,
+          "y1": 273
+        },
+        {
+          "node_id": "N6",
+          "node_text": "J5",
+          "node_shape": "circle",
+          "x0": 302,
+          "y0": 265,
+          "x1": 340,
+          "y1": 303
+        },
+        {
+          "node_id": "N7",
+          "node_text": "J6",
+          "node_shape": "circle",
+          "x0": 653,
+          "y0": 285,
+          "x1": 689,
+          "y1": 321
+        }
+      ],
+      "connections": [
+        {
+          "source_id": "N1",
+          "source_text": "J2",
+          "target_id": "N3",
+          "target_text": "Q",
+          "directed": false,
+          "relation": "connected_to"
+        },
+        {
+          "source_id": "N1",
+          "source_text": "J2",
+          "target_id": "N4",
+          "target_text": "J3",
+          "directed": false,
+          "relation": "connected_to"
+        },
+        {
+          "source_id": "N1",
+          "source_text": "J2",
+          "target_id": "N6",
+          "target_text": "J5",
+          "directed": false,
+          "relation": "connected_to"
+        },
+        {
+          "source_id": "N7",
+          "source_text": "J6",
+          "target_id": "N1",
+          "target_text": "J2",
+          "directed": true,
+          "relation": "leads_to"
+        },
+        {
+          "source_id": "N2",
+          "source_text": "J4",
+          "target_id": "N4",
+          "target_text": "J3",
+          "directed": false,
+          "relation": "connected_to"
+        },
+        {
+          "source_id": "N2",
+          "source_text": "J4",
+          "target_id": "N5",
+          "target_text": ")J7",
+          "directed": false,
+          "relation": "connected_to"
+        },
+        {
+          "source_id": "N3",
+          "source_text": "Q",
+          "target_id": "N6",
+          "target_text": "J5",
+          "directed": false,
+          "relation": "connected_to"
+        },
+        {
+          "source_id": "N4",
+          "source_text": "J3",
+          "target_id": "N7",
+          "target_text": "J6",
+          "directed": false,
+          "relation": "connected_to"
+        },
+        {
+          "source_id": "N5",
+          "source_text": ")J7",
+          "target_id": "N7",
+          "target_text": "J6",
+          "directed": false,
+          "relation": "connected_to"
+        }
+      ],
+      "relationships": [
+        "J2 -- Q (connected_to)",
+        "J2 -- J3 (connected_to)",
+        "J2 -- J5 (connected_to)",
+        "J6 -> J2 (leads_to)",
+        "J4 -- J3 (connected_to)",
+        "J4 -- )J7 (connected_to)",
+        "Q -- J5 (connected_to)",
+        "J3 -- J6 (connected_to)",
+        ")J7 -- J6 (connected_to)"
+      ],
+      "labels_detected": [
+        "J2",
+        "J4",
+        "Q",
+        "J3",
+        ")J7",
+        "J5",
+        "J6"
+      ]
+    }
+  ]
+}

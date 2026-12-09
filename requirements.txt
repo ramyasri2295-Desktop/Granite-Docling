@@ -1,0 +1,8 @@
+# Core Docling v2 framework with VLM support (includes doclang, docling-core, torch, pypdfium2, pillow)
+docling[vlm]>=2.156.0
+
+# Required for GraniteDoclingForConditionalGeneration (Granite-Docling V2 500M)
+transformers>=5.23.0
+
+# Process RSS / peak memory instrumentation
+psutil>=7.0.0

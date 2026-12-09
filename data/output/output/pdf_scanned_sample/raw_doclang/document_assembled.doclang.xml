@@ -1,0 +1,525 @@
+<doclang version="0.10">
+  <text>
+    <location value="48"/>
+    <location value="30"/>
+    <location value="221"/>
+    <location value="35"/>
+    URBAN INFRASTRUCTURE RESEARCH UNIT
+  </text>
+  <heading level="2">
+    <location value="48"/>
+    <location value="56"/>
+    <location value="267"/>
+    <location value="65"/>
+    Road Network Assessment
+  </heading>
+  <heading level="2">
+    <location value="48"/>
+    <location value="83"/>
+    <location value="183"/>
+    <location value="91"/>
+    1. Executive Summary
+  </heading>
+  <text>
+    <location value="51"/>
+    <location value="100"/>
+    <location value="386"/>
+    <location value="134"/>
+    This report reviews road connectivity, surface conditions, and access to essential services in the study area. Field observations were combined with mapped network data.
+  </text>
+  <text>
+    <location value="51"/>
+    <location value="152"/>
+    <location value="392"/>
+    <location value="187"/>
+    The assessment identified uneven road widths, a small number of missing links, and drainage constraints near low-lying areas. Recommendations focus on safer junctions and better access.
+  </text>
+  <heading level="2">
+    <location value="48"/>
+    <location value="203"/>
+    <location value="161"/>
+    <location value="212"/>
+    2. Site Photograph
+  </heading>
+  <picture>
+    <label value="illustration"/>
+    <location value="47"/>
+    <location value="221"/>
+    <location value="491"/>
+    <location value="455"/>
+    <caption>
+      <location value="56"/>
+      <location value="442"/>
+      <location value="263"/>
+      <location value="448"/>
+      Figure 1. Typical two-lane access road (illustrative)
+    </caption>
+    <description>Chart Type: illustration | Title: Typical two-lane access road (illustrative) | Labels: Figure 1. Typical two-lane access road (illustrative)</description>
+    <custom>
+      <graph__details>
+        <is_chart/>
+        <is_diagram/>
+        <chart_type>illustration</chart_type>
+        <title>Typical two-lane access road (illustrative)</title>
+        <x_axis_label/>
+        <y_axis_label/>
+        <labels_detected>Figure 1. Typical two-lane access road (illustrative)</labels_detected>
+      </graph__details>
+    </custom>
+  </picture>
+  <text>
+    <layer value="furniture"/>
+    <location value="47"/>
+    <location value="481"/>
+    <location value="187"/>
+    <location value="487"/>
+    Technical Review Report | Page 1
+  </text>
+  <page_break/>
+  <text>
+    <location value="47"/>
+    <location value="29"/>
+    <location value="222"/>
+    <location value="35"/>
+    URBAN INFRASTRUCTURE RESEARCH UNIT
+  </text>
+  <heading level="2">
+    <location value="47"/>
+    <location value="56"/>
+    <location value="219"/>
+    <location value="67"/>
+    Survey Observations
+  </heading>
+  <heading level="2">
+    <location value="47"/>
+    <location value="83"/>
+    <location value="213"/>
+    <location value="92"/>
+    3. Road Segment Inventory
+  </heading>
+  <text>
+    <location value="47"/>
+    <location value="100"/>
+    <location value="357"/>
+    <location value="108"/>
+    The following sample records summarize the field survey.
+  </text>
+  <table>
+    <location value="47"/>
+    <location value="125"/>
+    <location value="511"/>
+    <location value="244"/>
+    <ched/>
+    Segment ID
+    <ched/>
+    Road Class
+    <ched/>
+    Width (m)
+    <ched/>
+    Condition
+    <nl/>
+    <fcel/>
+    RD-001
+    <fcel/>
+    Arterial
+    <fcel/>
+    12.0
+    <fcel/>
+    Good
+    <nl/>
+    <fcel/>
+    RD-002
+    <fcel/>
+    Collector
+    <fcel/>
+    8.5
+    <fcel/>
+    Fair
+    <nl/>
+    <fcel/>
+    RD-003
+    <fcel/>
+    Local
+    <fcel/>
+    5.0
+    <fcel/>
+    Poor
+    <nl/>
+    <fcel/>
+    RD-004
+    <fcel/>
+    Collector
+    <fcel/>
+    7.8
+    <fcel/>
+    Good
+    <nl/>
+    <fcel/>
+    RD-005
+    <fcel/>
+    Local
+    <fcel/>
+    4.5
+    <fcel/>
+    Fair
+    <nl/>
+  </table>
+  <heading level="2">
+    <location value="47"/>
+    <location value="275"/>
+    <location value="82"/>
+    <location value="282"/>
+    Notes
+  </heading>
+  <list>
+    <ldiv>
+      <marker>•</marker>
+    </ldiv>
+    <location value="57"/>
+    <location value="291"/>
+    <location value="258"/>
+    <location value="297"/>
+    Width measured curb-to-curb where applicable.
+    <ldiv>
+      <marker>•</marker>
+    </ldiv>
+    <location value="57"/>
+    <location value="304"/>
+    <location value="286"/>
+    <location value="310"/>
+    Condition is a visual field rating, not a structural audit.
+    <ldiv>
+      <marker>•</marker>
+    </ldiv>
+    <location value="57"/>
+    <location value="317"/>
+    <location value="327"/>
+    <location value="323"/>
+    Values are fictional and provided for document-processing tests.
+  </list>
+  <text>
+    <location value="47"/>
+    <location value="481"/>
+    <location value="187"/>
+    <location value="487"/>
+    Technical Review Report | Page 2
+  </text>
+  <page_break/>
+  <text>
+    <location value="47"/>
+    <location value="29"/>
+    <location value="222"/>
+    <location value="35"/>
+    URBAN INFRASTRUCTURE RESEARCH UNIT
+  </text>
+  <heading level="2">
+    <location value="47"/>
+    <location value="56"/>
+    <location value="297"/>
+    <location value="67"/>
+    Connectivity and Performance
+  </heading>
+  <heading level="2">
+    <location value="47"/>
+    <location value="83"/>
+    <location value="231"/>
+    <location value="91"/>
+    4. Road Condition Distribution
+  </heading>
+  <picture class="chart">
+    <label value="bar_chart"/>
+    <location value="76"/>
+    <location value="112"/>
+    <location value="511"/>
+    <location value="296"/>
+    <caption>
+      <location value="47"/>
+      <location value="314"/>
+      <location value="256"/>
+      <location value="321"/>
+      Figure 2. Count of surveyed segments by condition
+    </caption>
+    <description>Chart Type: bar_chart | Title: Count of surveyed segments by condition | Legends: Value | Categories: Good, Fair, Poor, Very poor</description>
+    <custom>
+      <graph__details>
+        <is_chart>True</is_chart>
+        <is_diagram/>
+        <chart_type>bar_chart</chart_type>
+        <title>Count of surveyed segments by condition</title>
+        <x_axis_label/>
+        <y_axis_label/>
+        <legends>Value</legends>
+        <categories>Good</categories>
+        <categories>Fair</categories>
+        <categories>Poor</categories>
+        <categories>Very poor</categories>
+        <panels>
+          <chart_type>bar_chart</chart_type>
+          <title>Count of surveyed segments by condition</title>
+          <x_axis_label/>
+          <y_axis_label/>
+          <legends>Value</legends>
+          <categories>Good</categories>
+          <categories>Fair</categories>
+          <categories>Poor</categories>
+          <categories>Very poor</categories>
+          <data_series>
+            <series_name>Value</series_name>
+            <points>
+              <point_label>Fair</point_label>
+              <point_value>11.0</point_value>
+              <percentage>34.4</percentage>
+            </points>
+            <points>
+              <point_label>Very poor</point_label>
+              <point_value>9.0</point_value>
+              <percentage>28.1</percentage>
+            </points>
+            <points>
+              <point_label>Good</point_label>
+              <point_value>7.0</point_value>
+              <percentage>21.9</percentage>
+            </points>
+            <points>
+              <point_label>Poor</point_label>
+              <point_value>5.0</point_value>
+              <percentage>15.6</percentage>
+            </points>
+          </data_series>
+        </panels>
+      </graph__details>
+    </custom>
+    <tabular>
+      <ched/>
+      Category
+      <ched/>
+      Value
+      <nl/>
+      <rhed/>
+      Good
+      <fcel/>
+      7
+      <nl/>
+      <rhed/>
+      Fair
+      <fcel/>
+      11
+      <nl/>
+      <rhed/>
+      Poor
+      <fcel/>
+      5
+      <nl/>
+      <rhed/>
+      Very poor
+      <fcel/>
+      9
+      <nl/>
+    </tabular>
+  </picture>
+  <heading level="2">
+    <location value="47"/>
+    <location value="342"/>
+    <location value="223"/>
+    <location value="350"/>
+    5. Simplified Network Sketch
+  </heading>
+  <picture>
+    <label value="other"/>
+    <location value="47"/>
+    <location value="373"/>
+    <location value="503"/>
+    <location value="473"/>
+    <caption>
+      <location value="47"/>
+      <location value="481"/>
+      <location value="187"/>
+      <location value="487"/>
+      Technical Review Report | Page 3
+    </caption>
+    <description><![CDATA[Chart Type: flow_chart | Title: Technical Review Report | Page 3 | Categories: J2, J4, Q, J3, )J7, J5, J6 | Nodes: J2, J4, Q, J3, )J7, J5, J6 | Relationships: J2 -- Q (connected_to); J2 -- J3 (connected_to); J2 -- J5 (connected_to); J6 -> J2 (leads_to); J4 -- J3 (connected_to); J4 -- )J7 (connected_to); Q -- J5 (connected_to); J3 -- J6 (connected_to); )J7 -- J6 (connected_to)]]></description>
+    <custom>
+      <graph__details>
+        <is_chart/>
+        <is_diagram>True</is_diagram>
+        <chart_type>flow_chart</chart_type>
+        <title>Technical Review Report | Page 3</title>
+        <x_axis_label/>
+        <y_axis_label/>
+        <categories>J2</categories>
+        <categories>J4</categories>
+        <categories>Q</categories>
+        <categories>J3</categories>
+        <categories>)J7</categories>
+        <categories>J5</categories>
+        <categories>J6</categories>
+        <diagram_type>flow_chart</diagram_type>
+        <extracted_text>J2</extracted_text>
+        <extracted_text>J4</extracted_text>
+        <extracted_text>Q</extracted_text>
+        <extracted_text>J3</extracted_text>
+        <extracted_text>)J7</extracted_text>
+        <extracted_text>J5</extracted_text>
+        <extracted_text>J6</extracted_text>
+        <nodes>
+          <node_id>N1</node_id>
+          <node_text>J2</node_text>
+          <node_shape>circle</node_shape>
+          <x0>392</x0>
+          <y0>4</y0>
+          <x1>430</x1>
+          <y1>42</y1>
+        </nodes>
+        <nodes>
+          <node_id>N2</node_id>
+          <node_text>J4</node_text>
+          <node_shape>circle</node_shape>
+          <x0>990</x0>
+          <y0>11</y0>
+          <x1>1034</x1>
+          <y1>55</y1>
+        </nodes>
+        <nodes>
+          <node_id>N3</node_id>
+          <node_text>Q</node_text>
+          <node_shape>circle</node_shape>
+          <x0>92</x0>
+          <y0>75</y0>
+          <x1>130</x1>
+          <y1>113</y1>
+        </nodes>
+        <nodes>
+          <node_id>N4</node_id>
+          <node_text>J3</node_text>
+          <node_shape>circle</node_shape>
+          <x0>688</x0>
+          <y0>101</y0>
+          <x1>734</x1>
+          <y1>147</y1>
+        </nodes>
+        <nodes>
+          <node_id>N5</node_id>
+          <node_text>)J7</node_text>
+          <node_shape>circle</node_shape>
+          <x0>973</x0>
+          <y0>235</y0>
+          <x1>1011</x1>
+          <y1>273</y1>
+        </nodes>
+        <nodes>
+          <node_id>N6</node_id>
+          <node_text>J5</node_text>
+          <node_shape>circle</node_shape>
+          <x0>302</x0>
+          <y0>265</y0>
+          <x1>340</x1>
+          <y1>303</y1>
+        </nodes>
+        <nodes>
+          <node_id>N7</node_id>
+          <node_text>J6</node_text>
+          <node_shape>circle</node_shape>
+          <x0>653</x0>
+          <y0>285</y0>
+          <x1>689</x1>
+          <y1>321</y1>
+        </nodes>
+        <connections>
+          <source_id>N1</source_id>
+          <source_text>J2</source_text>
+          <target_id>N3</target_id>
+          <target_text>Q</target_text>
+          <directed/>
+          <relation>connected_to</relation>
+        </connections>
+        <connections>
+          <source_id>N1</source_id>
+          <source_text>J2</source_text>
+          <target_id>N4</target_id>
+          <target_text>J3</target_text>
+          <directed/>
+          <relation>connected_to</relation>
+        </connections>
+        <connections>
+          <source_id>N1</source_id>
+          <source_text>J2</source_text>
+          <target_id>N6</target_id>
+          <target_text>J5</target_text>
+          <directed/>
+          <relation>connected_to</relation>
+        </connections>
+        <connections>
+          <source_id>N7</source_id>
+          <source_text>J6</source_text>
+          <target_id>N1</target_id>
+          <target_text>J2</target_text>
+          <directed>True</directed>
+          <relation>leads_to</relation>
+        </connections>
+        <connections>
+          <source_id>N2</source_id>
+          <source_text>J4</source_text>
+          <target_id>N4</target_id>
+          <target_text>J3</target_text>
+          <directed/>
+          <relation>connected_to</relation>
+        </connections>
+        <connections>
+          <source_id>N2</source_id>
+          <source_text>J4</source_text>
+          <target_id>N5</target_id>
+          <target_text>)J7</target_text>
+          <directed/>
+          <relation>connected_to</relation>
+        </connections>
+        <connections>
+          <source_id>N3</source_id>
+          <source_text>Q</source_text>
+          <target_id>N6</target_id>
+          <target_text>J5</target_text>
+          <directed/>
+          <relation>connected_to</relation>
+        </connections>
+        <connections>
+          <source_id>N4</source_id>
+          <source_text>J3</source_text>
+          <target_id>N7</target_id>
+          <target_text>J6</target_text>
+          <directed/>
+          <relation>connected_to</relation>
+        </connections>
+        <connections>
+          <source_id>N5</source_id>
+          <source_text>)J7</source_text>
+          <target_id>N7</target_id>
+          <target_text>J6</target_text>
+          <directed/>
+          <relation>connected_to</relation>
+        </connections>
+        <relationships>J2 -- Q (connected_to)</relationships>
+        <relationships>J2 -- J3 (connected_to)</relationships>
+        <relationships>J2 -- J5 (connected_to)</relationships>
+        <relationships><![CDATA[J6 -> J2 (leads_to)]]></relationships>
+        <relationships>J4 -- J3 (connected_to)</relationships>
+        <relationships>J4 -- )J7 (connected_to)</relationships>
+        <relationships>Q -- J5 (connected_to)</relationships>
+        <relationships>J3 -- J6 (connected_to)</relationships>
+        <relationships>)J7 -- J6 (connected_to)</relationships>
+        <labels_detected>J2</labels_detected>
+        <labels_detected>J4</labels_detected>
+        <labels_detected>Q</labels_detected>
+        <labels_detected>J3</labels_detected>
+        <labels_detected>)J7</labels_detected>
+        <labels_detected>J5</labels_detected>
+        <labels_detected>J6</labels_detected>
+      </graph__details>
+    </custom>
+  </picture>
+  <text>
+    <location value="47"/>
+    <location value="506"/>
+    <location value="266"/>
+    <location value="511"/>
+    Figure 3. Nodes and links are schematic; not to scale.
+  </text>
+</doclang>

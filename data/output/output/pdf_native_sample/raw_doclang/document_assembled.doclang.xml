@@ -1,0 +1,633 @@
+<doclang version="0.10">
+  <heading level="2">
+    <location value="66"/>
+    <location value="34"/>
+    <location value="446"/>
+    <location value="45"/>
+    Bengaluru Urban Mobility: A Sample Data Report
+  </heading>
+  <text>
+    <location value="79"/>
+    <location value="51"/>
+    <location value="433"/>
+    <location value="57"/>
+    Native PDF sample containing selectable text, embedded images, tables, charts and a process diagram
+  </text>
+  <heading level="2">
+    <location value="49"/>
+    <location value="68"/>
+    <location value="168"/>
+    <location value="75"/>
+    1. Executive Summary
+  </heading>
+  <text>
+    <location value="49"/>
+    <location value="80"/>
+    <location value="445"/>
+    <location value="103"/>
+    This report presents a fictional sample of urban mobility indicators for document-processing tests. It combines digitally generated text with embedded visual elements and structured tables. The figures are illustrative and should not be treated as official Bengaluru transport statistics.
+  </text>
+  <heading level="2">
+    <location value="49"/>
+    <location value="112"/>
+    <location value="204"/>
+    <location value="120"/>
+    2. Mobility Network Overview
+  </heading>
+  <text>
+    <location value="49"/>
+    <location value="125"/>
+    <location value="463"/>
+    <location value="148"/>
+    An integrated journey may connect a residential neighbourhood to a feeder bus, then to a metro station, and finally to a workplace or another destination. Clear interchange information and safe pedestrian access can make these transfers easier.
+  </text>
+  <picture class="chart">
+    <label value="flow_chart"/>
+    <location value="84"/>
+    <location value="181"/>
+    <location value="430"/>
+    <location value="200"/>
+    <description><![CDATA[Chart Type: flow_chart | Categories: Residential areas, Feeder bus, Metro station, Workplace / destination | Nodes: Residential areas, Feeder bus, Metro station, Workplace / destination | Relationships: Residential areas -> Feeder bus (leads_to); Feeder bus -> Metro station (leads_to); Metro station -> Workplace / destination (leads_to)]]></description>
+    <custom>
+      <graph__details>
+        <is_chart/>
+        <is_diagram>True</is_diagram>
+        <chart_type>flow_chart</chart_type>
+        <title/>
+        <x_axis_label/>
+        <y_axis_label/>
+        <categories>Residential areas</categories>
+        <categories>Feeder bus</categories>
+        <categories>Metro station</categories>
+        <categories>Workplace / destination</categories>
+        <diagram_type>flow_chart</diagram_type>
+        <extracted_text>Residential areas</extracted_text>
+        <extracted_text>Feeder bus</extracted_text>
+        <extracted_text>Metro station</extracted_text>
+        <extracted_text>Workplace / destination</extracted_text>
+        <extracted_text>Residential</extracted_text>
+        <extracted_text>Feeder</extracted_text>
+        <extracted_text>Metro</extracted_text>
+        <extracted_text>Workplace /</extracted_text>
+        <extracted_text>areas</extracted_text>
+        <extracted_text>bus</extracted_text>
+        <extracted_text>station</extracted_text>
+        <extracted_text>destination</extracted_text>
+        <nodes>
+          <node_id>N1</node_id>
+          <node_text>Residential areas</node_text>
+          <node_shape>box</node_shape>
+          <x0/>
+          <y0>4</y0>
+          <x1>118</x1>
+          <y1>63</y1>
+        </nodes>
+        <nodes>
+          <node_id>N2</node_id>
+          <node_text>Feeder bus</node_text>
+          <node_shape>box</node_shape>
+          <x0>249</x0>
+          <y0>4</y0>
+          <x1>330</x1>
+          <y1>63</y1>
+        </nodes>
+        <nodes>
+          <node_id>N3</node_id>
+          <node_text>Metro station</node_text>
+          <node_shape>box</node_shape>
+          <x0>480</x0>
+          <y0>4</y0>
+          <x1>561</x1>
+          <y1>63</y1>
+        </nodes>
+        <nodes>
+          <node_id>N4</node_id>
+          <node_text>Workplace / destination</node_text>
+          <node_shape>box</node_shape>
+          <x0>680</x0>
+          <y0>4</y0>
+          <x1>804</x1>
+          <y1>63</y1>
+        </nodes>
+        <connections>
+          <source_id>N1</source_id>
+          <source_text>Residential areas</source_text>
+          <target_id>N2</target_id>
+          <target_text>Feeder bus</target_text>
+          <directed>True</directed>
+          <relation>leads_to</relation>
+        </connections>
+        <connections>
+          <source_id>N2</source_id>
+          <source_text>Feeder bus</source_text>
+          <target_id>N3</target_id>
+          <target_text>Metro station</target_text>
+          <directed>True</directed>
+          <relation>leads_to</relation>
+        </connections>
+        <connections>
+          <source_id>N3</source_id>
+          <source_text>Metro station</source_text>
+          <target_id>N4</target_id>
+          <target_text>Workplace / destination</target_text>
+          <directed>True</directed>
+          <relation>leads_to</relation>
+        </connections>
+        <relationships><![CDATA[Residential areas -> Feeder bus (leads_to)]]></relationships>
+        <relationships><![CDATA[Feeder bus -> Metro station (leads_to)]]></relationships>
+        <relationships><![CDATA[Metro station -> Workplace / destination (leads_to)]]></relationships>
+        <labels_detected>Residential areas</labels_detected>
+        <labels_detected>Feeder bus</labels_detected>
+        <labels_detected>Metro station</labels_detected>
+        <labels_detected>Workplace / destination</labels_detected>
+        <labels_detected>Residential</labels_detected>
+        <labels_detected>Feeder</labels_detected>
+        <labels_detected>Metro</labels_detected>
+        <labels_detected>Workplace /</labels_detected>
+        <labels_detected>areas</labels_detected>
+        <labels_detected>bus</labels_detected>
+        <labels_detected>station</labels_detected>
+        <labels_detected>destination</labels_detected>
+      </graph__details>
+    </custom>
+    <tabular>
+      <ched/>
+      Source
+      <ched/>
+      Relationship
+      <ched/>
+      Target
+      <nl/>
+      <rhed/>
+      Residential areas
+      <fcel/>
+      leads_to
+      <fcel/>
+      Feeder bus
+      <nl/>
+      <rhed/>
+      Feeder bus
+      <fcel/>
+      leads_to
+      <fcel/>
+      Metro station
+      <nl/>
+      <rhed/>
+      Metro station
+      <fcel/>
+      leads_to
+      <fcel/>
+      Workplace / destination
+      <nl/>
+    </tabular>
+    <text>
+      <location value="88"/>
+      <location value="185"/>
+      <location value="129"/>
+      <location value="197"/>
+      Residential areas
+    </text>
+    <text>
+      <location value="196"/>
+      <location value="185"/>
+      <location value="221"/>
+      <location value="197"/>
+      Feeder bus
+    </text>
+    <text>
+      <location value="296"/>
+      <location value="185"/>
+      <location value="319"/>
+      <location value="197"/>
+      Metro station
+    </text>
+    <text>
+      <location value="381"/>
+      <location value="185"/>
+      <location value="424"/>
+      <location value="197"/>
+      Workplace / destination
+    </text>
+  </picture>
+  <text>
+    <location value="49"/>
+    <location value="233"/>
+    <location value="251"/>
+    <location value="238"/>
+    Figure 1. Illustrative first- and last-mile public transport connection.
+  </text>
+  <heading level="2">
+    <location value="49"/>
+    <location value="246"/>
+    <location value="202"/>
+    <location value="254"/>
+    3. Sample Monthly Ridership
+  </heading>
+  <text>
+    <location value="49"/>
+    <location value="259"/>
+    <location value="452"/>
+    <location value="273"/>
+    The sample data below shows an upward trend over six months. The bar chart is embedded as an image, while the underlying values are also provided in a table for comparison.
+  </text>
+  <picture class="chart">
+    <label value="bar_chart"/>
+    <location value="87"/>
+    <location value="284"/>
+    <location value="424"/>
+    <location value="385"/>
+    <description>Chart Type: bar_chart | Title: Monthly Public Transport Ridership | X-Axis: Month | Y-Axis: Ridership (thousand passengers) | Legends: Series 1 | Categories: Jan, Feb, Mar, Apr, May, Jun</description>
+    <custom>
+      <graph__details>
+        <is_chart>True</is_chart>
+        <is_diagram/>
+        <chart_type>bar_chart</chart_type>
+        <title>Monthly Public Transport Ridership</title>
+        <x_axis_label>Month</x_axis_label>
+        <y_axis_label>Ridership (thousand passengers)</y_axis_label>
+        <legends>Series 1</legends>
+        <categories>Jan</categories>
+        <categories>Feb</categories>
+        <categories>Mar</categories>
+        <categories>Apr</categories>
+        <categories>May</categories>
+        <categories>Jun</categories>
+        <panels>
+          <chart_type>bar_chart</chart_type>
+          <title>Monthly Public Transport Ridership</title>
+          <x_axis_label>Month</x_axis_label>
+          <y_axis_label>Ridership (thousand passengers)</y_axis_label>
+          <legends>Series 1</legends>
+          <categories>Jan</categories>
+          <categories>Feb</categories>
+          <categories>Mar</categories>
+          <categories>Apr</categories>
+          <categories>May</categories>
+          <categories>Jun</categories>
+          <data_series>
+            <series_name>Series 1</series_name>
+            <points>
+              <point_label>Jun</point_label>
+              <point_value>71.212</point_value>
+              <percentage>21.3</percentage>
+            </points>
+            <points>
+              <point_label>May</point_label>
+              <point_value>63.03</point_value>
+              <percentage>18.9</percentage>
+            </points>
+            <points>
+              <point_label>Apr</point_label>
+              <point_value>58.182</point_value>
+              <percentage>17.4</percentage>
+            </points>
+            <points>
+              <point_label>Mar</point_label>
+              <point_value>51.212</point_value>
+              <percentage>15.3</percentage>
+            </points>
+            <points>
+              <point_label>Feb</point_label>
+              <point_value>48.182</point_value>
+              <percentage>14.4</percentage>
+            </points>
+            <points>
+              <point_label>Jan</point_label>
+              <point_value>42.121</point_value>
+              <percentage>12.6</percentage>
+            </points>
+          </data_series>
+        </panels>
+      </graph__details>
+    </custom>
+    <tabular>
+      <ched/>
+      Month
+      <ched/>
+      Series 1
+      <nl/>
+      <rhed/>
+      Jan
+      <fcel/>
+      42.12
+      <nl/>
+      <rhed/>
+      Feb
+      <fcel/>
+      48.18
+      <nl/>
+      <rhed/>
+      Mar
+      <fcel/>
+      51.21
+      <nl/>
+      <rhed/>
+      Apr
+      <fcel/>
+      58.18
+      <nl/>
+      <rhed/>
+      May
+      <fcel/>
+      63.03
+      <nl/>
+      <rhed/>
+      Jun
+      <fcel/>
+      71.21
+      <nl/>
+    </tabular>
+    <text>
+      <location value="187"/>
+      <location value="285"/>
+      <location value="352"/>
+      <location value="292"/>
+      Monthly Public Transport Ridership
+    </text>
+    <text>
+      <location value="87"/>
+      <location value="285"/>
+      <location value="95"/>
+      <location value="377"/>
+      Ridership (thousand passengers)
+    </text>
+  </picture>
+  <text>
+    <location value="49"/>
+    <location value="396"/>
+    <location value="218"/>
+    <location value="401"/>
+    Figure 2. Monthly public transport ridership (illustrative).
+  </text>
+  <table>
+    <location value="57"/>
+    <location value="404"/>
+    <location value="454"/>
+    <location value="477"/>
+    <ched/>
+    Month
+    <ched/>
+    Ridership (thousand passengers)
+    <ched/>
+    Change from previous month
+    <nl/>
+    <fcel/>
+    January
+    <fcel/>
+    42
+    <fcel/>
+    —
+    <nl/>
+    <fcel/>
+    February
+    <fcel/>
+    48
+    <fcel/>
+    +14.3%
+    <nl/>
+    <fcel/>
+    March
+    <fcel/>
+    51
+    <fcel/>
+    +6.3%
+    <nl/>
+    <fcel/>
+    April
+    <fcel/>
+    58
+    <fcel/>
+    +13.7%
+    <nl/>
+  </table>
+  <page_break/>
+  <table>
+    <location value="57"/>
+    <location value="31"/>
+    <location value="455"/>
+    <location value="75"/>
+    <ched/>
+    Month
+    <ched/>
+    Ridership (thousand passengers)
+    <ched/>
+    Change from previous month
+    <nl/>
+    <fcel/>
+    May
+    <fcel/>
+    63
+    <fcel/>
+    +8.6%
+    <nl/>
+    <fcel/>
+    June
+    <fcel/>
+    71
+    <fcel/>
+    +12.7%
+    <nl/>
+  </table>
+  <page_break/>
+  <heading level="2">
+    <location value="49"/>
+    <location value="33"/>
+    <location value="218"/>
+    <location value="40"/>
+    4. Estimated Travel Mode Share
+  </heading>
+  <text>
+    <location value="49"/>
+    <location value="46"/>
+    <location value="456"/>
+    <location value="60"/>
+    The pie chart illustrates a hypothetical distribution of daily travel modes. Bus and metro together account for 70% of the sample distribution.
+  </text>
+  <picture class="chart">
+    <label value="pie_chart"/>
+    <location value="169"/>
+    <location value="84"/>
+    <location value="375"/>
+    <location value="185"/>
+    <caption>
+      <location value="190"/>
+      <location value="72"/>
+      <location value="306"/>
+      <location value="79"/>
+      Estimated Mode Share
+    </caption>
+    <description>Chart Type: pie_chart | Title: Estimated Mode Share | Legends: Bus, Walking/Cycling, Private vehicle, Metro | Categories: Bus, Walking/Cycling, Private vehicle, Metro</description>
+    <custom>
+      <graph__details>
+        <is_chart>True</is_chart>
+        <is_diagram/>
+        <chart_type>pie_chart</chart_type>
+        <title>Estimated Mode Share</title>
+        <x_axis_label/>
+        <y_axis_label/>
+        <legends>Bus</legends>
+        <legends>Walking/Cycling</legends>
+        <legends>Private vehicle</legends>
+        <legends>Metro</legends>
+        <categories>Bus</categories>
+        <categories>Walking/Cycling</categories>
+        <categories>Private vehicle</categories>
+        <categories>Metro</categories>
+        <panels>
+          <chart_type>pie_chart</chart_type>
+          <title>Estimated Mode Share</title>
+          <x_axis_label/>
+          <y_axis_label/>
+          <legends>Bus</legends>
+          <legends>Walking/Cycling</legends>
+          <legends>Private vehicle</legends>
+          <legends>Metro</legends>
+          <categories>Bus</categories>
+          <categories>Walking/Cycling</categories>
+          <categories>Private vehicle</categories>
+          <categories>Metro</categories>
+          <data_series>
+            <series_name>slices</series_name>
+            <points>
+              <point_label>Bus</point_label>
+              <point_value>38.0</point_value>
+              <percentage>38.0</percentage>
+              <share_pct_est>37.5</share_pct_est>
+            </points>
+            <points>
+              <point_label>Walking/Cycling</point_label>
+              <point_value>8.0</point_value>
+              <percentage>8.0</percentage>
+              <share_pct_est>7.5</share_pct_est>
+            </points>
+            <points>
+              <point_label>Private vehicle</point_label>
+              <point_value>22.0</point_value>
+              <percentage>22.0</percentage>
+              <share_pct_est>21.5</share_pct_est>
+            </points>
+            <points>
+              <point_label>Metro</point_label>
+              <point_value>32.0</point_value>
+              <percentage>32.0</percentage>
+              <share_pct_est>31.8</share_pct_est>
+            </points>
+          </data_series>
+        </panels>
+      </graph__details>
+    </custom>
+    <tabular>
+      <ched/>
+      Category
+      <ched/>
+      Value
+      <ched/>
+      Percentage (%)
+      <nl/>
+      <rhed/>
+      Bus
+      <fcel/>
+      38
+      <fcel/>
+      38.0%
+      <nl/>
+      <rhed/>
+      Walking/Cycling
+      <fcel/>
+      8
+      <fcel/>
+      8.0%
+      <nl/>
+      <rhed/>
+      Private vehicle
+      <fcel/>
+      22
+      <fcel/>
+      22.0%
+      <nl/>
+      <rhed/>
+      Metro
+      <fcel/>
+      32
+      <fcel/>
+      32.0%
+      <nl/>
+    </tabular>
+  </picture>
+  <text>
+    <location value="49"/>
+    <location value="201"/>
+    <location value="204"/>
+    <location value="207"/>
+    Figure 3. Estimated travel mode share (illustrative).
+  </text>
+  <heading level="2">
+    <location value="49"/>
+    <location value="214"/>
+    <location value="195"/>
+    <location value="222"/>
+    5. Supporting Observations
+  </heading>
+  <table>
+    <location value="57"/>
+    <location value="225"/>
+    <location value="455"/>
+    <location value="293"/>
+    <ched/>
+    Area
+    <ched/>
+    Observation
+    <ched/>
+    Potential action
+    <nl/>
+    <fcel/>
+    Bus access
+    <fcel/>
+    Some neighbourhoods may be far from frequent route
+    <fcel/>
+    Receive feedback feeder routes and stop spacing.
+    <nl/>
+    <fcel/>
+    Metro interchange
+    <fcel/>
+    Transfers can add time when walking links are unclean
+    <fcel/>
+    Improve signs and pedestrian connections.
+    <nl/>
+    <fcel/>
+    Street environment
+    <fcel/>
+    Unsafe crossings can discourage walking.
+    <fcel/>
+    Provide accessible crossings and footpaths.
+    <nl/>
+    <fcel/>
+    Passenger information
+    <fcel/>
+    Unclear arrival information makes planning difficult.
+    <fcel/>
+    Publish consistent real-time updates.
+    <nl/>
+  </table>
+  <heading level="2">
+    <location value="49"/>
+    <location value="300"/>
+    <location value="123"/>
+    <location value="307"/>
+    6. Conclusion
+  </heading>
+  <text>
+    <location value="49"/>
+    <location value="313"/>
+    <location value="455"/>
+    <location value="335"/>
+    A useful urban mobility assessment combines numerical indicators with maps or diagrams, explanatory text, and clearly structured tables. This sample is designed to test extraction of paragraphs, headings, tables, embedded figures, captions, and reading order in a native PDF workflow.
+  </text>
+  <text>
+    <location value="49"/>
+    <location value="342"/>
+    <location value="320"/>
+    <location value="347"/>
+    Note: All data and findings in this sample report are fictional and provided only for testing.
+  </text>
+</doclang>

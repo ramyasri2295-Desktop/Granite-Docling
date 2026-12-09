@@ -1,0 +1,86 @@
+[
+  {
+    "native": {
+      "file_path": "P:\\Granite Docling v2\\data\\input\\native\\sample1_charts_tables.pdf",
+      "num_pages": 2,
+      "total_embedded_chars": 5761,
+      "classification": "native",
+      "pages": [
+        {
+          "page_no": 1,
+          "width_pt": 612.0,
+          "height_pt": 792.0,
+          "embedded_char_count": 3092,
+          "embedded_text_preview": "Table 1: Versions and configuration options considered for each tested asset. * denotes the default setting. Asset Version OCR Layout Tables Docling 2.5.2 EasyOCR*default TableFormer (fast)* Marker 0.",
+          "object_count": 788
+        },
+        {
+          "page_no": 2,
+          "width_pt": 612.0,
+          "height_pt": 792.0,
+          "embedded_char_count": 2669,
+          "embedded_text_preview": "Pdf Parse OCR Layout Table Structure Page Total 10 2 10 1 10 0 10 1 sec/page Pdf Parse OCR Layout Table Structure Page Total 0.0 0.5 1.0 1.5 2.0 2.5 3.0 sec/page x86 CPU M3 Max L4 GPU Figure 4: Contri",
+          "object_count": 358
+        }
+      ]
+    },
+    "scanned": {
+      "file_path": "P:\\Granite Docling v2\\data\\input\\scanned\\sample1_charts_tables_scanned.pdf",
+      "num_pages": 2,
+      "total_embedded_chars": 0,
+      "classification": "scanned",
+      "pages": [
+        {
+          "page_no": 1,
+          "width_pt": 612.0,
+          "height_pt": 792.0,
+          "embedded_char_count": 0,
+          "embedded_text_preview": "",
+          "object_count": 1
+        },
+        {
+          "page_no": 2,
+          "width_pt": 612.0,
+          "height_pt": 792.0,
+          "embedded_char_count": 0,
+          "embedded_text_preview": "",
+          "object_count": 1
+        }
+      ]
+    }
+  },
+  {
+    "native": {
+      "file_path": "P:\\Granite Docling v2\\data\\input\\native\\sample2_arch_layout.pdf",
+      "num_pages": 1,
+      "total_embedded_chars": 3853,
+      "classification": "native",
+      "pages": [
+        {
+          "page_no": 1,
+          "width_pt": 612.0,
+          "height_pt": 792.0,
+          "embedded_char_count": 3853,
+          "embedded_text_preview": "</> Simple Pipeline Parse Markup Format Build Enrich PDF Pipeline Assemble Document Layout Analysis Parse PDF pages Table Structure OCR Use Build Assemble Document Export JSON, Markdown, HTML, Figures",
+          "object_count": 295
+        }
+      ]
+    },
+    "scanned": {
+      "file_path": "P:\\Granite Docling v2\\data\\input\\scanned\\sample2_arch_layout_scanned.pdf",
+      "num_pages": 1,
+      "total_embedded_chars": 0,
+      "classification": "scanned",
+      "pages": [
+        {
+          "page_no": 1,
+          "width_pt": 612.0,
+          "height_pt": 792.0,
+          "embedded_char_count": 0,
+          "embedded_text_preview": "",
+          "object_count": 1
+        }
+      ]
+    }
+  }
+]

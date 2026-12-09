@@ -1,0 +1,427 @@
+{
+  "doc_stem": "sample2_arch_layout",
+  "pdf_type": "native",
+  "input_pdf": "P:\\Granite Docling v2\\data\\input\\native\\sample2_arch_layout.pdf",
+  "inspection": {
+    "file_path": "P:\\Granite Docling v2\\data\\input\\native\\sample2_arch_layout.pdf",
+    "num_pages": 1,
+    "total_embedded_chars": 3853,
+    "classification": "native",
+    "pages": [
+      {
+        "page_no": 1,
+        "width_pt": 612.0,
+        "height_pt": 792.0,
+        "embedded_char_count": 3853,
+        "embedded_text_preview": "</> Simple Pipeline Parse Markup Format Build Enrich PDF Pipeline Assemble Document Layout Analysis Parse PDF pages Table Structure OCR Use Build Assemble Document Export JSON, Markdown, HTML, Figures",
+        "object_count": 295
+      }
+    ]
+  },
+  "status": "success",
+  "errors": [],
+  "model_name": "Granite-Docling-v2-500M",
+  "model_repo_id": "ibm-granite/granite-docling-v2-500m",
+  "model_preset": "granite_docling_v2_500m",
+  "response_format": "doclang",
+  "converter_init_time_sec": 7.665,
+  "conversion_time_sec": 1230.492,
+  "total_vlm_generation_time_sec": 1229.502,
+  "baseline_rss_mb": 1909.83,
+  "peak_rss_mb": 2317.84,
+  "delta_rss_mb": 408.01,
+  "end_rss_mb": 1563.21,
+  "num_pages": 1,
+  "total_tokens_generated": 815,
+  "tokens_per_second": 0.66,
+  "page_metrics": [
+    {
+      "page_no": 1,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "vlm_generation_time_sec": 1229.502,
+      "num_tokens": 815,
+      "stop_reason": "unspecified",
+      "raw_doclang_chars": 5496,
+      "has_doclang_root": true,
+      "raw_doclang_path": "P:\\Granite Docling v2\\data\\output\\native\\sample2_arch_layout\\raw_doclang\\page_001.doclang.xml"
+    }
+  ],
+  "element_counts": {
+    "total_items": 17,
+    "texts": 16,
+    "tables": 0,
+    "pictures": 1,
+    "groups": 1,
+    "key_value_items": 0,
+    "form_items": 0,
+    "label_caption": 1,
+    "label_list_item": 5,
+    "label_picture": 1,
+    "label_section_header": 2,
+    "label_text": 8
+  },
+  "output_paths": {
+    "raw_doclang_dir": "P:\\Granite Docling v2\\data\\output\\native\\sample2_arch_layout\\raw_doclang",
+    "combined_raw_doclang": "P:\\Granite Docling v2\\data\\output\\native\\sample2_arch_layout\\raw_doclang\\combined_raw_doclang.txt",
+    "assembled_doclang": "P:\\Granite Docling v2\\data\\output\\native\\sample2_arch_layout\\raw_doclang\\document_assembled.doclang.xml",
+    "markdown": "P:\\Granite Docling v2\\data\\output\\native\\sample2_arch_layout\\markdown\\sample2_arch_layout.md",
+    "markdown_with_images": "P:\\Granite Docling v2\\data\\output\\native\\sample2_arch_layout\\markdown\\sample2_arch_layout_with_images.md",
+    "json": "P:\\Granite Docling v2\\data\\output\\native\\sample2_arch_layout\\json\\sample2_arch_layout.json",
+    "images_dir": "P:\\Granite Docling v2\\data\\output\\native\\sample2_arch_layout\\images",
+    "saved_page_images": [
+      "P:\\Granite Docling v2\\data\\output\\native\\sample2_arch_layout\\images\\page_001.png"
+    ],
+    "saved_picture_images": [
+      "P:\\Granite Docling v2\\data\\output\\native\\sample2_arch_layout\\images\\picture_001.png"
+    ]
+  },
+  "chart_extraction_time_sec": 2.811,
+  "charts_extracted": 0,
+  "chart_details": [
+    {
+      "is_chart": false,
+      "is_diagram": true,
+      "is_general_image": false,
+      "chart_type": "flow_chart",
+      "title": "Figure 1: Sketch of Docling's pipelines and usage model",
+      "description": "Flowchart showing Docling's PDF Pipeline, Simple Pipeline, Enrichment stage, and Usage/Export capabilities.",
+      "x_axis_label": "",
+      "y_axis_label": "",
+      "legends": [],
+      "categories": [
+        "PDF",
+        "images",
+        "PDF Pipeline",
+        "Parse PDF pages",
+        "OCR",
+        "Layout Analysis",
+        "Table Structure",
+        "Assemble Document",
+        "md, html, AsciiDoc, docx, pptx, xlsx",
+        "Simple Pipeline",
+        "Parse Markup Format",
+        "Assemble Document",
+        "Docling Document",
+        "Export JSON, Markdown, HTML, Figures, ...",
+        "Chunking for RAG"
+      ],
+      "confidence": "0.968",
+      "extraction_sources": [
+        "rapidocr",
+        "opencv",
+        "gemini_vlm"
+      ],
+      "panels": [],
+      "diagram_type": "flow_chart",
+      "extracted_text": [
+        "PDF",
+        "PDF Pipeline",
+        "OCR",
+        "Analysis Layout",
+        "Table Structure",
+        "Export JSON, Markdown, HTML, Figures, ...",
+        "Parse PDF pages",
+        "Assemble Document",
+        "images",
+        "Build",
+        "\u2191W",
+        "ascii",
+        "Simple Pipeline",
+        "Docling Document",
+        "[110] 000",
+        "md",
+        "html AsciiDo",
+        "P pptx",
+        "Chunking for RAG",
+        "docx",
+        "xlsx",
+        "Parse Markup Format Build",
+        "Enrich",
+        "Use",
+        "##",
+        "Adobe",
+        "#",
+        "{;}",
+        "pdt",
+        "Export JSON,",
+        "Markdown,",
+        "Parse PDF",
+        "pages",
+        "Analysis",
+        "Layout",
+        "Structure",
+        "Table",
+        "Document",
+        "Assemble",
+        "Figures,",
+        "HTML,",
+        "</>",
+        "Docling",
+        "html",
+        "AsciiDo",
+        "Chunking",
+        "W",
+        "P",
+        "X",
+        "for RAG",
+        "Parse Markup",
+        "pptx",
+        "Format",
+        "\u4e09",
+        "\u65e5",
+        "...",
+        "[110]",
+        "000",
+        "Layout Analysis",
+        "Parse Markup Format"
+      ],
+      "shapes": [
+        {
+          "shape_type": "box",
+          "text": "PDF Pipeline"
+        },
+        {
+          "shape_type": "box",
+          "text": "Simple Pipeline"
+        },
+        {
+          "shape_type": "box",
+          "text": "Docling Document"
+        },
+        {
+          "shape_type": "box",
+          "text": "Export JSON, Markdown, HTML, Figures, ..."
+        },
+        {
+          "shape_type": "box",
+          "text": "Chunking for RAG"
+        }
+      ],
+      "nodes": [
+        {
+          "node_id": "N1",
+          "node_text": "PDF",
+          "node_shape": "icon",
+          "confidence": 0.95
+        },
+        {
+          "node_id": "N2",
+          "node_text": "images",
+          "node_shape": "icon",
+          "confidence": 0.95
+        },
+        {
+          "node_id": "N3",
+          "node_text": "PDF Pipeline",
+          "node_shape": "box",
+          "confidence": 0.98
+        },
+        {
+          "node_id": "N4",
+          "node_text": "Parse PDF pages",
+          "node_shape": "icon",
+          "confidence": 0.95
+        },
+        {
+          "node_id": "N5",
+          "node_text": "OCR",
+          "node_shape": "icon",
+          "confidence": 0.95
+        },
+        {
+          "node_id": "N6",
+          "node_text": "Layout Analysis",
+          "node_shape": "icon",
+          "confidence": 0.95
+        },
+        {
+          "node_id": "N7",
+          "node_text": "Table Structure",
+          "node_shape": "icon",
+          "confidence": 0.95
+        },
+        {
+          "node_id": "N8",
+          "node_text": "Assemble Document",
+          "node_shape": "icon",
+          "confidence": 0.95
+        },
+        {
+          "node_id": "N9",
+          "node_text": "md, html, AsciiDoc, docx, pptx, xlsx",
+          "node_shape": "icon",
+          "confidence": 0.95
+        },
+        {
+          "node_id": "N10",
+          "node_text": "Simple Pipeline",
+          "node_shape": "box",
+          "confidence": 0.98
+        },
+        {
+          "node_id": "N11",
+          "node_text": "Parse Markup Format",
+          "node_shape": "icon",
+          "confidence": 0.95
+        },
+        {
+          "node_id": "N12",
+          "node_text": "Assemble Document",
+          "node_shape": "icon",
+          "confidence": 0.95
+        },
+        {
+          "node_id": "N13",
+          "node_text": "Docling Document",
+          "node_shape": "box",
+          "confidence": 0.98
+        },
+        {
+          "node_id": "N14",
+          "node_text": "Export JSON, Markdown, HTML, Figures, ...",
+          "node_shape": "box",
+          "confidence": 0.95
+        },
+        {
+          "node_id": "N15",
+          "node_text": "Chunking for RAG",
+          "node_shape": "box",
+          "confidence": 0.95
+        }
+      ],
+      "connections": [
+        {
+          "source_id": "N1",
+          "source_text": "PDF",
+          "target_id": "N3",
+          "target_text": "PDF Pipeline",
+          "directed": true,
+          "relation": "leads_to",
+          "connector_type": "arrow",
+          "confidence": 0.95
+        },
+        {
+          "source_id": "N2",
+          "source_text": "images",
+          "target_id": "N3",
+          "target_text": "PDF Pipeline",
+          "directed": true,
+          "relation": "leads_to",
+          "connector_type": "arrow",
+          "confidence": 0.95
+        },
+        {
+          "source_id": "N3",
+          "source_text": "PDF Pipeline",
+          "target_id": "N13",
+          "target_text": "Docling Document",
+          "directed": true,
+          "relation": "leads_to",
+          "connector_type": "arrow",
+          "confidence": 0.95
+        },
+        {
+          "source_id": "N10",
+          "source_text": "Simple Pipeline",
+          "target_id": "N13",
+          "target_text": "Docling Document",
+          "directed": true,
+          "relation": "leads_to",
+          "connector_type": "arrow",
+          "confidence": 0.95
+        },
+        {
+          "source_id": "N13",
+          "source_text": "Docling Document",
+          "target_id": "N14",
+          "target_text": "Export JSON, Markdown, HTML, Figures, ...",
+          "directed": true,
+          "relation": "leads_to",
+          "connector_type": "arrow",
+          "confidence": 0.95
+        },
+        {
+          "source_id": "N13",
+          "source_text": "Docling Document",
+          "target_id": "N15",
+          "target_text": "Chunking for RAG",
+          "directed": true,
+          "relation": "leads_to",
+          "connector_type": "arrow",
+          "confidence": 0.95
+        }
+      ],
+      "relationships": [
+        "PDF and images feed into PDF Pipeline",
+        "PDF Pipeline and Simple Pipeline build Docling Document",
+        "Docling Document can be enriched and used for export or RAG chunking"
+      ],
+      "notes": [
+        "The figure illustrates the end-to-end flow from unstructured documents to structured Docling representations and downstream usage."
+      ],
+      "labels_detected": [
+        "PDF",
+        "PDF Pipeline",
+        "OCR",
+        "Analysis Layout",
+        "Table Structure",
+        "Export JSON, Markdown, HTML, Figures, ...",
+        "Parse PDF pages",
+        "Assemble Document",
+        "images",
+        "Build",
+        "\u2191W",
+        "ascii",
+        "Simple Pipeline",
+        "Docling Document",
+        "[110] 000",
+        "md",
+        "html AsciiDo",
+        "P pptx",
+        "Chunking for RAG",
+        "docx",
+        "xlsx",
+        "Parse Markup Format Build",
+        "Enrich",
+        "Use",
+        "##",
+        "Adobe",
+        "#",
+        "{;}",
+        "pdt",
+        "Export JSON,",
+        "Markdown,",
+        "Parse PDF",
+        "pages",
+        "Analysis",
+        "Layout",
+        "Structure",
+        "Table",
+        "Document",
+        "Assemble",
+        "Figures,",
+        "HTML,",
+        "</>",
+        "Docling",
+        "html",
+        "AsciiDo",
+        "Chunking",
+        "W",
+        "P",
+        "X",
+        "for RAG",
+        "Parse Markup",
+        "pptx",
+        "Format",
+        "\u4e09",
+        "\u65e5",
+        "...",
+        "[110]",
+        "000",
+        "Layout Analysis",
+        "Parse Markup Format"
+      ]
+    }
+  ]
+}

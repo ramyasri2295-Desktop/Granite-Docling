@@ -1,0 +1,471 @@
+{
+  "doc_stem": "sample_scanned_report",
+  "pdf_type": "scanned",
+  "input_pdf": "P:\\Granite Docling v2\\data\\input\\scanned\\sample_scanned_report.pdf",
+  "inspection": {
+    "file_path": "P:\\Granite Docling v2\\data\\input\\scanned\\sample_scanned_report.pdf",
+    "num_pages": 3,
+    "total_embedded_chars": 0,
+    "classification": "scanned",
+    "pages": [
+      {
+        "page_no": 1,
+        "width_pt": 595.28,
+        "height_pt": 841.89,
+        "embedded_char_count": 0,
+        "embedded_text_preview": "",
+        "object_count": 1
+      },
+      {
+        "page_no": 2,
+        "width_pt": 595.28,
+        "height_pt": 841.89,
+        "embedded_char_count": 0,
+        "embedded_text_preview": "",
+        "object_count": 1
+      },
+      {
+        "page_no": 3,
+        "width_pt": 595.28,
+        "height_pt": 841.89,
+        "embedded_char_count": 0,
+        "embedded_text_preview": "",
+        "object_count": 1
+      }
+    ]
+  },
+  "status": "success",
+  "errors": [],
+  "model_name": "Granite-Docling-v2-500M",
+  "model_repo_id": "ibm-granite/granite-docling-v2-500m",
+  "model_preset": "granite_docling_v2_500m",
+  "response_format": "doclang",
+  "converter_init_time_sec": 7.665,
+  "conversion_time_sec": 204.088,
+  "total_vlm_generation_time_sec": 201.233,
+  "baseline_rss_mb": 1290.45,
+  "peak_rss_mb": 2006.05,
+  "delta_rss_mb": 715.6,
+  "end_rss_mb": 1419.23,
+  "num_pages": 3,
+  "total_tokens_generated": 501,
+  "tokens_per_second": 2.49,
+  "page_metrics": [
+    {
+      "page_no": 1,
+      "width_pt": 595.28,
+      "height_pt": 841.89,
+      "vlm_generation_time_sec": 67.078,
+      "num_tokens": 166,
+      "stop_reason": "unspecified",
+      "raw_doclang_chars": 1598,
+      "has_doclang_root": true,
+      "raw_doclang_path": "P:\\Granite Docling v2\\data\\output\\scanned\\sample_scanned_report\\raw_doclang\\page_001.doclang.xml"
+    },
+    {
+      "page_no": 2,
+      "width_pt": 595.28,
+      "height_pt": 841.89,
+      "vlm_generation_time_sec": 67.078,
+      "num_tokens": 217,
+      "stop_reason": "unspecified",
+      "raw_doclang_chars": 1846,
+      "has_doclang_root": true,
+      "raw_doclang_path": "P:\\Granite Docling v2\\data\\output\\scanned\\sample_scanned_report\\raw_doclang\\page_002.doclang.xml"
+    },
+    {
+      "page_no": 3,
+      "width_pt": 595.28,
+      "height_pt": 841.89,
+      "vlm_generation_time_sec": 67.078,
+      "num_tokens": 118,
+      "stop_reason": "unspecified",
+      "raw_doclang_chars": 1324,
+      "has_doclang_root": true,
+      "raw_doclang_path": "P:\\Granite Docling v2\\data\\output\\scanned\\sample_scanned_report\\raw_doclang\\page_003.doclang.xml"
+    }
+  ],
+  "element_counts": {
+    "total_items": 27,
+    "texts": 24,
+    "tables": 1,
+    "pictures": 3,
+    "groups": 1,
+    "key_value_items": 0,
+    "form_items": 0,
+    "label_caption": 3,
+    "label_list_item": 3,
+    "label_picture": 3,
+    "label_section_header": 9,
+    "label_table": 1,
+    "label_text": 8
+  },
+  "output_paths": {
+    "raw_doclang_dir": "P:\\Granite Docling v2\\data\\output\\scanned\\sample_scanned_report\\raw_doclang",
+    "combined_raw_doclang": "P:\\Granite Docling v2\\data\\output\\scanned\\sample_scanned_report\\raw_doclang\\combined_raw_doclang.txt",
+    "assembled_doclang": "P:\\Granite Docling v2\\data\\output\\scanned\\sample_scanned_report\\raw_doclang\\document_assembled.doclang.xml",
+    "markdown": "P:\\Granite Docling v2\\data\\output\\scanned\\sample_scanned_report\\markdown\\sample_scanned_report.md",
+    "markdown_with_images": "P:\\Granite Docling v2\\data\\output\\scanned\\sample_scanned_report\\markdown\\sample_scanned_report_with_images.md",
+    "json": "P:\\Granite Docling v2\\data\\output\\scanned\\sample_scanned_report\\json\\sample_scanned_report.json",
+    "images_dir": "P:\\Granite Docling v2\\data\\output\\scanned\\sample_scanned_report\\images",
+    "saved_page_images": [
+      "P:\\Granite Docling v2\\data\\output\\scanned\\sample_scanned_report\\images\\page_001.png",
+      "P:\\Granite Docling v2\\data\\output\\scanned\\sample_scanned_report\\images\\page_002.png",
+      "P:\\Granite Docling v2\\data\\output\\scanned\\sample_scanned_report\\images\\page_003.png"
+    ],
+    "saved_picture_images": [
+      "P:\\Granite Docling v2\\data\\output\\scanned\\sample_scanned_report\\images\\picture_001.png",
+      "P:\\Granite Docling v2\\data\\output\\scanned\\sample_scanned_report\\images\\picture_002.png",
+      "P:\\Granite Docling v2\\data\\output\\scanned\\sample_scanned_report\\images\\picture_003.png"
+    ]
+  },
+  "chart_extraction_time_sec": 4.528,
+  "charts_extracted": 1,
+  "chart_details": [
+    {
+      "is_chart": false,
+      "is_diagram": false,
+      "is_general_image": true,
+      "chart_type": "illustration",
+      "title": "Typical two-lane access road (illustrative)",
+      "description": "An illustration showing a typical two-lane access road in perspective view, with trees or lamp posts on either side.",
+      "x_axis_label": "",
+      "y_axis_label": "",
+      "legends": [],
+      "categories": [],
+      "confidence": "0.95",
+      "extraction_sources": [
+        "rapidocr",
+        "gemini_vlm"
+      ],
+      "panels": [],
+      "visual_elements": [
+        {
+          "element": "road",
+          "role": "main subject",
+          "confidence": 0.95
+        },
+        {
+          "element": "center line",
+          "role": "road marking",
+          "confidence": 0.9
+        },
+        {
+          "element": "trees/lamp posts",
+          "role": "scenery",
+          "confidence": 0.85
+        }
+      ],
+      "extracted_text": [
+        "Figure 1. Typical two-lane access road (illustrative)"
+      ],
+      "labels_detected": [
+        "Figure 1. Typical two-lane access road (illustrative)"
+      ]
+    },
+    {
+      "is_chart": true,
+      "is_diagram": false,
+      "is_general_image": false,
+      "chart_type": "bar_chart",
+      "title": "Count of surveyed segments by condition",
+      "description": "Bar chart showing the count of surveyed segments categorized by condition (Good, Fair, Poor, Very poor).",
+      "x_axis_label": "",
+      "y_axis_label": "",
+      "legends": [
+        "Value"
+      ],
+      "categories": [
+        "Good",
+        "Fair",
+        "Poor",
+        "Very poor"
+      ],
+      "confidence": "0.943",
+      "extraction_sources": [
+        "rapidocr",
+        "opencv",
+        "gemini_vlm"
+      ],
+      "panels": [
+        {
+          "chart_type": "bar_chart",
+          "title": "Count of surveyed segments by condition",
+          "x_axis_label": "",
+          "y_axis_label": "",
+          "legends": [
+            "Value"
+          ],
+          "categories": [
+            "Good",
+            "Fair",
+            "Poor",
+            "Very poor"
+          ],
+          "data_series": [
+            {
+              "series_name": "Value",
+              "points": [
+                {
+                  "point_label": "Fair",
+                  "point_value": "11.0",
+                  "percentage": "34.4"
+                },
+                {
+                  "point_label": "Very poor",
+                  "point_value": "9.0",
+                  "percentage": "28.1"
+                },
+                {
+                  "point_label": "Good",
+                  "point_value": "7.0",
+                  "percentage": "21.9"
+                },
+                {
+                  "point_label": "Poor",
+                  "point_value": "5.0",
+                  "percentage": "15.6"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "extracted_text": [
+        "11",
+        "9",
+        "7",
+        "5",
+        "Good",
+        "Fair",
+        "Poor",
+        "Very poor"
+      ]
+    },
+    {
+      "is_chart": false,
+      "is_diagram": true,
+      "is_general_image": false,
+      "chart_type": "network_diagram",
+      "title": "Technical Review Report | Page 3",
+      "description": "A network diagram consisting of 7 nodes labeled J1 through J7 connected by undirected lines.",
+      "x_axis_label": "",
+      "y_axis_label": "",
+      "legends": [],
+      "categories": [
+        "J1",
+        "J2",
+        "J3",
+        "J4",
+        "J5",
+        "J6",
+        "J7"
+      ],
+      "confidence": "0.975",
+      "extraction_sources": [
+        "rapidocr",
+        "opencv",
+        "gemini_vlm"
+      ],
+      "panels": [],
+      "diagram_type": "network_diagram",
+      "extracted_text": [
+        "J2",
+        "J4",
+        "Q",
+        "J3",
+        ")J7",
+        "J5",
+        "J6",
+        "J1",
+        "J7"
+      ],
+      "shapes": [
+        {
+          "shape_type": "circle",
+          "text": "J1"
+        },
+        {
+          "shape_type": "circle",
+          "text": "J2"
+        },
+        {
+          "shape_type": "circle",
+          "text": "J3"
+        },
+        {
+          "shape_type": "circle",
+          "text": "J4"
+        },
+        {
+          "shape_type": "circle",
+          "text": "J5"
+        },
+        {
+          "shape_type": "circle",
+          "text": "J6"
+        },
+        {
+          "shape_type": "circle",
+          "text": "J7"
+        }
+      ],
+      "nodes": [
+        {
+          "node_id": "N1",
+          "node_text": "J1",
+          "node_shape": "circle",
+          "confidence": 0.95
+        },
+        {
+          "node_id": "N2",
+          "node_text": "J2",
+          "node_shape": "circle",
+          "confidence": 0.95
+        },
+        {
+          "node_id": "N3",
+          "node_text": "J3",
+          "node_shape": "circle",
+          "confidence": 0.95
+        },
+        {
+          "node_id": "N4",
+          "node_text": "J4",
+          "node_shape": "circle",
+          "confidence": 0.95
+        },
+        {
+          "node_id": "N5",
+          "node_text": "J5",
+          "node_shape": "circle",
+          "confidence": 0.95
+        },
+        {
+          "node_id": "N6",
+          "node_text": "J6",
+          "node_shape": "circle",
+          "confidence": 0.95
+        },
+        {
+          "node_id": "N7",
+          "node_text": "J7",
+          "node_shape": "circle",
+          "confidence": 0.95
+        }
+      ],
+      "connections": [
+        {
+          "source_id": "N1",
+          "source_text": "J1",
+          "target_id": "N2",
+          "target_text": "J2",
+          "directed": false,
+          "relation": "connected_to",
+          "connector_type": "line",
+          "confidence": 0.95
+        },
+        {
+          "source_id": "N1",
+          "source_text": "J1",
+          "target_id": "N5",
+          "target_text": "J5",
+          "directed": false,
+          "relation": "connected_to",
+          "connector_type": "line",
+          "confidence": 0.95
+        },
+        {
+          "source_id": "N2",
+          "source_text": "J2",
+          "target_id": "N5",
+          "target_text": "J5",
+          "directed": false,
+          "relation": "connected_to",
+          "connector_type": "line",
+          "confidence": 0.95
+        },
+        {
+          "source_id": "N2",
+          "source_text": "J2",
+          "target_id": "N3",
+          "target_text": "J3",
+          "directed": false,
+          "relation": "connected_to",
+          "connector_type": "line",
+          "confidence": 0.95
+        },
+        {
+          "source_id": "N2",
+          "source_text": "J2",
+          "target_id": "N6",
+          "target_text": "J6",
+          "directed": false,
+          "relation": "connected_to",
+          "connector_type": "line",
+          "confidence": 0.95
+        },
+        {
+          "source_id": "N3",
+          "source_text": "J3",
+          "target_id": "N4",
+          "target_text": "J4",
+          "directed": false,
+          "relation": "connected_to",
+          "connector_type": "line",
+          "confidence": 0.95
+        },
+        {
+          "source_id": "N3",
+          "source_text": "J3",
+          "target_id": "N6",
+          "target_text": "J6",
+          "directed": false,
+          "relation": "connected_to",
+          "connector_type": "line",
+          "confidence": 0.95
+        },
+        {
+          "source_id": "N4",
+          "source_text": "J4",
+          "target_id": "N7",
+          "target_text": "J7",
+          "directed": false,
+          "relation": "connected_to",
+          "connector_type": "line",
+          "confidence": 0.95
+        },
+        {
+          "source_id": "N6",
+          "source_text": "J6",
+          "target_id": "N7",
+          "target_text": "J7",
+          "directed": false,
+          "relation": "connected_to",
+          "connector_type": "line",
+          "confidence": 0.95
+        }
+      ],
+      "relationships": [
+        "J1 is connected to J2 and J5",
+        "J2 is connected to J1, J5, J3, and J6",
+        "J3 is connected to J2, J4, and J6",
+        "J4 is connected to J3 and J7",
+        "J5 is connected to J1 and J2",
+        "J6 is connected to J2, J3, and J7",
+        "J7 is connected to J4 and J6"
+      ],
+      "labels_detected": [
+        "J2",
+        "J4",
+        "Q",
+        "J3",
+        ")J7",
+        "J5",
+        "J6",
+        "J1",
+        "J7"
+      ]
+    }
+  ]
+}

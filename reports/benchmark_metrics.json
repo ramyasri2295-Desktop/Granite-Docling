@@ -1,0 +1,4701 @@
+{
+  "environment": {
+    "timestamp_utc": "2026-12-08T11:56:04.374903+00:00",
+    "os": "Windows-11-10.0.26300-SP0",
+    "python_version": "3.13.14",
+    "cpu_logical_cores": 8,
+    "total_ram_gb": 15.8,
+    "docling_version": "2.156.0",
+    "transformers_version": "5.26.0",
+    "torch_version": "2.15.0+cpu",
+    "cuda_available": false
+  },
+  "records": [
+    {
+      "doc_stem": "native_pdf_with_images_tables_graphs",
+      "pdf_type": "native",
+      "input_pdf": "P:\\Granite Docling v2\\data\\input\\native\\native_pdf_with_images_tables_graphs.pdf",
+      "inspection": {
+        "file_path": "P:\\Granite Docling v2\\data\\input\\native\\native_pdf_with_images_tables_graphs.pdf",
+        "num_pages": 3,
+        "total_embedded_chars": 2404,
+        "classification": "native",
+        "pages": [
+          {
+            "page_no": 1,
+            "width_pt": 595.28,
+            "height_pt": 841.89,
+            "embedded_char_count": 1193,
+            "embedded_text_preview": "Bengaluru Urban Mobility: A Sample Data Report Native PDF sample containing selectable text, embedded images, tables, charts and a process diagram 1. Executive Summary This report presents a fictional",
+            "object_count": 43
+          },
+          {
+            "page_no": 2,
+            "width_pt": 595.28,
+            "height_pt": 841.89,
+            "embedded_char_count": 92,
+            "embedded_text_preview": "Month Ridership (thousand passengers) Change from previous month May 63 +8.6% June 71 +12.7%",
+            "object_count": 22
+          },
+          {
+            "page_no": 3,
+            "width_pt": 595.28,
+            "height_pt": 841.89,
+            "embedded_char_count": 1119,
+            "embedded_text_preview": "4. Estimated Travel Mode Share The pie chart illustrates a hypothetical distribution of daily travel modes. Bus and metro together account for 70% of the sample distribution. Figure 3. Estimated trave",
+            "object_count": 37
+          }
+        ]
+      },
+      "status": "success",
+      "errors": [],
+      "model_name": "Granite-Docling-v2-500M",
+      "model_repo_id": "ibm-granite/granite-docling-v2-500m",
+      "model_preset": "granite_docling_v2_500m",
+      "response_format": "doclang",
+      "converter_init_time_sec": 26.252,
+      "conversion_time_sec": 440.321,
+      "total_vlm_generation_time_sec": 433.621,
+      "baseline_rss_mb": 1649.68,
+      "peak_rss_mb": 2525.68,
+      "delta_rss_mb": 876.0,
+      "end_rss_mb": 1878.78,
+      "num_pages": 3,
+      "total_tokens_generated": 731,
+      "tokens_per_second": 1.69,
+      "page_metrics": [
+        {
+          "page_no": 1,
+          "width_pt": 595.28,
+          "height_pt": 841.89,
+          "vlm_generation_time_sec": 144.54,
+          "num_tokens": 399,
+          "stop_reason": "unspecified",
+          "raw_doclang_chars": 3549,
+          "has_doclang_root": true,
+          "raw_doclang_path": "P:\\Granite Docling v2\\data\\output\\native\\native_pdf_with_images_tables_graphs\\raw_doclang\\page_001.doclang.xml"
+        },
+        {
+          "page_no": 2,
+          "width_pt": 595.28,
+          "height_pt": 841.89,
+          "vlm_generation_time_sec": 144.54,
+          "num_tokens": 47,
+          "stop_reason": "unspecified",
+          "raw_doclang_chars": 285,
+          "has_doclang_root": true,
+          "raw_doclang_path": "P:\\Granite Docling v2\\data\\output\\native\\native_pdf_with_images_tables_graphs\\raw_doclang\\page_002.doclang.xml"
+        },
+        {
+          "page_no": 3,
+          "width_pt": 595.28,
+          "height_pt": 841.89,
+          "vlm_generation_time_sec": 144.54,
+          "num_tokens": 285,
+          "stop_reason": "unspecified",
+          "raw_doclang_chars": 2397,
+          "has_doclang_root": true,
+          "raw_doclang_path": "P:\\Granite Docling v2\\data\\output\\native\\native_pdf_with_images_tables_graphs\\raw_doclang\\page_003.doclang.xml"
+        }
+      ],
+      "element_counts": {
+        "total_items": 30,
+        "texts": 24,
+        "tables": 3,
+        "pictures": 3,
+        "groups": 0,
+        "key_value_items": 0,
+        "form_items": 0,
+        "label_caption": 1,
+        "label_picture": 3,
+        "label_section_header": 7,
+        "label_table": 3,
+        "label_text": 16
+      },
+      "output_paths": {
+        "raw_doclang_dir": "P:\\Granite Docling v2\\data\\output\\native\\native_pdf_with_images_tables_graphs\\raw_doclang",
+        "combined_raw_doclang": "P:\\Granite Docling v2\\data\\output\\native\\native_pdf_with_images_tables_graphs\\raw_doclang\\combined_raw_doclang.txt",
+        "assembled_doclang": "P:\\Granite Docling v2\\data\\output\\native\\native_pdf_with_images_tables_graphs\\raw_doclang\\document_assembled.doclang.xml",
+        "markdown": "P:\\Granite Docling v2\\data\\output\\native\\native_pdf_with_images_tables_graphs\\markdown\\native_pdf_with_images_tables_graphs.md",
+        "markdown_with_images": "P:\\Granite Docling v2\\data\\output\\native\\native_pdf_with_images_tables_graphs\\markdown\\native_pdf_with_images_tables_graphs_with_images.md",
+        "json": "P:\\Granite Docling v2\\data\\output\\native\\native_pdf_with_images_tables_graphs\\json\\native_pdf_with_images_tables_graphs.json",
+        "images_dir": "P:\\Granite Docling v2\\data\\output\\native\\native_pdf_with_images_tables_graphs\\images",
+        "saved_page_images": [
+          "P:\\Granite Docling v2\\data\\output\\native\\native_pdf_with_images_tables_graphs\\images\\page_001.png",
+          "P:\\Granite Docling v2\\data\\output\\native\\native_pdf_with_images_tables_graphs\\images\\page_002.png",
+          "P:\\Granite Docling v2\\data\\output\\native\\native_pdf_with_images_tables_graphs\\images\\page_003.png"
+        ],
+        "saved_picture_images": [
+          "P:\\Granite Docling v2\\data\\output\\native\\native_pdf_with_images_tables_graphs\\images\\picture_001.png",
+          "P:\\Granite Docling v2\\data\\output\\native\\native_pdf_with_images_tables_graphs\\images\\picture_002.png",
+          "P:\\Granite Docling v2\\data\\output\\native\\native_pdf_with_images_tables_graphs\\images\\picture_003.png"
+        ]
+      },
+      "chart_extraction_time_sec": 18.714,
+      "charts_extracted": 2,
+      "chart_details": [
+        {
+          "is_chart": false,
+          "is_diagram": true,
+          "is_general_image": false,
+          "chart_type": "flow_chart",
+          "title": "",
+          "description": "A simple linear flow chart showing the stages of commuting from residential areas to the workplace via feeder bus and metro station.",
+          "x_axis_label": "",
+          "y_axis_label": "",
+          "legends": [],
+          "categories": [
+            "Residential areas",
+            "Feeder bus",
+            "Metro station",
+            "Workplace / destination"
+          ],
+          "confidence": "0.988",
+          "extraction_sources": [
+            "rapidocr",
+            "opencv",
+            "gemini_vlm"
+          ],
+          "panels": [],
+          "diagram_type": "flow_chart",
+          "extracted_text": [
+            "Residential areas",
+            "Feeder bus",
+            "Metro station",
+            "Workplace / destination",
+            "Residential",
+            "Feeder",
+            "Metro",
+            "Workplace /",
+            "areas",
+            "bus",
+            "station",
+            "destination"
+          ],
+          "shapes": [
+            {
+              "shape_type": "box",
+              "text": "Residential areas"
+            },
+            {
+              "shape_type": "box",
+              "text": "Feeder bus"
+            },
+            {
+              "shape_type": "box",
+              "text": "Metro station"
+            },
+            {
+              "shape_type": "box",
+              "text": "Workplace / destination"
+            }
+          ],
+          "nodes": [
+            {
+              "node_id": "N1",
+              "node_text": "Residential areas",
+              "node_shape": "box",
+              "confidence": 0.99
+            },
+            {
+              "node_id": "N2",
+              "node_text": "Feeder bus",
+              "node_shape": "box",
+              "confidence": 0.99
+            },
+            {
+              "node_id": "N3",
+              "node_text": "Metro station",
+              "node_shape": "box",
+              "confidence": 0.99
+            },
+            {
+              "node_id": "N4",
+              "node_text": "Workplace / destination",
+              "node_shape": "box",
+              "confidence": 0.99
+            }
+          ],
+          "connections": [
+            {
+              "source_id": "N1",
+              "source_text": "Residential areas",
+              "target_id": "N2",
+              "target_text": "Feeder bus",
+              "directed": true,
+              "relation": "leads_to",
+              "connector_type": "arrow",
+              "confidence": 0.99
+            },
+            {
+              "source_id": "N2",
+              "source_text": "Feeder bus",
+              "target_id": "N3",
+              "target_text": "Metro station",
+              "directed": true,
+              "relation": "leads_to",
+              "connector_type": "arrow",
+              "confidence": 0.99
+            },
+            {
+              "source_id": "N3",
+              "source_text": "Metro station",
+              "target_id": "N4",
+              "target_text": "Workplace / destination",
+              "directed": true,
+              "relation": "leads_to",
+              "connector_type": "arrow",
+              "confidence": 0.99
+            }
+          ],
+          "relationships": [
+            "Residential areas leads to Feeder bus",
+            "Feeder bus leads to Metro station",
+            "Metro station leads to Workplace / destination"
+          ],
+          "labels_detected": [
+            "Residential areas",
+            "Feeder bus",
+            "Metro station",
+            "Workplace / destination",
+            "Residential",
+            "Feeder",
+            "Metro",
+            "Workplace /",
+            "areas",
+            "bus",
+            "station",
+            "destination"
+          ]
+        },
+        {
+          "is_chart": true,
+          "is_diagram": false,
+          "is_general_image": false,
+          "chart_type": "bar_chart",
+          "title": "Monthly Public Transport Ridership",
+          "description": "A bar chart showing monthly public transport ridership in thousands of passengers from January to June.",
+          "x_axis_label": "Month",
+          "y_axis_label": "Ridership (thousand passengers)",
+          "legends": [
+            "Series 1"
+          ],
+          "categories": [
+            "Jan",
+            "Feb",
+            "Mar",
+            "Apr",
+            "May",
+            "Jun"
+          ],
+          "confidence": "0.956",
+          "extraction_sources": [
+            "rapidocr",
+            "opencv",
+            "gemini_vlm"
+          ],
+          "panels": [
+            {
+              "chart_type": "bar_chart",
+              "title": "Monthly Public Transport Ridership",
+              "x_axis_label": "Month",
+              "y_axis_label": "Ridership (thousand passengers)",
+              "legends": [
+                "Series 1"
+              ],
+              "categories": [
+                "Jan",
+                "Feb",
+                "Mar",
+                "Apr",
+                "May",
+                "Jun"
+              ],
+              "data_series": [
+                {
+                  "series_name": "Series 1",
+                  "points": [
+                    {
+                      "point_label": "Jun",
+                      "point_value": "71.212",
+                      "percentage": "21.3"
+                    },
+                    {
+                      "point_label": "May",
+                      "point_value": "63.03",
+                      "percentage": "18.9"
+                    },
+                    {
+                      "point_label": "Apr",
+                      "point_value": "58.182",
+                      "percentage": "17.4"
+                    },
+                    {
+                      "point_label": "Mar",
+                      "point_value": "51.212",
+                      "percentage": "15.3"
+                    },
+                    {
+                      "point_label": "Feb",
+                      "point_value": "48.182",
+                      "percentage": "14.4"
+                    },
+                    {
+                      "point_label": "Jan",
+                      "point_value": "42.121",
+                      "percentage": "12.6"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "extracted_text": [
+            "Monthly Public Transport Ridership",
+            "Ridership (thousand passengers)",
+            "60",
+            "40",
+            "20",
+            "0",
+            "Jan",
+            "Feb",
+            "Mar",
+            "Apr",
+            "May",
+            "Jun",
+            "Month"
+          ]
+        },
+        {
+          "is_chart": true,
+          "is_diagram": false,
+          "is_general_image": false,
+          "chart_type": "pie_chart",
+          "title": "Estimated Mode Share",
+          "description": "A pie chart showing the estimated mode share percentages for Bus, Metro, Private vehicle, and Walking/Cycling.",
+          "x_axis_label": "",
+          "y_axis_label": "",
+          "legends": [
+            "Bus",
+            "Walking/Cycling",
+            "Private vehicle",
+            "Metro"
+          ],
+          "categories": [
+            "Bus",
+            "Walking/Cycling",
+            "Private vehicle",
+            "Metro"
+          ],
+          "confidence": "0.955",
+          "extraction_sources": [
+            "rapidocr",
+            "opencv",
+            "gemini_vlm"
+          ],
+          "panels": [
+            {
+              "chart_type": "pie_chart",
+              "title": "Estimated Mode Share",
+              "x_axis_label": "",
+              "y_axis_label": "",
+              "legends": [
+                "Bus",
+                "Walking/Cycling",
+                "Private vehicle",
+                "Metro"
+              ],
+              "categories": [
+                "Bus",
+                "Walking/Cycling",
+                "Private vehicle",
+                "Metro"
+              ],
+              "data_series": [
+                {
+                  "series_name": "slices",
+                  "points": [
+                    {
+                      "point_label": "Bus",
+                      "point_value": "38.0",
+                      "percentage": "38.0",
+                      "share_pct_est": "37.5"
+                    },
+                    {
+                      "point_label": "Walking/Cycling",
+                      "point_value": "8.0",
+                      "percentage": "8.0",
+                      "share_pct_est": "7.5"
+                    },
+                    {
+                      "point_label": "Private vehicle",
+                      "point_value": "22.0",
+                      "percentage": "22.0",
+                      "share_pct_est": "21.5"
+                    },
+                    {
+                      "point_label": "Metro",
+                      "point_value": "32.0",
+                      "percentage": "32.0",
+                      "share_pct_est": "31.8"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "extracted_text": [
+            "Walking/Cycling",
+            "8%",
+            "Bus",
+            "Private vehicle",
+            "38%",
+            "22%",
+            "32%",
+            "Metro"
+          ]
+        }
+      ]
+    },
+    {
+      "doc_stem": "sample1_charts_tables",
+      "pdf_type": "native",
+      "input_pdf": "P:\\Granite Docling v2\\data\\input\\native\\sample1_charts_tables.pdf",
+      "inspection": {
+        "file_path": "P:\\Granite Docling v2\\data\\input\\native\\sample1_charts_tables.pdf",
+        "num_pages": 2,
+        "total_embedded_chars": 5761,
+        "classification": "native",
+        "pages": [
+          {
+            "page_no": 1,
+            "width_pt": 612.0,
+            "height_pt": 792.0,
+            "embedded_char_count": 3092,
+            "embedded_text_preview": "Table 1: Versions and configuration options considered for each tested asset. * denotes the default setting. Asset Version OCR Layout Tables Docling 2.5.2 EasyOCR*default TableFormer (fast)* Marker 0.",
+            "object_count": 788
+          },
+          {
+            "page_no": 2,
+            "width_pt": 612.0,
+            "height_pt": 792.0,
+            "embedded_char_count": 2669,
+            "embedded_text_preview": "Pdf Parse OCR Layout Table Structure Page Total 10 2 10 1 10 0 10 1 sec/page Pdf Parse OCR Layout Table Structure Page Total 0.0 0.5 1.0 1.5 2.0 2.5 3.0 sec/page x86 CPU M3 Max L4 GPU Figure 4: Contri",
+            "object_count": 358
+          }
+        ]
+      },
+      "status": "success",
+      "errors": [],
+      "model_name": "Granite-Docling-v2-500M",
+      "model_repo_id": "ibm-granite/granite-docling-v2-500m",
+      "model_preset": "granite_docling_v2_500m",
+      "response_format": "doclang",
+      "converter_init_time_sec": 7.665,
+      "conversion_time_sec": 212.225,
+      "total_vlm_generation_time_sec": 210.795,
+      "baseline_rss_mb": 1841.97,
+      "peak_rss_mb": 2805.67,
+      "delta_rss_mb": 963.7,
+      "end_rss_mb": 2034.61,
+      "num_pages": 2,
+      "total_tokens_generated": 1407,
+      "tokens_per_second": 6.67,
+      "page_metrics": [
+        {
+          "page_no": 1,
+          "width_pt": 612.0,
+          "height_pt": 792.0,
+          "vlm_generation_time_sec": 105.397,
+          "num_tokens": 853,
+          "stop_reason": "unspecified",
+          "raw_doclang_chars": 6582,
+          "has_doclang_root": true,
+          "raw_doclang_path": "P:\\Granite Docling v2\\data\\output\\native\\sample1_charts_tables\\raw_doclang\\page_001.doclang.xml"
+        },
+        {
+          "page_no": 2,
+          "width_pt": 612.0,
+          "height_pt": 792.0,
+          "vlm_generation_time_sec": 105.397,
+          "num_tokens": 554,
+          "stop_reason": "unspecified",
+          "raw_doclang_chars": 3603,
+          "has_doclang_root": true,
+          "raw_doclang_path": "P:\\Granite Docling v2\\data\\output\\native\\sample1_charts_tables\\raw_doclang\\page_002.doclang.xml"
+        }
+      ],
+      "element_counts": {
+        "total_items": 43,
+        "texts": 37,
+        "tables": 1,
+        "pictures": 5,
+        "groups": 1,
+        "key_value_items": 0,
+        "form_items": 0,
+        "label_caption": 6,
+        "label_list_item": 3,
+        "label_picture": 5,
+        "label_section_header": 3,
+        "label_table": 1,
+        "label_text": 25
+      },
+      "output_paths": {
+        "raw_doclang_dir": "P:\\Granite Docling v2\\data\\output\\native\\sample1_charts_tables\\raw_doclang",
+        "combined_raw_doclang": "P:\\Granite Docling v2\\data\\output\\native\\sample1_charts_tables\\raw_doclang\\combined_raw_doclang.txt",
+        "assembled_doclang": "P:\\Granite Docling v2\\data\\output\\native\\sample1_charts_tables\\raw_doclang\\document_assembled.doclang.xml",
+        "markdown": "P:\\Granite Docling v2\\data\\output\\native\\sample1_charts_tables\\markdown\\sample1_charts_tables.md",
+        "markdown_with_images": "P:\\Granite Docling v2\\data\\output\\native\\sample1_charts_tables\\markdown\\sample1_charts_tables_with_images.md",
+        "json": "P:\\Granite Docling v2\\data\\output\\native\\sample1_charts_tables\\json\\sample1_charts_tables.json",
+        "images_dir": "P:\\Granite Docling v2\\data\\output\\native\\sample1_charts_tables\\images",
+        "saved_page_images": [
+          "P:\\Granite Docling v2\\data\\output\\native\\sample1_charts_tables\\images\\page_001.png",
+          "P:\\Granite Docling v2\\data\\output\\native\\sample1_charts_tables\\images\\page_002.png"
+        ],
+        "saved_picture_images": [
+          "P:\\Granite Docling v2\\data\\output\\native\\sample1_charts_tables\\images\\picture_001.png",
+          "P:\\Granite Docling v2\\data\\output\\native\\sample1_charts_tables\\images\\picture_002.png",
+          "P:\\Granite Docling v2\\data\\output\\native\\sample1_charts_tables\\images\\picture_003.png",
+          "P:\\Granite Docling v2\\data\\output\\native\\sample1_charts_tables\\images\\picture_004.png",
+          "P:\\Granite Docling v2\\data\\output\\native\\sample1_charts_tables\\images\\picture_005.png"
+        ]
+      },
+      "chart_extraction_time_sec": 8.145,
+      "charts_extracted": 4,
+      "chart_details": [
+        {
+          "is_chart": true,
+          "is_diagram": false,
+          "is_general_image": false,
+          "chart_type": "pie_chart",
+          "title": "Dataset categories and sample counts for documents and pages.",
+          "description": "Two pie charts showing the distribution of documents and pages across different categories.",
+          "x_axis_label": "",
+          "y_axis_label": "",
+          "legends": [
+            "Annual Reports",
+            "Patents",
+            "CCPdf (misc)",
+            "Science",
+            "Law and Regulations",
+            "Spec sheets",
+            "Manuals"
+          ],
+          "categories": [
+            "Annual Reports",
+            "Patents",
+            "CCPdf (misc)",
+            "Science",
+            "Law and Regulations",
+            "Spec sheets",
+            "Manuals"
+          ],
+          "confidence": "0.942",
+          "extraction_sources": [
+            "rapidocr",
+            "opencv",
+            "gemini_vlm"
+          ],
+          "panels": [
+            {
+              "chart_type": "pie_chart",
+              "title": "Documents per Category",
+              "x_axis_label": "",
+              "y_axis_label": "",
+              "legends": [
+                "Annual Reports",
+                "Patents",
+                "CCPdf (misc)",
+                "Science",
+                "Law and Regulations",
+                "Spec sheets",
+                "Manuals"
+              ],
+              "categories": [
+                "Annual Reports",
+                "Patents",
+                "CCPdf (misc)",
+                "Science",
+                "Law and Regulations",
+                "Spec sheets",
+                "Manuals"
+              ],
+              "data_series": [
+                {
+                  "series_name": "slices",
+                  "points": [
+                    {
+                      "point_label": "Annual Reports",
+                      "point_value": "20.0",
+                      "percentage": "22.3",
+                      "share_pct_est": "22.3"
+                    },
+                    {
+                      "point_label": "Patents",
+                      "point_value": "5.7",
+                      "percentage": "5.7",
+                      "share_pct_est": "5.7"
+                    },
+                    {
+                      "point_label": "CCPdf (misc)",
+                      "point_value": "39.0",
+                      "percentage": "44.3",
+                      "share_pct_est": "44.3"
+                    },
+                    {
+                      "point_label": "Science",
+                      "point_value": "9.9",
+                      "percentage": "9.9",
+                      "share_pct_est": "9.9"
+                    },
+                    {
+                      "point_label": "Law and Regulations",
+                      "point_value": "4.5",
+                      "percentage": "4.5",
+                      "share_pct_est": "4.5"
+                    },
+                    {
+                      "point_label": "Spec sheets",
+                      "point_value": "4.4",
+                      "percentage": "4.4",
+                      "share_pct_est": "4.4"
+                    },
+                    {
+                      "point_label": "Manuals",
+                      "point_value": "8.8",
+                      "percentage": "8.8",
+                      "share_pct_est": "8.8"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "chart_type": "pie_chart",
+              "title": "Pages per Category",
+              "x_axis_label": "",
+              "y_axis_label": "",
+              "legends": [
+                "Annual Reports",
+                "Patents",
+                "CCPdf (misc)",
+                "Science",
+                "Law and Regulations",
+                "Spec sheets",
+                "Manuals"
+              ],
+              "categories": [
+                "Annual Reports",
+                "Patents",
+                "CCPdf (misc)",
+                "Science",
+                "Law and Regulations",
+                "Spec sheets",
+                "Manuals"
+              ],
+              "data_series": [
+                {
+                  "series_name": "slices",
+                  "points": [
+                    {
+                      "point_label": "Annual Reports",
+                      "point_value": "1554.0",
+                      "percentage": "39.4",
+                      "share_pct_est": "39.4"
+                    },
+                    {
+                      "point_label": "Patents",
+                      "point_value": "3.6",
+                      "percentage": "3.6",
+                      "share_pct_est": "3.6"
+                    },
+                    {
+                      "point_label": "CCPdf (misc)",
+                      "point_value": "1090.0",
+                      "percentage": "27.5",
+                      "share_pct_est": "27.5"
+                    },
+                    {
+                      "point_label": "Science",
+                      "point_value": "2.8",
+                      "percentage": "2.8",
+                      "share_pct_est": "2.8"
+                    },
+                    {
+                      "point_label": "Law and Regulations",
+                      "point_value": "1.6",
+                      "percentage": "1.6",
+                      "share_pct_est": "1.6"
+                    },
+                    {
+                      "point_label": "Spec sheets",
+                      "point_value": "0.5",
+                      "percentage": "0.5",
+                      "share_pct_est": "0.5"
+                    },
+                    {
+                      "point_label": "Manuals",
+                      "point_value": "989.0",
+                      "percentage": "24.6",
+                      "share_pct_est": "24.6"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "extracted_text": [
+            "Documents per Category",
+            "Spec sheets",
+            "Law and Regulations",
+            "Annual Reports",
+            "CCPdf (misc)",
+            "Pages per Category",
+            "Patents",
+            "Science",
+            "Manuals",
+            "20",
+            "39",
+            "989",
+            "1554",
+            "1090",
+            "Categories"
+          ]
+        },
+        {
+          "is_chart": true,
+          "is_diagram": false,
+          "is_general_image": false,
+          "chart_type": "scatter_chart",
+          "title": "Distribution of conversion times for all documents, ordered by number of pages in a document, on all system configurations",
+          "description": "Scatter plot showing the distribution of conversion times in seconds versus the number of pages for documents across three system configurations: x86 CPU, M3 Max, and L4 GPU.",
+          "x_axis_label": "Number of pages",
+          "y_axis_label": "sec",
+          "legends": [
+            "x86 CPU",
+            "M3 Max",
+            "L4 GPU"
+          ],
+          "categories": [],
+          "confidence": "0.922",
+          "extraction_sources": [
+            "rapidocr",
+            "opencv",
+            "gemini_vlm"
+          ],
+          "panels": [
+            {
+              "chart_type": "scatter_chart",
+              "title": "Distribution of conversion times for all documents, ordered by number of pages in a document, on all system configurations",
+              "x_axis_label": "Number of pages",
+              "y_axis_label": "sec",
+              "legends": [
+                "x86 CPU",
+                "M3 Max",
+                "L4 GPU"
+              ],
+              "categories": [],
+              "data_series": [
+                {
+                  "series_name": "x86 CPU",
+                  "points": [
+                    {
+                      "point_label": "summary",
+                      "point_count": "42",
+                      "x_min": "0.986",
+                      "x_max": "701.56",
+                      "y_min": "1.509",
+                      "y_median": "45.042",
+                      "y_max": "1314.822"
+                    }
+                  ]
+                },
+                {
+                  "series_name": "M3 Max",
+                  "points": [
+                    {
+                      "point_label": "summary",
+                      "point_count": "45",
+                      "x_min": "0.98",
+                      "x_max": "702.189",
+                      "y_min": "0.68",
+                      "y_median": "20.754",
+                      "y_max": "574.92"
+                    }
+                  ]
+                },
+                {
+                  "series_name": "L4 GPU",
+                  "points": [
+                    {
+                      "point_label": "summary",
+                      "point_count": "50",
+                      "x_min": "0.99",
+                      "x_max": "702.189",
+                      "y_min": "0.229",
+                      "y_median": "9.341",
+                      "y_max": "238.297"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "extracted_text": [
+            "x86 CPU",
+            "M3 Max",
+            "L4 GPU",
+            "sec",
+            "Number of pages",
+            "103",
+            "102",
+            "10^1",
+            "100"
+          ],
+          "notes": [
+            "Log/log scale is used for both axes."
+          ]
+        },
+        {
+          "is_chart": true,
+          "is_diagram": false,
+          "is_general_image": false,
+          "chart_type": "box_plot + bar_chart",
+          "title": "Contributions of PDF backend and AI models to the conversion time of a page (in seconds per page)",
+          "description": "Two subcharts showing time contributions per page: box plot (left) for time ranges per model applied, and bar chart (right) for average time contributions.",
+          "x_axis_label": "",
+          "y_axis_label": "sec/page",
+          "legends": [
+            "x86 CPU",
+            "M3 Max",
+            "L4 GPU"
+          ],
+          "categories": [
+            "Pdf Parse",
+            "OCR",
+            "Layout",
+            "Table Structure",
+            "Page Total"
+          ],
+          "confidence": "0.929",
+          "extraction_sources": [
+            "rapidocr",
+            "opencv",
+            "gemini_vlm"
+          ],
+          "panels": [
+            {
+              "chart_type": "box_plot",
+              "title": "Contributions of PDF backend and AI models to the conversion time of a page (in seconds per page) (Panel 1)",
+              "x_axis_label": "",
+              "y_axis_label": "sec/page",
+              "legends": [
+                "x86 CPU",
+                "M3 Max",
+                "L4 GPU"
+              ],
+              "categories": [
+                "Pdf Parse",
+                "OCR",
+                "Layout",
+                "Table Structure",
+                "Page Total"
+              ],
+              "data_series": [
+                {
+                  "series_name": "x86 CPU",
+                  "points": [
+                    {
+                      "point_label": "OCR",
+                      "q1": "8.2875",
+                      "median_est": "10.5324",
+                      "q3": "13.3855"
+                    },
+                    {
+                      "point_label": "Page Total",
+                      "q1": "0.6961",
+                      "median_est": "0.7245",
+                      "q3": "0.754"
+                    },
+                    {
+                      "point_label": "Table Structure",
+                      "q1": "0.7953",
+                      "median_est": "0.9841",
+                      "q3": "1.2178"
+                    },
+                    {
+                      "point_label": "Layout",
+                      "q1": "0.5333",
+                      "median_est": "0.5777",
+                      "q3": "0.6258"
+                    },
+                    {
+                      "point_label": "Pdf Parse",
+                      "q1": "0.03",
+                      "median_est": "0.0339",
+                      "q3": "0.0382"
+                    }
+                  ]
+                },
+                {
+                  "series_name": "M3 Max",
+                  "points": [
+                    {
+                      "point_label": "OCR",
+                      "q1": "3.0121",
+                      "median_est": "3.7774",
+                      "q3": "4.7371"
+                    },
+                    {
+                      "point_label": "Page Total",
+                      "q1": "0.289",
+                      "median_est": "0.3008",
+                      "q3": "0.3131"
+                    },
+                    {
+                      "point_label": "Table Structure",
+                      "q1": "0.3391",
+                      "median_est": "0.4197",
+                      "q3": "0.5193"
+                    },
+                    {
+                      "point_label": "Pdf Parse",
+                      "q1": "0.0176",
+                      "median_est": "0.0196",
+                      "q3": "0.0218"
+                    }
+                  ]
+                },
+                {
+                  "series_name": "L4 GPU",
+                  "points": [
+                    {
+                      "point_label": "OCR",
+                      "q1": "0.754",
+                      "median_est": "0.9583",
+                      "q3": "1.2178"
+                    },
+                    {
+                      "point_label": "Table Structure",
+                      "q1": "0.1938",
+                      "median_est": "0.2367",
+                      "q3": "0.289"
+                    },
+                    {
+                      "point_label": "Page Total",
+                      "q1": "0.0724",
+                      "median_est": "0.0884",
+                      "q3": "0.1079"
+                    },
+                    {
+                      "point_label": "Pdf Parse",
+                      "q1": "0.0293",
+                      "median_est": "0.033",
+                      "q3": "0.0372"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "chart_type": "bar_chart",
+              "title": "Contributions of PDF backend and AI models to the conversion time of a page (in seconds per page) (Panel 2)",
+              "x_axis_label": "",
+              "y_axis_label": "sec/page",
+              "legends": [
+                "x86 CPU",
+                "M3 Max",
+                "L4 GPU"
+              ],
+              "categories": [
+                "Pdf Parse",
+                "OCR",
+                "Layout",
+                "Table Structure",
+                "Page Total"
+              ],
+              "data_series": [
+                {
+                  "series_name": "x86 CPU",
+                  "points": [
+                    {
+                      "point_label": "Page Total",
+                      "point_value": "3.098",
+                      "percentage": "49.9"
+                    },
+                    {
+                      "point_label": "OCR",
+                      "point_value": "1.889",
+                      "percentage": "30.4"
+                    },
+                    {
+                      "point_label": "Layout",
+                      "point_value": "0.637",
+                      "percentage": "10.3"
+                    },
+                    {
+                      "point_label": "Table Structure",
+                      "point_value": "0.499",
+                      "percentage": "8.0"
+                    },
+                    {
+                      "point_label": "Pdf Parse",
+                      "point_value": "0.085",
+                      "percentage": "1.4"
+                    }
+                  ]
+                },
+                {
+                  "series_name": "M3 Max",
+                  "points": [
+                    {
+                      "point_label": "Page Total",
+                      "point_value": "1.242",
+                      "percentage": "50.2"
+                    },
+                    {
+                      "point_label": "OCR",
+                      "point_value": "0.722",
+                      "percentage": "29.2"
+                    },
+                    {
+                      "point_label": "Layout",
+                      "point_value": "0.265",
+                      "percentage": "10.7"
+                    },
+                    {
+                      "point_label": "Table Structure",
+                      "point_value": "0.202",
+                      "percentage": "8.2"
+                    },
+                    {
+                      "point_label": "Pdf Parse",
+                      "point_value": "0.043",
+                      "percentage": "1.7"
+                    }
+                  ]
+                },
+                {
+                  "series_name": "L4 GPU",
+                  "points": [
+                    {
+                      "point_label": "Page Total",
+                      "point_value": "0.467",
+                      "percentage": "49.9"
+                    },
+                    {
+                      "point_label": "OCR",
+                      "point_value": "0.234",
+                      "percentage": "25.0"
+                    },
+                    {
+                      "point_label": "Table Structure",
+                      "point_value": "0.117",
+                      "percentage": "12.5"
+                    },
+                    {
+                      "point_label": "Pdf Parse",
+                      "point_value": "0.074",
+                      "percentage": "7.9"
+                    },
+                    {
+                      "point_label": "Layout",
+                      "point_value": "0.043",
+                      "percentage": "4.6"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "extracted_text": [
+            "101",
+            "T",
+            "3.0",
+            "x86 CPU",
+            "M3 Max",
+            "2.5",
+            "L4 GPU",
+            "sec/page",
+            "100",
+            "2.0",
+            "\u767d",
+            "1.5",
+            "1",
+            "10\u207b1",
+            "1.0",
+            "0.5",
+            "10\u207b2",
+            "0.0",
+            "OCR",
+            "Pdf Parse",
+            "Layout",
+            "Page Total",
+            "Table Structure"
+          ],
+          "notes": [
+            "The left subfigure is a box plot showing time ranges, while the right subfigure is a bar chart showing average time contributions."
+          ]
+        },
+        {
+          "is_chart": true,
+          "is_diagram": false,
+          "is_general_image": false,
+          "chart_type": "bar_chart",
+          "title": "Conversion time in seconds per page on our dataset in three scenarios, across all assets and system configurations",
+          "description": "Bar chart showing conversion time in seconds per page for Docling, Marker, Mineru, and Unstructured across x86 CPU, M3 Max, and L4 GPU configurations.",
+          "x_axis_label": "",
+          "y_axis_label": "sec/page",
+          "legends": [
+            "x86 CPU",
+            "M3 Max",
+            "L4 GPU"
+          ],
+          "categories": [
+            "Docling",
+            "Marker",
+            "Mineru",
+            "Unstructured"
+          ],
+          "confidence": "0.941",
+          "extraction_sources": [
+            "rapidocr",
+            "opencv",
+            "gemini_vlm"
+          ],
+          "panels": [
+            {
+              "chart_type": "bar_chart",
+              "title": "Conversion time in seconds per page on our dataset in three scenarios, across all assets and system configurations",
+              "x_axis_label": "",
+              "y_axis_label": "sec/page",
+              "legends": [
+                "x86 CPU",
+                "M3 Max",
+                "L4 GPU"
+              ],
+              "categories": [
+                "Docling",
+                "Marker",
+                "Mineru",
+                "Unstructured"
+              ],
+              "data_series": [
+                {
+                  "series_name": "x86 CPU",
+                  "points": [
+                    {
+                      "point_label": "Marker",
+                      "point_value": "16.344",
+                      "percentage": "60.8"
+                    },
+                    {
+                      "point_label": "Unstructured",
+                      "point_value": "4.163",
+                      "percentage": "15.5"
+                    },
+                    {
+                      "point_label": "Mineru",
+                      "point_value": "3.301",
+                      "percentage": "12.3"
+                    },
+                    {
+                      "point_label": "Docling",
+                      "point_value": "3.071",
+                      "percentage": "11.4"
+                    }
+                  ]
+                },
+                {
+                  "series_name": "M3 Max",
+                  "points": [
+                    {
+                      "point_label": "Marker",
+                      "point_value": "4.163",
+                      "percentage": "51.6"
+                    },
+                    {
+                      "point_label": "Unstructured",
+                      "point_value": "2.669",
+                      "percentage": "33.1"
+                    },
+                    {
+                      "point_label": "Docling",
+                      "point_value": "1.233",
+                      "percentage": "15.3"
+                    }
+                  ]
+                },
+                {
+                  "series_name": "L4 GPU",
+                  "points": [
+                    {
+                      "point_label": "Unstructured",
+                      "point_value": "4.048",
+                      "percentage": "72.8"
+                    },
+                    {
+                      "point_label": "Marker",
+                      "point_value": "0.831",
+                      "percentage": "14.9"
+                    },
+                    {
+                      "point_label": "Docling",
+                      "point_value": "0.486",
+                      "percentage": "8.7"
+                    },
+                    {
+                      "point_label": "Mineru",
+                      "point_value": "0.199",
+                      "percentage": "3.6"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "extracted_text": [
+            "16",
+            "x86 CPU",
+            "M3 Max",
+            "14",
+            "L4 GPU",
+            "12",
+            "sec/page",
+            "10",
+            "8",
+            "6",
+            "4",
+            "2",
+            "0",
+            "Docling",
+            "Marker",
+            "Mineru",
+            "Unstructured"
+          ],
+          "notes": [
+            "Values are estimated visually from the bar heights relative to the y-axis."
+          ]
+        },
+        {
+          "is_chart": false,
+          "is_diagram": true,
+          "is_general_image": false,
+          "chart_type": "network_diagram",
+          "title": "Ecosystem of Docling integrations",
+          "description": "A network diagram showing Docling at the center connected to various integrations such as InstructLab, LlamaIndex, LangChain, Bee Agent Framework, spaCy, and DataPrepKit.",
+          "x_axis_label": "",
+          "y_axis_label": "",
+          "legends": [],
+          "categories": [
+            "Docling",
+            "InstructLab",
+            "LlamaIndex",
+            "LangChain",
+            "Bee Agent Framework",
+            "spaCy",
+            "DataPrepKit"
+          ],
+          "confidence": "0.975",
+          "extraction_sources": [
+            "rapidocr",
+            "opencv",
+            "gemini_vlm"
+          ],
+          "panels": [],
+          "diagram_type": "network_diagram",
+          "extracted_text": [
+            "InstructLab",
+            "Llamalndex",
+            "LangChain",
+            "Bee Agent Framework",
+            "spaCy",
+            "DataPrepKit",
+            "Docling",
+            "Bee Agent",
+            "Framework",
+            "LlamaIndex",
+            "..."
+          ],
+          "shapes": [
+            {
+              "shape_type": "circle",
+              "text": "Docling mascot image"
+            }
+          ],
+          "nodes": [
+            {
+              "node_id": "N1",
+              "node_text": "Docling",
+              "node_shape": "circle",
+              "confidence": 0.98
+            },
+            {
+              "node_id": "N2",
+              "node_text": "InstructLab",
+              "node_shape": "text",
+              "confidence": 0.98
+            },
+            {
+              "node_id": "N3",
+              "node_text": "LlamaIndex",
+              "node_shape": "text",
+              "confidence": 0.98
+            },
+            {
+              "node_id": "N4",
+              "node_text": "LangChain",
+              "node_shape": "text",
+              "confidence": 0.98
+            },
+            {
+              "node_id": "N5",
+              "node_text": "Bee Agent Framework",
+              "node_shape": "text",
+              "confidence": 0.98
+            },
+            {
+              "node_id": "N6",
+              "node_text": "spaCy",
+              "node_shape": "text",
+              "confidence": 0.98
+            },
+            {
+              "node_id": "N7",
+              "node_text": "DataPrepKit",
+              "node_shape": "text",
+              "confidence": 0.98
+            }
+          ],
+          "connections": [
+            {
+              "source_id": "N2",
+              "source_text": "InstructLab",
+              "target_id": "N1",
+              "target_text": "Docling",
+              "directed": false,
+              "relation": "connected_to",
+              "connector_type": "line",
+              "confidence": 0.95
+            },
+            {
+              "source_id": "N3",
+              "source_text": "LlamaIndex",
+              "target_id": "N1",
+              "target_text": "Docling",
+              "directed": false,
+              "relation": "connected_to",
+              "connector_type": "line",
+              "confidence": 0.95
+            },
+            {
+              "source_id": "N4",
+              "source_text": "LangChain",
+              "target_id": "N1",
+              "target_text": "Docling",
+              "directed": false,
+              "relation": "connected_to",
+              "connector_type": "line",
+              "confidence": 0.95
+            },
+            {
+              "source_id": "N5",
+              "source_text": "Bee Agent Framework",
+              "target_id": "N1",
+              "target_text": "Docling",
+              "directed": false,
+              "relation": "connected_to",
+              "connector_type": "line",
+              "confidence": 0.95
+            },
+            {
+              "source_id": "N6",
+              "source_text": "spaCy",
+              "target_id": "N1",
+              "target_text": "Docling",
+              "directed": false,
+              "relation": "connected_to",
+              "connector_type": "line",
+              "confidence": 0.95
+            },
+            {
+              "source_id": "N7",
+              "source_text": "DataPrepKit",
+              "target_id": "N1",
+              "target_text": "Docling",
+              "directed": false,
+              "relation": "connected_to",
+              "connector_type": "line",
+              "confidence": 0.95
+            }
+          ],
+          "relationships": [
+            "Docling is connected to InstructLab",
+            "Docling is connected to LlamaIndex",
+            "Docling is connected to LangChain",
+            "Docling is connected to Bee Agent Framework",
+            "Docling is connected to spaCy",
+            "Docling is connected to DataPrepKit"
+          ],
+          "labels_detected": [
+            "InstructLab",
+            "Llamalndex",
+            "LangChain",
+            "Bee Agent Framework",
+            "spaCy",
+            "DataPrepKit",
+            "Docling",
+            "Bee Agent",
+            "Framework",
+            "LlamaIndex",
+            "..."
+          ]
+        }
+      ]
+    },
+    {
+      "doc_stem": "sample2_arch_layout",
+      "pdf_type": "native",
+      "input_pdf": "P:\\Granite Docling v2\\data\\input\\native\\sample2_arch_layout.pdf",
+      "inspection": {
+        "file_path": "P:\\Granite Docling v2\\data\\input\\native\\sample2_arch_layout.pdf",
+        "num_pages": 1,
+        "total_embedded_chars": 3853,
+        "classification": "native",
+        "pages": [
+          {
+            "page_no": 1,
+            "width_pt": 612.0,
+            "height_pt": 792.0,
+            "embedded_char_count": 3853,
+            "embedded_text_preview": "</> Simple Pipeline Parse Markup Format Build Enrich PDF Pipeline Assemble Document Layout Analysis Parse PDF pages Table Structure OCR Use Build Assemble Document Export JSON, Markdown, HTML, Figures",
+            "object_count": 295
+          }
+        ]
+      },
+      "status": "success",
+      "errors": [],
+      "model_name": "Granite-Docling-v2-500M",
+      "model_repo_id": "ibm-granite/granite-docling-v2-500m",
+      "model_preset": "granite_docling_v2_500m",
+      "response_format": "doclang",
+      "converter_init_time_sec": 7.665,
+      "conversion_time_sec": 1230.492,
+      "total_vlm_generation_time_sec": 1229.502,
+      "baseline_rss_mb": 1909.83,
+      "peak_rss_mb": 2317.84,
+      "delta_rss_mb": 408.01,
+      "end_rss_mb": 1563.21,
+      "num_pages": 1,
+      "total_tokens_generated": 815,
+      "tokens_per_second": 0.66,
+      "page_metrics": [
+        {
+          "page_no": 1,
+          "width_pt": 612.0,
+          "height_pt": 792.0,
+          "vlm_generation_time_sec": 1229.502,
+          "num_tokens": 815,
+          "stop_reason": "unspecified",
+          "raw_doclang_chars": 5496,
+          "has_doclang_root": true,
+          "raw_doclang_path": "P:\\Granite Docling v2\\data\\output\\native\\sample2_arch_layout\\raw_doclang\\page_001.doclang.xml"
+        }
+      ],
+      "element_counts": {
+        "total_items": 17,
+        "texts": 16,
+        "tables": 0,
+        "pictures": 1,
+        "groups": 1,
+        "key_value_items": 0,
+        "form_items": 0,
+        "label_caption": 1,
+        "label_list_item": 5,
+        "label_picture": 1,
+        "label_section_header": 2,
+        "label_text": 8
+      },
+      "output_paths": {
+        "raw_doclang_dir": "P:\\Granite Docling v2\\data\\output\\native\\sample2_arch_layout\\raw_doclang",
+        "combined_raw_doclang": "P:\\Granite Docling v2\\data\\output\\native\\sample2_arch_layout\\raw_doclang\\combined_raw_doclang.txt",
+        "assembled_doclang": "P:\\Granite Docling v2\\data\\output\\native\\sample2_arch_layout\\raw_doclang\\document_assembled.doclang.xml",
+        "markdown": "P:\\Granite Docling v2\\data\\output\\native\\sample2_arch_layout\\markdown\\sample2_arch_layout.md",
+        "markdown_with_images": "P:\\Granite Docling v2\\data\\output\\native\\sample2_arch_layout\\markdown\\sample2_arch_layout_with_images.md",
+        "json": "P:\\Granite Docling v2\\data\\output\\native\\sample2_arch_layout\\json\\sample2_arch_layout.json",
+        "images_dir": "P:\\Granite Docling v2\\data\\output\\native\\sample2_arch_layout\\images",
+        "saved_page_images": [
+          "P:\\Granite Docling v2\\data\\output\\native\\sample2_arch_layout\\images\\page_001.png"
+        ],
+        "saved_picture_images": [
+          "P:\\Granite Docling v2\\data\\output\\native\\sample2_arch_layout\\images\\picture_001.png"
+        ]
+      },
+      "chart_extraction_time_sec": 2.811,
+      "charts_extracted": 0,
+      "chart_details": [
+        {
+          "is_chart": false,
+          "is_diagram": true,
+          "is_general_image": false,
+          "chart_type": "flow_chart",
+          "title": "Figure 1: Sketch of Docling's pipelines and usage model",
+          "description": "Flowchart showing Docling's PDF Pipeline, Simple Pipeline, Enrichment stage, and Usage/Export capabilities.",
+          "x_axis_label": "",
+          "y_axis_label": "",
+          "legends": [],
+          "categories": [
+            "PDF",
+            "images",
+            "PDF Pipeline",
+            "Parse PDF pages",
+            "OCR",
+            "Layout Analysis",
+            "Table Structure",
+            "Assemble Document",
+            "md, html, AsciiDoc, docx, pptx, xlsx",
+            "Simple Pipeline",
+            "Parse Markup Format",
+            "Assemble Document",
+            "Docling Document",
+            "Export JSON, Markdown, HTML, Figures, ...",
+            "Chunking for RAG"
+          ],
+          "confidence": "0.968",
+          "extraction_sources": [
+            "rapidocr",
+            "opencv",
+            "gemini_vlm"
+          ],
+          "panels": [],
+          "diagram_type": "flow_chart",
+          "extracted_text": [
+            "PDF",
+            "PDF Pipeline",
+            "OCR",
+            "Analysis Layout",
+            "Table Structure",
+            "Export JSON, Markdown, HTML, Figures, ...",
+            "Parse PDF pages",
+            "Assemble Document",
+            "images",
+            "Build",
+            "\u2191W",
+            "ascii",
+            "Simple Pipeline",
+            "Docling Document",
+            "[110] 000",
+            "md",
+            "html AsciiDo",
+            "P pptx",
+            "Chunking for RAG",
+            "docx",
+            "xlsx",
+            "Parse Markup Format Build",
+            "Enrich",
+            "Use",
+            "##",
+            "Adobe",
+            "#",
+            "{;}",
+            "pdt",
+            "Export JSON,",
+            "Markdown,",
+            "Parse PDF",
+            "pages",
+            "Analysis",
+            "Layout",
+            "Structure",
+            "Table",
+            "Document",
+            "Assemble",
+            "Figures,",
+            "HTML,",
+            "</>",
+            "Docling",
+            "html",
+            "AsciiDo",
+            "Chunking",
+            "W",
+            "P",
+            "X",
+            "for RAG",
+            "Parse Markup",
+            "pptx",
+            "Format",
+            "\u4e09",
+            "\u65e5",
+            "...",
+            "[110]",
+            "000",
+            "Layout Analysis",
+            "Parse Markup Format"
+          ],
+          "shapes": [
+            {
+              "shape_type": "box",
+              "text": "PDF Pipeline"
+            },
+            {
+              "shape_type": "box",
+              "text": "Simple Pipeline"
+            },
+            {
+              "shape_type": "box",
+              "text": "Docling Document"
+            },
+            {
+              "shape_type": "box",
+              "text": "Export JSON, Markdown, HTML, Figures, ..."
+            },
+            {
+              "shape_type": "box",
+              "text": "Chunking for RAG"
+            }
+          ],
+          "nodes": [
+            {
+              "node_id": "N1",
+              "node_text": "PDF",
+              "node_shape": "icon",
+              "confidence": 0.95
+            },
+            {
+              "node_id": "N2",
+              "node_text": "images",
+              "node_shape": "icon",
+              "confidence": 0.95
+            },
+            {
+              "node_id": "N3",
+              "node_text": "PDF Pipeline",
+              "node_shape": "box",
+              "confidence": 0.98
+            },
+            {
+              "node_id": "N4",
+              "node_text": "Parse PDF pages",
+              "node_shape": "icon",
+              "confidence": 0.95
+            },
+            {
+              "node_id": "N5",
+              "node_text": "OCR",
+              "node_shape": "icon",
+              "confidence": 0.95
+            },
+            {
+              "node_id": "N6",
+              "node_text": "Layout Analysis",
+              "node_shape": "icon",
+              "confidence": 0.95
+            },
+            {
+              "node_id": "N7",
+              "node_text": "Table Structure",
+              "node_shape": "icon",
+              "confidence": 0.95
+            },
+            {
+              "node_id": "N8",
+              "node_text": "Assemble Document",
+              "node_shape": "icon",
+              "confidence": 0.95
+            },
+            {
+              "node_id": "N9",
+              "node_text": "md, html, AsciiDoc, docx, pptx, xlsx",
+              "node_shape": "icon",
+              "confidence": 0.95
+            },
+            {
+              "node_id": "N10",
+              "node_text": "Simple Pipeline",
+              "node_shape": "box",
+              "confidence": 0.98
+            },
+            {
+              "node_id": "N11",
+              "node_text": "Parse Markup Format",
+              "node_shape": "icon",
+              "confidence": 0.95
+            },
+            {
+              "node_id": "N12",
+              "node_text": "Assemble Document",
+              "node_shape": "icon",
+              "confidence": 0.95
+            },
+            {
+              "node_id": "N13",
+              "node_text": "Docling Document",
+              "node_shape": "box",
+              "confidence": 0.98
+            },
+            {
+              "node_id": "N14",
+              "node_text": "Export JSON, Markdown, HTML, Figures, ...",
+              "node_shape": "box",
+              "confidence": 0.95
+            },
+            {
+              "node_id": "N15",
+              "node_text": "Chunking for RAG",
+              "node_shape": "box",
+              "confidence": 0.95
+            }
+          ],
+          "connections": [
+            {
+              "source_id": "N1",
+              "source_text": "PDF",
+              "target_id": "N3",
+              "target_text": "PDF Pipeline",
+              "directed": true,
+              "relation": "leads_to",
+              "connector_type": "arrow",
+              "confidence": 0.95
+            },
+            {
+              "source_id": "N2",
+              "source_text": "images",
+              "target_id": "N3",
+              "target_text": "PDF Pipeline",
+              "directed": true,
+              "relation": "leads_to",
+              "connector_type": "arrow",
+              "confidence": 0.95
+            },
+            {
+              "source_id": "N3",
+              "source_text": "PDF Pipeline",
+              "target_id": "N13",
+              "target_text": "Docling Document",
+              "directed": true,
+              "relation": "leads_to",
+              "connector_type": "arrow",
+              "confidence": 0.95
+            },
+            {
+              "source_id": "N10",
+              "source_text": "Simple Pipeline",
+              "target_id": "N13",
+              "target_text": "Docling Document",
+              "directed": true,
+              "relation": "leads_to",
+              "connector_type": "arrow",
+              "confidence": 0.95
+            },
+            {
+              "source_id": "N13",
+              "source_text": "Docling Document",
+              "target_id": "N14",
+              "target_text": "Export JSON, Markdown, HTML, Figures, ...",
+              "directed": true,
+              "relation": "leads_to",
+              "connector_type": "arrow",
+              "confidence": 0.95
+            },
+            {
+              "source_id": "N13",
+              "source_text": "Docling Document",
+              "target_id": "N15",
+              "target_text": "Chunking for RAG",
+              "directed": true,
+              "relation": "leads_to",
+              "connector_type": "arrow",
+              "confidence": 0.95
+            }
+          ],
+          "relationships": [
+            "PDF and images feed into PDF Pipeline",
+            "PDF Pipeline and Simple Pipeline build Docling Document",
+            "Docling Document can be enriched and used for export or RAG chunking"
+          ],
+          "notes": [
+            "The figure illustrates the end-to-end flow from unstructured documents to structured Docling representations and downstream usage."
+          ],
+          "labels_detected": [
+            "PDF",
+            "PDF Pipeline",
+            "OCR",
+            "Analysis Layout",
+            "Table Structure",
+            "Export JSON, Markdown, HTML, Figures, ...",
+            "Parse PDF pages",
+            "Assemble Document",
+            "images",
+            "Build",
+            "\u2191W",
+            "ascii",
+            "Simple Pipeline",
+            "Docling Document",
+            "[110] 000",
+            "md",
+            "html AsciiDo",
+            "P pptx",
+            "Chunking for RAG",
+            "docx",
+            "xlsx",
+            "Parse Markup Format Build",
+            "Enrich",
+            "Use",
+            "##",
+            "Adobe",
+            "#",
+            "{;}",
+            "pdt",
+            "Export JSON,",
+            "Markdown,",
+            "Parse PDF",
+            "pages",
+            "Analysis",
+            "Layout",
+            "Structure",
+            "Table",
+            "Document",
+            "Assemble",
+            "Figures,",
+            "HTML,",
+            "</>",
+            "Docling",
+            "html",
+            "AsciiDo",
+            "Chunking",
+            "W",
+            "P",
+            "X",
+            "for RAG",
+            "Parse Markup",
+            "pptx",
+            "Format",
+            "\u4e09",
+            "\u65e5",
+            "...",
+            "[110]",
+            "000",
+            "Layout Analysis",
+            "Parse Markup Format"
+          ]
+        }
+      ]
+    },
+    {
+      "doc_stem": "sample1_charts_tables_scanned",
+      "pdf_type": "scanned",
+      "input_pdf": "P:\\Granite Docling v2\\data\\input\\scanned\\sample1_charts_tables_scanned.pdf",
+      "inspection": {
+        "file_path": "P:\\Granite Docling v2\\data\\input\\scanned\\sample1_charts_tables_scanned.pdf",
+        "num_pages": 2,
+        "total_embedded_chars": 0,
+        "classification": "scanned",
+        "pages": [
+          {
+            "page_no": 1,
+            "width_pt": 612.0,
+            "height_pt": 792.0,
+            "embedded_char_count": 0,
+            "embedded_text_preview": "",
+            "object_count": 1
+          },
+          {
+            "page_no": 2,
+            "width_pt": 612.0,
+            "height_pt": 792.0,
+            "embedded_char_count": 0,
+            "embedded_text_preview": "",
+            "object_count": 1
+          }
+        ]
+      },
+      "status": "success",
+      "errors": [],
+      "model_name": "Granite-Docling-v2-500M",
+      "model_repo_id": "ibm-granite/granite-docling-v2-500m",
+      "model_preset": "granite_docling_v2_500m",
+      "response_format": "doclang",
+      "converter_init_time_sec": 7.665,
+      "conversion_time_sec": 347.979,
+      "total_vlm_generation_time_sec": 346.161,
+      "baseline_rss_mb": 1514.04,
+      "peak_rss_mb": 2372.16,
+      "delta_rss_mb": 858.12,
+      "end_rss_mb": 1491.91,
+      "num_pages": 2,
+      "total_tokens_generated": 1395,
+      "tokens_per_second": 4.03,
+      "page_metrics": [
+        {
+          "page_no": 1,
+          "width_pt": 612.0,
+          "height_pt": 792.0,
+          "vlm_generation_time_sec": 173.08,
+          "num_tokens": 850,
+          "stop_reason": "unspecified",
+          "raw_doclang_chars": 6580,
+          "has_doclang_root": true,
+          "raw_doclang_path": "P:\\Granite Docling v2\\data\\output\\scanned\\sample1_charts_tables_scanned\\raw_doclang\\page_001.doclang.xml"
+        },
+        {
+          "page_no": 2,
+          "width_pt": 612.0,
+          "height_pt": 792.0,
+          "vlm_generation_time_sec": 173.08,
+          "num_tokens": 545,
+          "stop_reason": "unspecified",
+          "raw_doclang_chars": 3594,
+          "has_doclang_root": true,
+          "raw_doclang_path": "P:\\Granite Docling v2\\data\\output\\scanned\\sample1_charts_tables_scanned\\raw_doclang\\page_002.doclang.xml"
+        }
+      ],
+      "element_counts": {
+        "total_items": 43,
+        "texts": 37,
+        "tables": 1,
+        "pictures": 5,
+        "groups": 1,
+        "key_value_items": 0,
+        "form_items": 0,
+        "label_caption": 5,
+        "label_list_item": 3,
+        "label_picture": 5,
+        "label_section_header": 3,
+        "label_table": 1,
+        "label_text": 26
+      },
+      "output_paths": {
+        "raw_doclang_dir": "P:\\Granite Docling v2\\data\\output\\scanned\\sample1_charts_tables_scanned\\raw_doclang",
+        "combined_raw_doclang": "P:\\Granite Docling v2\\data\\output\\scanned\\sample1_charts_tables_scanned\\raw_doclang\\combined_raw_doclang.txt",
+        "assembled_doclang": "P:\\Granite Docling v2\\data\\output\\scanned\\sample1_charts_tables_scanned\\raw_doclang\\document_assembled.doclang.xml",
+        "markdown": "P:\\Granite Docling v2\\data\\output\\scanned\\sample1_charts_tables_scanned\\markdown\\sample1_charts_tables_scanned.md",
+        "markdown_with_images": "P:\\Granite Docling v2\\data\\output\\scanned\\sample1_charts_tables_scanned\\markdown\\sample1_charts_tables_scanned_with_images.md",
+        "json": "P:\\Granite Docling v2\\data\\output\\scanned\\sample1_charts_tables_scanned\\json\\sample1_charts_tables_scanned.json",
+        "images_dir": "P:\\Granite Docling v2\\data\\output\\scanned\\sample1_charts_tables_scanned\\images",
+        "saved_page_images": [
+          "P:\\Granite Docling v2\\data\\output\\scanned\\sample1_charts_tables_scanned\\images\\page_001.png",
+          "P:\\Granite Docling v2\\data\\output\\scanned\\sample1_charts_tables_scanned\\images\\page_002.png"
+        ],
+        "saved_picture_images": [
+          "P:\\Granite Docling v2\\data\\output\\scanned\\sample1_charts_tables_scanned\\images\\picture_001.png",
+          "P:\\Granite Docling v2\\data\\output\\scanned\\sample1_charts_tables_scanned\\images\\picture_002.png",
+          "P:\\Granite Docling v2\\data\\output\\scanned\\sample1_charts_tables_scanned\\images\\picture_003.png",
+          "P:\\Granite Docling v2\\data\\output\\scanned\\sample1_charts_tables_scanned\\images\\picture_004.png",
+          "P:\\Granite Docling v2\\data\\output\\scanned\\sample1_charts_tables_scanned\\images\\picture_005.png"
+        ]
+      },
+      "chart_extraction_time_sec": 8.339,
+      "charts_extracted": 4,
+      "chart_details": [
+        {
+          "is_chart": true,
+          "is_diagram": false,
+          "is_general_image": false,
+          "chart_type": "pie_chart",
+          "title": "Documents per Category",
+          "description": "Two pie charts showing Documents per Category and Pages per Category with a shared legend for categories.",
+          "x_axis_label": "",
+          "y_axis_label": "",
+          "legends": [
+            "Annual Reports",
+            "Patents",
+            "CCPdf (misc)",
+            "Science",
+            "Law and Regulations",
+            "Spec sheets",
+            "Manuals"
+          ],
+          "categories": [
+            "Annual Reports",
+            "Patents",
+            "CCPdf (misc)",
+            "Science",
+            "Law and Regulations",
+            "Spec sheets",
+            "Manuals"
+          ],
+          "confidence": "0.941",
+          "extraction_sources": [
+            "rapidocr",
+            "opencv",
+            "gemini_vlm"
+          ],
+          "panels": [
+            {
+              "chart_type": "pie_chart",
+              "title": "Documents per Category",
+              "x_axis_label": "",
+              "y_axis_label": "",
+              "legends": [
+                "Annual Reports",
+                "Patents",
+                "CCPdf (misc)",
+                "Science",
+                "Law and Regulations",
+                "Spec sheets",
+                "Manuals"
+              ],
+              "categories": [
+                "Annual Reports",
+                "Patents",
+                "CCPdf (misc)",
+                "Science",
+                "Law and Regulations",
+                "Spec sheets",
+                "Manuals"
+              ],
+              "data_series": [
+                {
+                  "series_name": "slices",
+                  "points": [
+                    {
+                      "point_label": "Annual Reports",
+                      "point_value": "20.0",
+                      "percentage": "22.1",
+                      "share_pct_est": "22.1"
+                    },
+                    {
+                      "point_label": "Patents",
+                      "point_value": "5.0",
+                      "percentage": "6.1",
+                      "share_pct_est": "6.1"
+                    },
+                    {
+                      "point_label": "CCPdf (misc)",
+                      "point_value": "39.0",
+                      "percentage": "44.4",
+                      "share_pct_est": "44.4"
+                    },
+                    {
+                      "point_label": "Science",
+                      "point_value": "9.8",
+                      "percentage": "9.8",
+                      "share_pct_est": "9.8"
+                    },
+                    {
+                      "point_label": "Law and Regulations",
+                      "point_value": "4.0",
+                      "percentage": "4.3",
+                      "share_pct_est": "4.3"
+                    },
+                    {
+                      "point_label": "Spec sheets",
+                      "point_value": "4.0",
+                      "percentage": "4.6",
+                      "share_pct_est": "4.6"
+                    },
+                    {
+                      "point_label": "Manuals",
+                      "point_value": "8.0",
+                      "percentage": "8.6",
+                      "share_pct_est": "8.6"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "chart_type": "pie_chart",
+              "title": "Pages per Category",
+              "x_axis_label": "",
+              "y_axis_label": "",
+              "legends": [
+                "Annual Reports",
+                "Patents",
+                "CCPdf (misc)",
+                "Science",
+                "Law and Regulations",
+                "Spec sheets",
+                "Manuals"
+              ],
+              "categories": [
+                "Annual Reports",
+                "Patents",
+                "CCPdf (misc)",
+                "Science",
+                "Law and Regulations",
+                "Spec sheets",
+                "Manuals"
+              ],
+              "data_series": [
+                {
+                  "series_name": "slices",
+                  "points": [
+                    {
+                      "point_label": "Annual Reports",
+                      "point_value": "1554.0",
+                      "percentage": "38.8",
+                      "share_pct_est": "38.8"
+                    },
+                    {
+                      "point_label": "Patents",
+                      "point_value": "151.0",
+                      "percentage": "3.7",
+                      "share_pct_est": "3.7"
+                    },
+                    {
+                      "point_label": "CCPdf (misc)",
+                      "point_value": "1090.0",
+                      "percentage": "27.6",
+                      "share_pct_est": "27.6"
+                    },
+                    {
+                      "point_label": "Science",
+                      "point_value": "2.7",
+                      "percentage": "2.7",
+                      "share_pct_est": "2.7"
+                    },
+                    {
+                      "point_label": "Law and Regulations",
+                      "point_value": "68.0",
+                      "percentage": "1.4",
+                      "share_pct_est": "1.4"
+                    },
+                    {
+                      "point_label": "Spec sheets",
+                      "point_value": "0.7",
+                      "percentage": "0.7",
+                      "share_pct_est": "0.7"
+                    },
+                    {
+                      "point_label": "Manuals",
+                      "point_value": "989.0",
+                      "percentage": "25.2",
+                      "share_pct_est": "25.2"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "extracted_text": [
+            "Documents per Category",
+            "Annual Reports",
+            "CCPdf (misc)",
+            "Pages per Category",
+            "Patents",
+            "Science",
+            "Spec sheets",
+            "Law and Regulations",
+            "Categories",
+            "Manuals",
+            "4",
+            "5",
+            "8",
+            "20",
+            "39",
+            "151",
+            "989",
+            "68",
+            "1554",
+            "1090"
+          ]
+        },
+        {
+          "is_chart": true,
+          "is_diagram": false,
+          "is_general_image": false,
+          "chart_type": "scatter_chart",
+          "title": "Distribution of conversion times for all documents, ordered by number of pages in a document, on all system configurations",
+          "description": "Scatter plot showing the distribution of conversion times in seconds versus the number of pages across three system configurations: x86 CPU, M3 Max, and L4 GPU.",
+          "x_axis_label": "Number of pages",
+          "y_axis_label": "sec",
+          "legends": [
+            "x86 CPU",
+            "M3 Max",
+            "L4 GPU"
+          ],
+          "categories": [],
+          "confidence": "0.929",
+          "extraction_sources": [
+            "rapidocr",
+            "opencv",
+            "gemini_vlm"
+          ],
+          "panels": [
+            {
+              "chart_type": "scatter_chart",
+              "title": "Distribution of conversion times for all documents, ordered by number of pages in a document, on all system configurations",
+              "x_axis_label": "Number of pages",
+              "y_axis_label": "sec",
+              "legends": [
+                "x86 CPU",
+                "M3 Max",
+                "L4 GPU"
+              ],
+              "categories": [],
+              "data_series": [
+                {
+                  "series_name": "x86 CPU",
+                  "points": [
+                    {
+                      "point_label": "summary",
+                      "point_count": "38",
+                      "x_min": "0.982",
+                      "x_max": "664.303",
+                      "y_min": "1.503",
+                      "y_median": "46.323",
+                      "y_max": "1400.152"
+                    }
+                  ]
+                },
+                {
+                  "series_name": "M3 Max",
+                  "points": [
+                    {
+                      "point_label": "summary",
+                      "point_count": "41",
+                      "x_min": "0.985",
+                      "x_max": "664.829",
+                      "y_min": "0.669",
+                      "y_median": "22.91",
+                      "y_max": "613.098"
+                    }
+                  ]
+                },
+                {
+                  "series_name": "L4 GPU",
+                  "points": [
+                    {
+                      "point_label": "summary",
+                      "point_count": "50",
+                      "x_min": "0.988",
+                      "x_max": "668.474",
+                      "y_min": "0.226",
+                      "y_median": "9.642",
+                      "y_max": "251.53"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "extracted_text": [
+            "103",
+            "x86 CPU",
+            "M3 Max",
+            "L4 GPU",
+            "102",
+            "sec",
+            "10^1",
+            "100",
+            "101",
+            "Number of pages"
+          ],
+          "notes": [
+            "Log/log scale is used for both axes."
+          ]
+        },
+        {
+          "is_chart": true,
+          "is_diagram": false,
+          "is_general_image": false,
+          "chart_type": "box_plot + bar_chart",
+          "title": "Contributions of PDF backend and AI models to the conversion time of a page (in seconds per page)",
+          "description": "Two-panel chart showing conversion time contributions (sec/page). Left: Box plot showing ranges of time contributions for each model. Right: Bar chart showing average time contribution to a page in the benchmark dataset.",
+          "x_axis_label": "",
+          "y_axis_label": "sec/page",
+          "legends": [
+            "x86 CPU",
+            "M3 Max",
+            "L4 GPU"
+          ],
+          "categories": [
+            "Pdf Parse",
+            "OCR",
+            "Layout",
+            "Table Structure",
+            "Page Total"
+          ],
+          "confidence": "0.937",
+          "extraction_sources": [
+            "rapidocr",
+            "opencv",
+            "gemini_vlm"
+          ],
+          "panels": [
+            {
+              "chart_type": "box_plot",
+              "title": "Contributions of PDF backend and AI models to the conversion time of a page (in seconds per page) (Panel 1)",
+              "x_axis_label": "",
+              "y_axis_label": "sec/page",
+              "legends": [
+                "x86 CPU",
+                "M3 Max",
+                "L4 GPU"
+              ],
+              "categories": [
+                "Pdf Parse",
+                "OCR",
+                "Layout",
+                "Table Structure",
+                "Page Total"
+              ],
+              "data_series": [
+                {
+                  "series_name": "x86 CPU",
+                  "points": [
+                    {
+                      "point_label": "OCR",
+                      "q1": "8.2019",
+                      "median_est": "10.2831",
+                      "q3": "12.8924"
+                    },
+                    {
+                      "point_label": "Page Total",
+                      "q1": "0.6551",
+                      "median_est": "0.6817",
+                      "q3": "0.7095"
+                    },
+                    {
+                      "point_label": "Table Structure",
+                      "q1": "0.7684",
+                      "median_est": "0.9507",
+                      "q3": "1.1762"
+                    },
+                    {
+                      "point_label": "Layout",
+                      "q1": "0.5156",
+                      "median_est": "0.5584",
+                      "q3": "0.6048"
+                    },
+                    {
+                      "point_label": "Pdf Parse",
+                      "q1": "0.0299",
+                      "median_est": "0.0337",
+                      "q3": "0.038"
+                    }
+                  ]
+                },
+                {
+                  "series_name": "M3 Max",
+                  "points": [
+                    {
+                      "point_label": "OCR",
+                      "q1": "2.9845",
+                      "median_est": "3.7417",
+                      "q3": "4.6912"
+                    },
+                    {
+                      "point_label": "Page Total",
+                      "q1": "0.311",
+                      "median_est": "0.5295",
+                      "q3": "0.9014"
+                    },
+                    {
+                      "point_label": "Table Structure",
+                      "q1": "0.3194",
+                      "median_est": "0.4004",
+                      "q3": "0.5021"
+                    },
+                    {
+                      "point_label": "Pdf Parse",
+                      "q1": "0.0171",
+                      "median_est": "0.0196",
+                      "q3": "0.0223"
+                    }
+                  ]
+                },
+                {
+                  "series_name": "L4 GPU",
+                  "points": [
+                    {
+                      "point_label": "OCR",
+                      "q1": "0.7483",
+                      "median_est": "0.9381",
+                      "q3": "1.1762"
+                    },
+                    {
+                      "point_label": "Table Structure",
+                      "q1": "0.1876",
+                      "median_est": "0.226",
+                      "q3": "0.2723"
+                    },
+                    {
+                      "point_label": "Page Total",
+                      "q1": "0.0683",
+                      "median_est": "0.0833",
+                      "q3": "0.1017"
+                    },
+                    {
+                      "point_label": "Pdf Parse",
+                      "q1": "0.0291",
+                      "median_est": "0.0328",
+                      "q3": "0.037"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "chart_type": "bar_chart",
+              "title": "Contributions of PDF backend and AI models to the conversion time of a page (in seconds per page) (Panel 2)",
+              "x_axis_label": "",
+              "y_axis_label": "sec/page",
+              "legends": [
+                "x86 CPU",
+                "M3 Max",
+                "L4 GPU"
+              ],
+              "categories": [
+                "Pdf Parse",
+                "OCR",
+                "Layout",
+                "Table Structure",
+                "Page Total"
+              ],
+              "data_series": [
+                {
+                  "series_name": "x86 CPU",
+                  "points": [
+                    {
+                      "point_label": "Page Total",
+                      "point_value": "3.077",
+                      "percentage": "50.2"
+                    },
+                    {
+                      "point_label": "OCR",
+                      "point_value": "1.879",
+                      "percentage": "30.6"
+                    },
+                    {
+                      "point_label": "Layout",
+                      "point_value": "0.618",
+                      "percentage": "10.1"
+                    },
+                    {
+                      "point_label": "Table Structure",
+                      "point_value": "0.48",
+                      "percentage": "7.8"
+                    },
+                    {
+                      "point_label": "Pdf Parse",
+                      "point_value": "0.077",
+                      "percentage": "1.3"
+                    }
+                  ]
+                },
+                {
+                  "series_name": "M3 Max",
+                  "points": [
+                    {
+                      "point_label": "Page Total",
+                      "point_value": "1.222",
+                      "percentage": "50.7"
+                    },
+                    {
+                      "point_label": "OCR",
+                      "point_value": "0.713",
+                      "percentage": "29.6"
+                    },
+                    {
+                      "point_label": "Layout",
+                      "point_value": "0.257",
+                      "percentage": "10.7"
+                    },
+                    {
+                      "point_label": "Table Structure",
+                      "point_value": "0.183",
+                      "percentage": "7.6"
+                    },
+                    {
+                      "point_label": "Pdf Parse",
+                      "point_value": "0.035",
+                      "percentage": "1.5"
+                    }
+                  ]
+                },
+                {
+                  "series_name": "L4 GPU",
+                  "points": [
+                    {
+                      "point_label": "Page Total",
+                      "point_value": "0.448",
+                      "percentage": "51.3"
+                    },
+                    {
+                      "point_label": "OCR",
+                      "point_value": "0.225",
+                      "percentage": "25.8"
+                    },
+                    {
+                      "point_label": "Table Structure",
+                      "point_value": "0.088",
+                      "percentage": "10.1"
+                    },
+                    {
+                      "point_label": "Pdf Parse",
+                      "point_value": "0.077",
+                      "percentage": "8.8"
+                    },
+                    {
+                      "point_label": "Layout",
+                      "point_value": "0.035",
+                      "percentage": "4.0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "extracted_text": [
+            "3.0",
+            "10^1",
+            "x86 CPU",
+            "M3 Max",
+            "2.5",
+            "L4 GPU",
+            "sec/page",
+            "100",
+            "2.0",
+            "\u767d",
+            "1.5",
+            "10-1",
+            "1.0",
+            "I",
+            "0.5",
+            "10\u207b2",
+            "0.0",
+            "OCR",
+            "Pdf Parse",
+            "Layout",
+            "Page Total",
+            "Table Structure"
+          ],
+          "notes": [
+            "Left panel is a box plot on logarithmic scale, right panel is a bar chart on linear scale."
+          ]
+        },
+        {
+          "is_chart": true,
+          "is_diagram": false,
+          "is_general_image": false,
+          "chart_type": "bar_chart",
+          "title": "Conversion time in seconds per page on our dataset in three scenarios, across all assets and system configurations",
+          "description": "A bar chart comparing conversion time in seconds per page across different tools (Docling, Marker, Mineru, Unstructured) for three hardware configurations (x86 CPU, M3 Max, L4 GPU).",
+          "x_axis_label": "",
+          "y_axis_label": "sec/page",
+          "legends": [
+            "x86 CPU",
+            "M3 Max",
+            "L4 GPU"
+          ],
+          "categories": [
+            "Docling",
+            "Marker",
+            "Mineru",
+            "Unstructured"
+          ],
+          "confidence": "0.943",
+          "extraction_sources": [
+            "rapidocr",
+            "opencv",
+            "gemini_vlm"
+          ],
+          "panels": [
+            {
+              "chart_type": "bar_chart",
+              "title": "Conversion time in seconds per page on our dataset in three scenarios, across all assets and system configurations",
+              "x_axis_label": "",
+              "y_axis_label": "sec/page",
+              "legends": [
+                "x86 CPU",
+                "M3 Max",
+                "L4 GPU"
+              ],
+              "categories": [
+                "Docling",
+                "Marker",
+                "Mineru",
+                "Unstructured"
+              ],
+              "data_series": [
+                {
+                  "series_name": "x86 CPU",
+                  "points": [
+                    {
+                      "point_label": "Marker",
+                      "point_value": "16.303",
+                      "percentage": "61.2"
+                    },
+                    {
+                      "point_label": "Unstructured",
+                      "point_value": "4.064",
+                      "percentage": "15.2"
+                    },
+                    {
+                      "point_label": "Mineru",
+                      "point_value": "3.202",
+                      "percentage": "12.0"
+                    },
+                    {
+                      "point_label": "Docling",
+                      "point_value": "3.087",
+                      "percentage": "11.6"
+                    }
+                  ]
+                },
+                {
+                  "series_name": "M3 Max",
+                  "points": [
+                    {
+                      "point_label": "Marker",
+                      "point_value": "4.122",
+                      "percentage": "51.9"
+                    },
+                    {
+                      "point_label": "Unstructured",
+                      "point_value": "2.57",
+                      "percentage": "32.4"
+                    },
+                    {
+                      "point_label": "Docling",
+                      "point_value": "1.249",
+                      "percentage": "15.7"
+                    }
+                  ]
+                },
+                {
+                  "series_name": "L4 GPU",
+                  "points": [
+                    {
+                      "point_label": "Unstructured",
+                      "point_value": "3.949",
+                      "percentage": "75.6"
+                    },
+                    {
+                      "point_label": "Marker",
+                      "point_value": "0.789",
+                      "percentage": "15.1"
+                    },
+                    {
+                      "point_label": "Docling",
+                      "point_value": "0.387",
+                      "percentage": "7.4"
+                    },
+                    {
+                      "point_label": "Mineru",
+                      "point_value": "0.1",
+                      "percentage": "1.9"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "extracted_text": [
+            "16",
+            "x86 CPU",
+            "M3 Max",
+            "14",
+            "L4 GPU",
+            "12",
+            "sec/page",
+            "10",
+            "8",
+            "6",
+            "4",
+            "2",
+            "0",
+            "Docling",
+            "Marker",
+            "Mineru",
+            "Unstructured"
+          ],
+          "notes": [
+            "Lower bars indicate better performance."
+          ]
+        },
+        {
+          "is_chart": false,
+          "is_diagram": true,
+          "is_general_image": false,
+          "chart_type": "network_diagram",
+          "title": "Ecosystem of Docling integrations",
+          "description": "Network diagram showing Docling at the center connected to various integrations including InstructLab, LlamaIndex, LangChain, Bee Agent Framework, spaCy, DataPrepKit, and others.",
+          "x_axis_label": "",
+          "y_axis_label": "",
+          "legends": [],
+          "categories": [
+            "Docling",
+            "InstructLab",
+            "LlamaIndex",
+            "LangChain",
+            "Bee Agent Framework",
+            "spaCy",
+            "DataPrepKit"
+          ],
+          "confidence": "0.975",
+          "extraction_sources": [
+            "rapidocr",
+            "opencv",
+            "gemini_vlm"
+          ],
+          "panels": [],
+          "diagram_type": "network_diagram",
+          "extracted_text": [
+            "InstructLab",
+            "Llamalndex",
+            "LangChain",
+            "Bee Agent Framework",
+            "spaCy",
+            "DataPrepKit",
+            "Docling",
+            "Bee Agent",
+            "Framework",
+            "..."
+          ],
+          "shapes": [
+            {
+              "shape_type": "circle",
+              "text": "Docling"
+            }
+          ],
+          "nodes": [
+            {
+              "node_id": "N1",
+              "node_text": "Docling",
+              "node_shape": "circle",
+              "confidence": 1.0
+            },
+            {
+              "node_id": "N2",
+              "node_text": "InstructLab",
+              "node_shape": "text",
+              "confidence": 1.0
+            },
+            {
+              "node_id": "N3",
+              "node_text": "LlamaIndex",
+              "node_shape": "text",
+              "confidence": 0.998
+            },
+            {
+              "node_id": "N4",
+              "node_text": "LangChain",
+              "node_shape": "text",
+              "confidence": 1.0
+            },
+            {
+              "node_id": "N5",
+              "node_text": "Bee Agent Framework",
+              "node_shape": "text",
+              "confidence": 1.0
+            },
+            {
+              "node_id": "N6",
+              "node_text": "spaCy",
+              "node_shape": "text",
+              "confidence": 0.999
+            },
+            {
+              "node_id": "N7",
+              "node_text": "DataPrepKit",
+              "node_shape": "text",
+              "confidence": 1.0
+            }
+          ],
+          "connections": [
+            {
+              "source_id": "N2",
+              "source_text": "InstructLab",
+              "target_id": "N1",
+              "target_text": "Docling",
+              "directed": false,
+              "relation": "connected_to",
+              "connector_type": "line",
+              "confidence": 0.95
+            },
+            {
+              "source_id": "N3",
+              "source_text": "LlamaIndex",
+              "target_id": "N1",
+              "target_text": "Docling",
+              "directed": false,
+              "relation": "connected_to",
+              "connector_type": "line",
+              "confidence": 0.95
+            },
+            {
+              "source_id": "N4",
+              "source_text": "LangChain",
+              "target_id": "N1",
+              "target_text": "Docling",
+              "directed": false,
+              "relation": "connected_to",
+              "connector_type": "line",
+              "confidence": 0.95
+            },
+            {
+              "source_id": "N5",
+              "source_text": "Bee Agent Framework",
+              "target_id": "N1",
+              "target_text": "Docling",
+              "directed": false,
+              "relation": "connected_to",
+              "connector_type": "line",
+              "confidence": 0.95
+            },
+            {
+              "source_id": "N6",
+              "source_text": "spaCy",
+              "target_id": "N1",
+              "target_text": "Docling",
+              "directed": false,
+              "relation": "connected_to",
+              "connector_type": "line",
+              "confidence": 0.95
+            },
+            {
+              "source_id": "N7",
+              "source_text": "DataPrepKit",
+              "target_id": "N1",
+              "target_text": "Docling",
+              "directed": false,
+              "relation": "connected_to",
+              "connector_type": "line",
+              "confidence": 0.95
+            }
+          ],
+          "relationships": [
+            "Docling is connected to InstructLab",
+            "Docling is connected to LlamaIndex",
+            "Docling is connected to LangChain",
+            "Docling is connected to Bee Agent Framework",
+            "Docling is connected to spaCy",
+            "Docling is connected to DataPrepKit"
+          ],
+          "notes": [
+            "Figure 6 from the document illustrating the Docling ecosystem."
+          ],
+          "labels_detected": [
+            "InstructLab",
+            "Llamalndex",
+            "LangChain",
+            "Bee Agent Framework",
+            "spaCy",
+            "DataPrepKit",
+            "Docling",
+            "Bee Agent",
+            "Framework",
+            "..."
+          ]
+        }
+      ]
+    },
+    {
+      "doc_stem": "sample2_arch_layout_scanned",
+      "pdf_type": "scanned",
+      "input_pdf": "P:\\Granite Docling v2\\data\\input\\scanned\\sample2_arch_layout_scanned.pdf",
+      "inspection": {
+        "file_path": "P:\\Granite Docling v2\\data\\input\\scanned\\sample2_arch_layout_scanned.pdf",
+        "num_pages": 1,
+        "total_embedded_chars": 0,
+        "classification": "scanned",
+        "pages": [
+          {
+            "page_no": 1,
+            "width_pt": 612.0,
+            "height_pt": 792.0,
+            "embedded_char_count": 0,
+            "embedded_text_preview": "",
+            "object_count": 1
+          }
+        ]
+      },
+      "status": "success",
+      "errors": [],
+      "model_name": "Granite-Docling-v2-500M",
+      "model_repo_id": "ibm-granite/granite-docling-v2-500m",
+      "model_preset": "granite_docling_v2_500m",
+      "response_format": "doclang",
+      "converter_init_time_sec": 7.665,
+      "conversion_time_sec": 354.827,
+      "total_vlm_generation_time_sec": 353.007,
+      "baseline_rss_mb": 1371.45,
+      "peak_rss_mb": 1772.69,
+      "delta_rss_mb": 401.25,
+      "end_rss_mb": 1407.5,
+      "num_pages": 1,
+      "total_tokens_generated": 1021,
+      "tokens_per_second": 2.89,
+      "page_metrics": [
+        {
+          "page_no": 1,
+          "width_pt": 612.0,
+          "height_pt": 792.0,
+          "vlm_generation_time_sec": 353.007,
+          "num_tokens": 1021,
+          "stop_reason": "unspecified",
+          "raw_doclang_chars": 8420,
+          "has_doclang_root": true,
+          "raw_doclang_path": "P:\\Granite Docling v2\\data\\output\\scanned\\sample2_arch_layout_scanned\\raw_doclang\\page_001.doclang.xml"
+        }
+      ],
+      "element_counts": {
+        "total_items": 44,
+        "texts": 43,
+        "tables": 0,
+        "pictures": 1,
+        "groups": 5,
+        "key_value_items": 0,
+        "form_items": 0,
+        "label_list_item": 5,
+        "label_picture": 1,
+        "label_section_header": 2,
+        "label_text": 36
+      },
+      "output_paths": {
+        "raw_doclang_dir": "P:\\Granite Docling v2\\data\\output\\scanned\\sample2_arch_layout_scanned\\raw_doclang",
+        "combined_raw_doclang": "P:\\Granite Docling v2\\data\\output\\scanned\\sample2_arch_layout_scanned\\raw_doclang\\combined_raw_doclang.txt",
+        "assembled_doclang": "P:\\Granite Docling v2\\data\\output\\scanned\\sample2_arch_layout_scanned\\raw_doclang\\document_assembled.doclang.xml",
+        "markdown": "P:\\Granite Docling v2\\data\\output\\scanned\\sample2_arch_layout_scanned\\markdown\\sample2_arch_layout_scanned.md",
+        "markdown_with_images": "P:\\Granite Docling v2\\data\\output\\scanned\\sample2_arch_layout_scanned\\markdown\\sample2_arch_layout_scanned_with_images.md",
+        "json": "P:\\Granite Docling v2\\data\\output\\scanned\\sample2_arch_layout_scanned\\json\\sample2_arch_layout_scanned.json",
+        "images_dir": "P:\\Granite Docling v2\\data\\output\\scanned\\sample2_arch_layout_scanned\\images",
+        "saved_page_images": [
+          "P:\\Granite Docling v2\\data\\output\\scanned\\sample2_arch_layout_scanned\\images\\page_001.png"
+        ],
+        "saved_picture_images": [
+          "P:\\Granite Docling v2\\data\\output\\scanned\\sample2_arch_layout_scanned\\images\\picture_001.png"
+        ]
+      },
+      "chart_extraction_time_sec": 9.059,
+      "charts_extracted": 0,
+      "chart_details": [
+        {
+          "is_chart": false,
+          "is_diagram": true,
+          "is_general_image": false,
+          "chart_type": "flow_chart",
+          "title": "Docling Document Processing Pipeline",
+          "description": "A workflow diagram showing the Docling processing pipeline, illustrating input formats (PDF, images, md, html, docx, etc.), building/parsing stages (PDF Pipeline, Simple Pipeline), enrichment (Docling Document), and output/usage (Export JSON, Markdown, HTML, Figures, Chunking for RAG).",
+          "x_axis_label": "",
+          "y_axis_label": "",
+          "legends": [],
+          "categories": [
+            "PDF / images",
+            "PDF Pipeline (Parse PDF pages -> OCR -> Layout Analysis -> Table Structure -> Assemble Document)",
+            "Input formats (md, html, AsciiDoc, docx, pptx, xlsx)",
+            "Simple Pipeline (Parse Markup Format -> Assemble Document)",
+            "Docling Document",
+            "Export JSON, Markdown, HTML, Figures, ...",
+            "Chunking for RAG"
+          ],
+          "confidence": "0.962",
+          "extraction_sources": [
+            "rapidocr",
+            "opencv",
+            "gemini_vlm"
+          ],
+          "panels": [],
+          "diagram_type": "flow_chart",
+          "extracted_text": [
+            "PDF Pipeline",
+            "##",
+            "Adobe",
+            "Layout",
+            "Export JSON,",
+            "pdf",
+            "Table",
+            "Structure",
+            "Assemble",
+            "Markdown,",
+            "images",
+            "pages",
+            "Document",
+            "Simple Pipeline",
+            "Docling",
+            "md",
+            "AsciiDoc",
+            "Parse Markup",
+            "...",
+            "docx",
+            "pptx",
+            "xlsx",
+            "Build",
+            "Enrich",
+            "Use",
+            "PDF",
+            "Node 7",
+            "pdf Adobe",
+            "DE",
+            "OCR",
+            "Node 8",
+            "Export JSON, Markdown, HTML, Figures,",
+            "pages Parse PDF",
+            "Layout Analysis",
+            "Table Structure",
+            "Assemble Document",
+            "M\u2193",
+            "<1>",
+            "ascii",
+            "Docling Document",
+            "[110] 000 [ioi]",
+            "html AsciiDoc",
+            "Chunking for RAG",
+            "W docx",
+            "P pptx",
+            "Parse Markup Build Format",
+            "\u8fdb",
+            "{;}",
+            "Parse PDF",
+            "Analysis",
+            "Figures,",
+            "HTML,",
+            "html",
+            "Chunking",
+            "for RAG",
+            "W",
+            "P",
+            "X",
+            "Format",
+            "[110]",
+            "000",
+            "[ioi]",
+            "Parse PDF pages",
+            "Parse Markup Format",
+            "Export JSON, Markdown, HTML, Figures, ..."
+          ],
+          "shapes": [
+            {
+              "shape_type": "box",
+              "text": "PDF Pipeline"
+            },
+            {
+              "shape_type": "box",
+              "text": "Simple Pipeline"
+            },
+            {
+              "shape_type": "box",
+              "text": "Docling Document"
+            }
+          ],
+          "nodes": [
+            {
+              "node_id": "N1",
+              "node_text": "PDF / images",
+              "node_shape": "icon",
+              "confidence": 0.95
+            },
+            {
+              "node_id": "N2",
+              "node_text": "PDF Pipeline (Parse PDF pages -> OCR -> Layout Analysis -> Table Structure -> Assemble Document)",
+              "node_shape": "box",
+              "confidence": 0.95
+            },
+            {
+              "node_id": "N3",
+              "node_text": "Input formats (md, html, AsciiDoc, docx, pptx, xlsx)",
+              "node_shape": "icon",
+              "confidence": 0.95
+            },
+            {
+              "node_id": "N4",
+              "node_text": "Simple Pipeline (Parse Markup Format -> Assemble Document)",
+              "node_shape": "box",
+              "confidence": 0.95
+            },
+            {
+              "node_id": "N5",
+              "node_text": "Docling Document",
+              "node_shape": "box",
+              "confidence": 0.95
+            },
+            {
+              "node_id": "N6",
+              "node_text": "Export JSON, Markdown, HTML, Figures, ...",
+              "node_shape": "box",
+              "confidence": 0.95
+            },
+            {
+              "node_id": "N7",
+              "node_text": "Chunking for RAG",
+              "node_shape": "box",
+              "confidence": 0.95
+            }
+          ],
+          "connections": [
+            {
+              "source_id": "N1",
+              "source_text": "PDF / images",
+              "target_id": "N2",
+              "target_text": "PDF Pipeline",
+              "directed": true,
+              "relation": "leads_to",
+              "connector_type": "arrow",
+              "confidence": 0.95
+            },
+            {
+              "source_id": "N3",
+              "source_text": "Input formats",
+              "target_id": "N4",
+              "target_text": "Simple Pipeline",
+              "directed": true,
+              "relation": "leads_to",
+              "connector_type": "arrow",
+              "confidence": 0.95
+            },
+            {
+              "source_id": "N2",
+              "source_text": "PDF Pipeline",
+              "target_id": "N5",
+              "target_text": "Docling Document",
+              "directed": true,
+              "relation": "leads_to",
+              "connector_type": "arrow",
+              "confidence": 0.95
+            },
+            {
+              "source_id": "N4",
+              "source_text": "Simple Pipeline",
+              "target_id": "N5",
+              "target_text": "Docling Document",
+              "directed": true,
+              "relation": "leads_to",
+              "connector_type": "arrow",
+              "confidence": 0.95
+            },
+            {
+              "source_id": "N5",
+              "source_text": "Docling Document",
+              "target_id": "N6",
+              "target_text": "Export JSON, Markdown, HTML, Figures",
+              "directed": true,
+              "relation": "leads_to",
+              "connector_type": "arrow",
+              "confidence": 0.95
+            },
+            {
+              "source_id": "N6",
+              "source_text": "Export JSON, Markdown, HTML, Figures",
+              "target_id": "N7",
+              "target_text": "Chunking for RAG",
+              "directed": true,
+              "relation": "leads_to",
+              "connector_type": "arrow",
+              "confidence": 0.95
+            }
+          ],
+          "relationships": [
+            "PDF and images flow into the PDF Pipeline (Build stage), which includes parsing pages, OCR, layout analysis, table structure, and document assembly.",
+            "Markup formats (md, html, AsciiDoc, docx, pptx, xlsx) flow into the Simple Pipeline (Build stage), which includes parsing markup and assembling the document.",
+            "Both pipelines feed into the Docling Document (Enrich stage).",
+            "The Docling Document feeds into the Use stage for export and RAG chunking."
+          ],
+          "notes": [
+            "The diagram is structured into columns representing phases: Build, Enrich, and Use."
+          ],
+          "labels_detected": [
+            "PDF Pipeline",
+            "##",
+            "Adobe",
+            "Layout",
+            "Export JSON,",
+            "pdf",
+            "Table",
+            "Structure",
+            "Assemble",
+            "Markdown,",
+            "images",
+            "pages",
+            "Document",
+            "Simple Pipeline",
+            "Docling",
+            "md",
+            "AsciiDoc",
+            "Parse Markup",
+            "...",
+            "docx",
+            "pptx",
+            "xlsx",
+            "Build",
+            "Enrich",
+            "Use",
+            "PDF",
+            "Node 7",
+            "pdf Adobe",
+            "DE",
+            "OCR",
+            "Node 8",
+            "Export JSON, Markdown, HTML, Figures,",
+            "pages Parse PDF",
+            "Layout Analysis",
+            "Table Structure",
+            "Assemble Document",
+            "M\u2193",
+            "<1>",
+            "ascii",
+            "Docling Document",
+            "[110] 000 [ioi]",
+            "html AsciiDoc",
+            "Chunking for RAG",
+            "W docx",
+            "P pptx",
+            "Parse Markup Build Format",
+            "\u8fdb",
+            "{;}",
+            "Parse PDF",
+            "Analysis",
+            "Figures,",
+            "HTML,",
+            "html",
+            "Chunking",
+            "for RAG",
+            "W",
+            "P",
+            "X",
+            "Format",
+            "[110]",
+            "000",
+            "[ioi]",
+            "Parse PDF pages",
+            "Parse Markup Format",
+            "Export JSON, Markdown, HTML, Figures, ..."
+          ]
+        }
+      ]
+    },
+    {
+      "doc_stem": "sample_scanned_report",
+      "pdf_type": "scanned",
+      "input_pdf": "P:\\Granite Docling v2\\data\\input\\scanned\\sample_scanned_report.pdf",
+      "inspection": {
+        "file_path": "P:\\Granite Docling v2\\data\\input\\scanned\\sample_scanned_report.pdf",
+        "num_pages": 3,
+        "total_embedded_chars": 0,
+        "classification": "scanned",
+        "pages": [
+          {
+            "page_no": 1,
+            "width_pt": 595.28,
+            "height_pt": 841.89,
+            "embedded_char_count": 0,
+            "embedded_text_preview": "",
+            "object_count": 1
+          },
+          {
+            "page_no": 2,
+            "width_pt": 595.28,
+            "height_pt": 841.89,
+            "embedded_char_count": 0,
+            "embedded_text_preview": "",
+            "object_count": 1
+          },
+          {
+            "page_no": 3,
+            "width_pt": 595.28,
+            "height_pt": 841.89,
+            "embedded_char_count": 0,
+            "embedded_text_preview": "",
+            "object_count": 1
+          }
+        ]
+      },
+      "status": "success",
+      "errors": [],
+      "model_name": "Granite-Docling-v2-500M",
+      "model_repo_id": "ibm-granite/granite-docling-v2-500m",
+      "model_preset": "granite_docling_v2_500m",
+      "response_format": "doclang",
+      "converter_init_time_sec": 7.665,
+      "conversion_time_sec": 204.088,
+      "total_vlm_generation_time_sec": 201.233,
+      "baseline_rss_mb": 1290.45,
+      "peak_rss_mb": 2006.05,
+      "delta_rss_mb": 715.6,
+      "end_rss_mb": 1419.23,
+      "num_pages": 3,
+      "total_tokens_generated": 501,
+      "tokens_per_second": 2.49,
+      "page_metrics": [
+        {
+          "page_no": 1,
+          "width_pt": 595.28,
+          "height_pt": 841.89,
+          "vlm_generation_time_sec": 67.078,
+          "num_tokens": 166,
+          "stop_reason": "unspecified",
+          "raw_doclang_chars": 1598,
+          "has_doclang_root": true,
+          "raw_doclang_path": "P:\\Granite Docling v2\\data\\output\\scanned\\sample_scanned_report\\raw_doclang\\page_001.doclang.xml"
+        },
+        {
+          "page_no": 2,
+          "width_pt": 595.28,
+          "height_pt": 841.89,
+          "vlm_generation_time_sec": 67.078,
+          "num_tokens": 217,
+          "stop_reason": "unspecified",
+          "raw_doclang_chars": 1846,
+          "has_doclang_root": true,
+          "raw_doclang_path": "P:\\Granite Docling v2\\data\\output\\scanned\\sample_scanned_report\\raw_doclang\\page_002.doclang.xml"
+        },
+        {
+          "page_no": 3,
+          "width_pt": 595.28,
+          "height_pt": 841.89,
+          "vlm_generation_time_sec": 67.078,
+          "num_tokens": 118,
+          "stop_reason": "unspecified",
+          "raw_doclang_chars": 1324,
+          "has_doclang_root": true,
+          "raw_doclang_path": "P:\\Granite Docling v2\\data\\output\\scanned\\sample_scanned_report\\raw_doclang\\page_003.doclang.xml"
+        }
+      ],
+      "element_counts": {
+        "total_items": 27,
+        "texts": 24,
+        "tables": 1,
+        "pictures": 3,
+        "groups": 1,
+        "key_value_items": 0,
+        "form_items": 0,
+        "label_caption": 3,
+        "label_list_item": 3,
+        "label_picture": 3,
+        "label_section_header": 9,
+        "label_table": 1,
+        "label_text": 8
+      },
+      "output_paths": {
+        "raw_doclang_dir": "P:\\Granite Docling v2\\data\\output\\scanned\\sample_scanned_report\\raw_doclang",
+        "combined_raw_doclang": "P:\\Granite Docling v2\\data\\output\\scanned\\sample_scanned_report\\raw_doclang\\combined_raw_doclang.txt",
+        "assembled_doclang": "P:\\Granite Docling v2\\data\\output\\scanned\\sample_scanned_report\\raw_doclang\\document_assembled.doclang.xml",
+        "markdown": "P:\\Granite Docling v2\\data\\output\\scanned\\sample_scanned_report\\markdown\\sample_scanned_report.md",
+        "markdown_with_images": "P:\\Granite Docling v2\\data\\output\\scanned\\sample_scanned_report\\markdown\\sample_scanned_report_with_images.md",
+        "json": "P:\\Granite Docling v2\\data\\output\\scanned\\sample_scanned_report\\json\\sample_scanned_report.json",
+        "images_dir": "P:\\Granite Docling v2\\data\\output\\scanned\\sample_scanned_report\\images",
+        "saved_page_images": [
+          "P:\\Granite Docling v2\\data\\output\\scanned\\sample_scanned_report\\images\\page_001.png",
+          "P:\\Granite Docling v2\\data\\output\\scanned\\sample_scanned_report\\images\\page_002.png",
+          "P:\\Granite Docling v2\\data\\output\\scanned\\sample_scanned_report\\images\\page_003.png"
+        ],
+        "saved_picture_images": [
+          "P:\\Granite Docling v2\\data\\output\\scanned\\sample_scanned_report\\images\\picture_001.png",
+          "P:\\Granite Docling v2\\data\\output\\scanned\\sample_scanned_report\\images\\picture_002.png",
+          "P:\\Granite Docling v2\\data\\output\\scanned\\sample_scanned_report\\images\\picture_003.png"
+        ]
+      },
+      "chart_extraction_time_sec": 4.528,
+      "charts_extracted": 1,
+      "chart_details": [
+        {
+          "is_chart": false,
+          "is_diagram": false,
+          "is_general_image": true,
+          "chart_type": "illustration",
+          "title": "Typical two-lane access road (illustrative)",
+          "description": "An illustration showing a typical two-lane access road in perspective view, with trees or lamp posts on either side.",
+          "x_axis_label": "",
+          "y_axis_label": "",
+          "legends": [],
+          "categories": [],
+          "confidence": "0.95",
+          "extraction_sources": [
+            "rapidocr",
+            "gemini_vlm"
+          ],
+          "panels": [],
+          "visual_elements": [
+            {
+              "element": "road",
+              "role": "main subject",
+              "confidence": 0.95
+            },
+            {
+              "element": "center line",
+              "role": "road marking",
+              "confidence": 0.9
+            },
+            {
+              "element": "trees/lamp posts",
+              "role": "scenery",
+              "confidence": 0.85
+            }
+          ],
+          "extracted_text": [
+            "Figure 1. Typical two-lane access road (illustrative)"
+          ],
+          "labels_detected": [
+            "Figure 1. Typical two-lane access road (illustrative)"
+          ]
+        },
+        {
+          "is_chart": true,
+          "is_diagram": false,
+          "is_general_image": false,
+          "chart_type": "bar_chart",
+          "title": "Count of surveyed segments by condition",
+          "description": "Bar chart showing the count of surveyed segments categorized by condition (Good, Fair, Poor, Very poor).",
+          "x_axis_label": "",
+          "y_axis_label": "",
+          "legends": [
+            "Value"
+          ],
+          "categories": [
+            "Good",
+            "Fair",
+            "Poor",
+            "Very poor"
+          ],
+          "confidence": "0.943",
+          "extraction_sources": [
+            "rapidocr",
+            "opencv",
+            "gemini_vlm"
+          ],
+          "panels": [
+            {
+              "chart_type": "bar_chart",
+              "title": "Count of surveyed segments by condition",
+              "x_axis_label": "",
+              "y_axis_label": "",
+              "legends": [
+                "Value"
+              ],
+              "categories": [
+                "Good",
+                "Fair",
+                "Poor",
+                "Very poor"
+              ],
+              "data_series": [
+                {
+                  "series_name": "Value",
+                  "points": [
+                    {
+                      "point_label": "Fair",
+                      "point_value": "11.0",
+                      "percentage": "34.4"
+                    },
+                    {
+                      "point_label": "Very poor",
+                      "point_value": "9.0",
+                      "percentage": "28.1"
+                    },
+                    {
+                      "point_label": "Good",
+                      "point_value": "7.0",
+                      "percentage": "21.9"
+                    },
+                    {
+                      "point_label": "Poor",
+                      "point_value": "5.0",
+                      "percentage": "15.6"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "extracted_text": [
+            "11",
+            "9",
+            "7",
+            "5",
+            "Good",
+            "Fair",
+            "Poor",
+            "Very poor"
+          ]
+        },
+        {
+          "is_chart": false,
+          "is_diagram": true,
+          "is_general_image": false,
+          "chart_type": "network_diagram",
+          "title": "Technical Review Report | Page 3",
+          "description": "A network diagram consisting of 7 nodes labeled J1 through J7 connected by undirected lines.",
+          "x_axis_label": "",
+          "y_axis_label": "",
+          "legends": [],
+          "categories": [
+            "J1",
+            "J2",
+            "J3",
+            "J4",
+            "J5",
+            "J6",
+            "J7"
+          ],
+          "confidence": "0.975",
+          "extraction_sources": [
+            "rapidocr",
+            "opencv",
+            "gemini_vlm"
+          ],
+          "panels": [],
+          "diagram_type": "network_diagram",
+          "extracted_text": [
+            "J2",
+            "J4",
+            "Q",
+            "J3",
+            ")J7",
+            "J5",
+            "J6",
+            "J1",
+            "J7"
+          ],
+          "shapes": [
+            {
+              "shape_type": "circle",
+              "text": "J1"
+            },
+            {
+              "shape_type": "circle",
+              "text": "J2"
+            },
+            {
+              "shape_type": "circle",
+              "text": "J3"
+            },
+            {
+              "shape_type": "circle",
+              "text": "J4"
+            },
+            {
+              "shape_type": "circle",
+              "text": "J5"
+            },
+            {
+              "shape_type": "circle",
+              "text": "J6"
+            },
+            {
+              "shape_type": "circle",
+              "text": "J7"
+            }
+          ],
+          "nodes": [
+            {
+              "node_id": "N1",
+              "node_text": "J1",
+              "node_shape": "circle",
+              "confidence": 0.95
+            },
+            {
+              "node_id": "N2",
+              "node_text": "J2",
+              "node_shape": "circle",
+              "confidence": 0.95
+            },
+            {
+              "node_id": "N3",
+              "node_text": "J3",
+              "node_shape": "circle",
+              "confidence": 0.95
+            },
+            {
+              "node_id": "N4",
+              "node_text": "J4",
+              "node_shape": "circle",
+              "confidence": 0.95
+            },
+            {
+              "node_id": "N5",
+              "node_text": "J5",
+              "node_shape": "circle",
+              "confidence": 0.95
+            },
+            {
+              "node_id": "N6",
+              "node_text": "J6",
+              "node_shape": "circle",
+              "confidence": 0.95
+            },
+            {
+              "node_id": "N7",
+              "node_text": "J7",
+              "node_shape": "circle",
+              "confidence": 0.95
+            }
+          ],
+          "connections": [
+            {
+              "source_id": "N1",
+              "source_text": "J1",
+              "target_id": "N2",
+              "target_text": "J2",
+              "directed": false,
+              "relation": "connected_to",
+              "connector_type": "line",
+              "confidence": 0.95
+            },
+            {
+              "source_id": "N1",
+              "source_text": "J1",
+              "target_id": "N5",
+              "target_text": "J5",
+              "directed": false,
+              "relation": "connected_to",
+              "connector_type": "line",
+              "confidence": 0.95
+            },
+            {
+              "source_id": "N2",
+              "source_text": "J2",
+              "target_id": "N5",
+              "target_text": "J5",
+              "directed": false,
+              "relation": "connected_to",
+              "connector_type": "line",
+              "confidence": 0.95
+            },
+            {
+              "source_id": "N2",
+              "source_text": "J2",
+              "target_id": "N3",
+              "target_text": "J3",
+              "directed": false,
+              "relation": "connected_to",
+              "connector_type": "line",
+              "confidence": 0.95
+            },
+            {
+              "source_id": "N2",
+              "source_text": "J2",
+              "target_id": "N6",
+              "target_text": "J6",
+              "directed": false,
+              "relation": "connected_to",
+              "connector_type": "line",
+              "confidence": 0.95
+            },
+            {
+              "source_id": "N3",
+              "source_text": "J3",
+              "target_id": "N4",
+              "target_text": "J4",
+              "directed": false,
+              "relation": "connected_to",
+              "connector_type": "line",
+              "confidence": 0.95
+            },
+            {
+              "source_id": "N3",
+              "source_text": "J3",
+              "target_id": "N6",
+              "target_text": "J6",
+              "directed": false,
+              "relation": "connected_to",
+              "connector_type": "line",
+              "confidence": 0.95
+            },
+            {
+              "source_id": "N4",
+              "source_text": "J4",
+              "target_id": "N7",
+              "target_text": "J7",
+              "directed": false,
+              "relation": "connected_to",
+              "connector_type": "line",
+              "confidence": 0.95
+            },
+            {
+              "source_id": "N6",
+              "source_text": "J6",
+              "target_id": "N7",
+              "target_text": "J7",
+              "directed": false,
+              "relation": "connected_to",
+              "connector_type": "line",
+              "confidence": 0.95
+            }
+          ],
+          "relationships": [
+            "J1 is connected to J2 and J5",
+            "J2 is connected to J1, J5, J3, and J6",
+            "J3 is connected to J2, J4, and J6",
+            "J4 is connected to J3 and J7",
+            "J5 is connected to J1 and J2",
+            "J6 is connected to J2, J3, and J7",
+            "J7 is connected to J4 and J6"
+          ],
+          "labels_detected": [
+            "J2",
+            "J4",
+            "Q",
+            "J3",
+            ")J7",
+            "J5",
+            "J6",
+            "J1",
+            "J7"
+          ]
+        }
+      ]
+    }
+  ],
+  "evaluations": [
+    {
+      "doc_stem": "native_pdf_with_images_tables_graphs",
+      "pdf_type": "native",
+      "raw_doclang_validations": [
+        {
+          "file_path": "P:\\Granite Docling v2\\data\\output\\native\\native_pdf_with_images_tables_graphs\\raw_doclang\\page_001.doclang.xml",
+          "valid": true,
+          "warnings": [
+            "No DocLang version declared; validating against the latest schema (0.10)."
+          ],
+          "errors": []
+        },
+        {
+          "file_path": "P:\\Granite Docling v2\\data\\output\\native\\native_pdf_with_images_tables_graphs\\raw_doclang\\page_002.doclang.xml",
+          "valid": true,
+          "warnings": [
+            "No DocLang version declared; validating against the latest schema (0.10)."
+          ],
+          "errors": []
+        },
+        {
+          "file_path": "P:\\Granite Docling v2\\data\\output\\native\\native_pdf_with_images_tables_graphs\\raw_doclang\\page_003.doclang.xml",
+          "valid": true,
+          "warnings": [
+            "No DocLang version declared; validating against the latest schema (0.10)."
+          ],
+          "errors": []
+        }
+      ],
+      "assembled_doclang_validation": {
+        "file_path": "P:\\Granite Docling v2\\data\\output\\native\\native_pdf_with_images_tables_graphs\\raw_doclang\\document_assembled.doclang.xml",
+        "valid": true,
+        "warnings": [],
+        "errors": []
+      },
+      "markdown_chars": 5016,
+      "markdown_words": 500,
+      "heading_count": 7,
+      "headings_preview": [
+        "Bengaluru Urban Mobility: A Sample Data Report",
+        "1. Executive Summary",
+        "2. Mobility Network Overview",
+        "3. Sample Monthly Ridership",
+        "4. Estimated Travel Mode Share",
+        "5. Supporting Observations",
+        "6. Conclusion"
+      ],
+      "table_count": 3,
+      "table_summaries": [
+        {
+          "table_index": 1,
+          "num_rows": 5,
+          "num_cols": 3,
+          "num_cells": 15,
+          "sample_cells": [
+            "Month",
+            "Ridership (thousand passengers)",
+            "Change from previous month",
+            "January",
+            "42",
+            "\u2014"
+          ]
+        },
+        {
+          "table_index": 2,
+          "num_rows": 3,
+          "num_cols": 3,
+          "num_cells": 9,
+          "sample_cells": [
+            "Month",
+            "Ridership (thousand passengers)",
+            "Change from previous month",
+            "May",
+            "63",
+            "+8.6%"
+          ]
+        },
+        {
+          "table_index": 3,
+          "num_rows": 5,
+          "num_cols": 3,
+          "num_cells": 15,
+          "sample_cells": [
+            "Area",
+            "Observation",
+            "Potential action",
+            "Bus access",
+            "Some neighbourhoods may be far from frequent route",
+            "Receive feedback feeder routes and stop spacing."
+          ]
+        }
+      ],
+      "picture_count": 3,
+      "picture_summaries": [
+        {
+          "picture_index": 1,
+          "page_no": 1,
+          "bbox": {
+            "l": 97.66240312500001,
+            "t": 297.621198828125,
+            "r": 499.93849218750006,
+            "b": 328.86320312500004,
+            "coord_origin": "TOPLEFT"
+          },
+          "num_annotations": 0,
+          "num_captions": 0,
+          "is_chart": false,
+          "chart_type": "flow_chart",
+          "title": "",
+          "x_axis_label": "",
+          "y_axis_label": "",
+          "legends": [],
+          "categories": [
+            "Residential areas",
+            "Feeder bus",
+            "Metro station",
+            "Workplace / destination"
+          ],
+          "chart_table_rows": 4,
+          "chart_table_cols": 3
+        },
+        {
+          "picture_index": 2,
+          "page_no": 1,
+          "bbox": {
+            "l": 101.15034609375,
+            "t": 466.98574843750004,
+            "r": 492.96260625,
+            "b": 633.0616660156251,
+            "coord_origin": "TOPLEFT"
+          },
+          "num_annotations": 0,
+          "num_captions": 0,
+          "is_chart": true,
+          "chart_type": "bar_chart",
+          "title": "Monthly Public Transport Ridership",
+          "x_axis_label": "Month",
+          "y_axis_label": "Ridership (thousand passengers)",
+          "legends": [
+            "Series 1"
+          ],
+          "categories": [
+            "Jan",
+            "Feb",
+            "Mar",
+            "Apr",
+            "May",
+            "Jun"
+          ],
+          "chart_table_rows": 7,
+          "chart_table_cols": 2
+        },
+        {
+          "picture_index": 3,
+          "page_no": 3,
+          "bbox": {
+            "l": 196.48745390625,
+            "t": 138.1225453125,
+            "r": 435.99287109375,
+            "b": 304.198462890625,
+            "coord_origin": "TOPLEFT"
+          },
+          "num_annotations": 0,
+          "num_captions": 1,
+          "is_chart": true,
+          "chart_type": "pie_chart",
+          "title": "Estimated Mode Share",
+          "x_axis_label": "",
+          "y_axis_label": "",
+          "legends": [
+            "Bus",
+            "Walking/Cycling",
+            "Private vehicle",
+            "Metro"
+          ],
+          "categories": [
+            "Bus",
+            "Walking/Cycling",
+            "Private vehicle",
+            "Metro"
+          ],
+          "chart_table_rows": 5,
+          "chart_table_cols": 3
+        }
+      ],
+      "charts_with_details": 2,
+      "reading_order_items": 24,
+      "embedded_text_word_recall": 0.9913,
+      "embedded_text_seq_similarity": 0.5477
+    },
+    {
+      "doc_stem": "sample1_charts_tables",
+      "pdf_type": "native",
+      "raw_doclang_validations": [
+        {
+          "file_path": "P:\\Granite Docling v2\\data\\output\\native\\sample1_charts_tables\\raw_doclang\\page_001.doclang.xml",
+          "valid": true,
+          "warnings": [
+            "No DocLang version declared; validating against the latest schema (0.10)."
+          ],
+          "errors": []
+        },
+        {
+          "file_path": "P:\\Granite Docling v2\\data\\output\\native\\sample1_charts_tables\\raw_doclang\\page_002.doclang.xml",
+          "valid": true,
+          "warnings": [
+            "No DocLang version declared; validating against the latest schema (0.10)."
+          ],
+          "errors": []
+        }
+      ],
+      "assembled_doclang_validation": {
+        "file_path": "P:\\Granite Docling v2\\data\\output\\native\\sample1_charts_tables\\raw_doclang\\document_assembled.doclang.xml",
+        "valid": true,
+        "warnings": [],
+        "errors": []
+      },
+      "markdown_chars": 11693,
+      "markdown_words": 1466,
+      "heading_count": 3,
+      "headings_preview": [
+        "5.3 Benchmarking Methodology",
+        "5.4 Results",
+        "8 Future Work and Contributions"
+      ],
+      "table_count": 1,
+      "table_summaries": [
+        {
+          "table_index": 1,
+          "num_rows": 5,
+          "num_cols": 5,
+          "num_cells": 25,
+          "sample_cells": [
+            "Asset",
+            "Version",
+            "OCR",
+            "Layout",
+            "Tables",
+            "Docling"
+          ]
+        }
+      ],
+      "picture_count": 5,
+      "picture_summaries": [
+        {
+          "picture_index": 1,
+          "page_no": 1,
+          "bbox": {
+            "l": 71.71875,
+            "t": 176.34375,
+            "r": 279.703125,
+            "b": 464.0625,
+            "coord_origin": "TOPLEFT"
+          },
+          "num_annotations": 0,
+          "num_captions": 1,
+          "is_chart": true,
+          "chart_type": "pie_chart",
+          "title": "Dataset categories and sample counts for documents and pages.",
+          "x_axis_label": "",
+          "y_axis_label": "",
+          "legends": [
+            "Annual Reports",
+            "Patents",
+            "CCPdf (misc)",
+            "Science",
+            "Law and Regulations",
+            "Spec sheets",
+            "Manuals"
+          ],
+          "categories": [
+            "Annual Reports",
+            "Patents",
+            "CCPdf (misc)",
+            "Science",
+            "Law and Regulations",
+            "Spec sheets",
+            "Manuals"
+          ],
+          "chart_table_rows": 15,
+          "chart_table_cols": 4
+        },
+        {
+          "picture_index": 2,
+          "page_no": 1,
+          "bbox": {
+            "l": 356.203125,
+            "t": 283.078125,
+            "r": 521.15625,
+            "b": 448.59375,
+            "coord_origin": "TOPLEFT"
+          },
+          "num_annotations": 0,
+          "num_captions": 1,
+          "is_chart": true,
+          "chart_type": "scatter_chart",
+          "title": "Distribution of conversion times for all documents, ordered by number of pages in a document, on all system configurations",
+          "x_axis_label": "Number of pages",
+          "y_axis_label": "sec",
+          "legends": [
+            "x86 CPU",
+            "M3 Max",
+            "L4 GPU"
+          ],
+          "categories": [],
+          "chart_table_rows": 4,
+          "chart_table_cols": 6
+        },
+        {
+          "picture_index": 3,
+          "page_no": 2,
+          "bbox": {
+            "l": 105.1875,
+            "t": 54.140625,
+            "r": 506.8125,
+            "b": 252.140625,
+            "coord_origin": "TOPLEFT"
+          },
+          "num_annotations": 0,
+          "num_captions": 1,
+          "is_chart": true,
+          "chart_type": "box_plot + bar_chart",
+          "title": "Contributions of PDF backend and AI models to the conversion time of a page (in seconds per page)",
+          "x_axis_label": "",
+          "y_axis_label": "sec/page",
+          "legends": [
+            "x86 CPU",
+            "M3 Max",
+            "L4 GPU"
+          ],
+          "categories": [
+            "Pdf Parse",
+            "OCR",
+            "Layout",
+            "Table Structure",
+            "Page Total"
+          ],
+          "chart_table_rows": 11,
+          "chart_table_cols": 5
+        },
+        {
+          "picture_index": 4,
+          "page_no": 2,
+          "bbox": {
+            "l": 78.890625,
+            "t": 329.484375,
+            "r": 267.75,
+            "b": 518.203125,
+            "coord_origin": "TOPLEFT"
+          },
+          "num_annotations": 0,
+          "num_captions": 1,
+          "is_chart": true,
+          "chart_type": "bar_chart",
+          "title": "Conversion time in seconds per page on our dataset in three scenarios, across all assets and system configurations",
+          "x_axis_label": "",
+          "y_axis_label": "sec/page",
+          "legends": [
+            "x86 CPU",
+            "M3 Max",
+            "L4 GPU"
+          ],
+          "categories": [
+            "Docling",
+            "Marker",
+            "Mineru",
+            "Unstructured"
+          ],
+          "chart_table_rows": 5,
+          "chart_table_cols": 4
+        },
+        {
+          "picture_index": 5,
+          "page_no": 2,
+          "bbox": {
+            "l": 322.734375,
+            "t": 332.578125,
+            "r": 553.4296875,
+            "b": 430.03125,
+            "coord_origin": "TOPLEFT"
+          },
+          "num_annotations": 0,
+          "num_captions": 1,
+          "is_chart": false,
+          "chart_type": "network_diagram",
+          "title": "Ecosystem of Docling integrations",
+          "x_axis_label": "",
+          "y_axis_label": "",
+          "legends": [],
+          "categories": [
+            "Docling",
+            "InstructLab",
+            "LlamaIndex",
+            "LangChain",
+            "Bee Agent Framework",
+            "spaCy",
+            "DataPrepKit"
+          ],
+          "chart_table_rows": 7,
+          "chart_table_cols": 3
+        }
+      ],
+      "charts_with_details": 4,
+      "reading_order_items": 24,
+      "embedded_text_word_recall": 0.9102,
+      "embedded_text_seq_similarity": 0.3145
+    },
+    {
+      "doc_stem": "sample2_arch_layout",
+      "pdf_type": "native",
+      "raw_doclang_validations": [
+        {
+          "file_path": "P:\\Granite Docling v2\\data\\output\\native\\sample2_arch_layout\\raw_doclang\\page_001.doclang.xml",
+          "valid": true,
+          "warnings": [
+            "No DocLang version declared; validating against the latest schema (0.10)."
+          ],
+          "errors": []
+        }
+      ],
+      "assembled_doclang_validation": {
+        "file_path": "P:\\Granite Docling v2\\data\\output\\native\\sample2_arch_layout\\raw_doclang\\document_assembled.doclang.xml",
+        "valid": true,
+        "warnings": [],
+        "errors": []
+      },
+      "markdown_chars": 5104,
+      "markdown_words": 638,
+      "heading_count": 2,
+      "headings_preview": [
+        "3 Design and Architecture",
+        "3.1 Docling Document"
+      ],
+      "table_count": 0,
+      "table_summaries": [],
+      "picture_count": 1,
+      "picture_summaries": [
+        {
+          "picture_index": 1,
+          "page_no": 1,
+          "bbox": {
+            "l": 93.234375,
+            "t": 55.6875,
+            "r": 513.984375,
+            "b": 252.140625,
+            "coord_origin": "TOPLEFT"
+          },
+          "num_annotations": 0,
+          "num_captions": 1,
+          "is_chart": false,
+          "chart_type": "flow_chart",
+          "title": "Figure 1: Sketch of Docling's pipelines and usage model",
+          "x_axis_label": "",
+          "y_axis_label": "",
+          "legends": [],
+          "categories": [
+            "PDF",
+            "images",
+            "PDF Pipeline",
+            "Parse PDF pages",
+            "OCR",
+            "Layout Analysis",
+            "Table Structure",
+            "Assemble Document",
+            "md, html, AsciiDoc, docx, pptx, xlsx",
+            "Simple Pipeline",
+            "Parse Markup Format",
+            "Assemble Document",
+            "Docling Document",
+            "Export JSON, Markdown, HTML, Figures, ...",
+            "Chunking for RAG"
+          ],
+          "chart_table_rows": 7,
+          "chart_table_cols": 3
+        }
+      ],
+      "charts_with_details": 0,
+      "reading_order_items": 13,
+      "embedded_text_word_recall": 0.9164,
+      "embedded_text_seq_similarity": 0.7755
+    },
+    {
+      "doc_stem": "sample1_charts_tables_scanned",
+      "pdf_type": "scanned",
+      "raw_doclang_validations": [
+        {
+          "file_path": "P:\\Granite Docling v2\\data\\output\\scanned\\sample1_charts_tables_scanned\\raw_doclang\\page_001.doclang.xml",
+          "valid": true,
+          "warnings": [
+            "No DocLang version declared; validating against the latest schema (0.10)."
+          ],
+          "errors": []
+        },
+        {
+          "file_path": "P:\\Granite Docling v2\\data\\output\\scanned\\sample1_charts_tables_scanned\\raw_doclang\\page_002.doclang.xml",
+          "valid": true,
+          "warnings": [
+            "No DocLang version declared; validating against the latest schema (0.10)."
+          ],
+          "errors": []
+        }
+      ],
+      "assembled_doclang_validation": {
+        "file_path": "P:\\Granite Docling v2\\data\\output\\scanned\\sample1_charts_tables_scanned\\raw_doclang\\document_assembled.doclang.xml",
+        "valid": true,
+        "warnings": [],
+        "errors": []
+      },
+      "markdown_chars": 11643,
+      "markdown_words": 1453,
+      "heading_count": 3,
+      "headings_preview": [
+        "5.3 Benchmarking Methodology",
+        "5.4 Results",
+        "8 Future Work and Contributions"
+      ],
+      "table_count": 1,
+      "table_summaries": [
+        {
+          "table_index": 1,
+          "num_rows": 5,
+          "num_cols": 5,
+          "num_cells": 25,
+          "sample_cells": [
+            "Asset",
+            "Version",
+            "OCR",
+            "Layout",
+            "Tables",
+            "Docling"
+          ]
+        }
+      ],
+      "picture_count": 5,
+      "picture_summaries": [
+        {
+          "picture_index": 1,
+          "page_no": 1,
+          "bbox": {
+            "l": 69.328125,
+            "t": 177.890625,
+            "r": 277.3125,
+            "b": 465.609375,
+            "coord_origin": "TOPLEFT"
+          },
+          "num_annotations": 0,
+          "num_captions": 0,
+          "is_chart": true,
+          "chart_type": "pie_chart",
+          "title": "Documents per Category",
+          "x_axis_label": "",
+          "y_axis_label": "",
+          "legends": [
+            "Annual Reports",
+            "Patents",
+            "CCPdf (misc)",
+            "Science",
+            "Law and Regulations",
+            "Spec sheets",
+            "Manuals"
+          ],
+          "categories": [
+            "Annual Reports",
+            "Patents",
+            "CCPdf (misc)",
+            "Science",
+            "Law and Regulations",
+            "Spec sheets",
+            "Manuals"
+          ],
+          "chart_table_rows": 15,
+          "chart_table_cols": 4
+        },
+        {
+          "picture_index": 2,
+          "page_no": 1,
+          "bbox": {
+            "l": 356.203125,
+            "t": 281.53125,
+            "r": 521.15625,
+            "b": 447.046875,
+            "coord_origin": "TOPLEFT"
+          },
+          "num_annotations": 0,
+          "num_captions": 1,
+          "is_chart": true,
+          "chart_type": "scatter_chart",
+          "title": "Distribution of conversion times for all documents, ordered by number of pages in a document, on all system configurations",
+          "x_axis_label": "Number of pages",
+          "y_axis_label": "sec",
+          "legends": [
+            "x86 CPU",
+            "M3 Max",
+            "L4 GPU"
+          ],
+          "categories": [],
+          "chart_table_rows": 4,
+          "chart_table_cols": 6
+        },
+        {
+          "picture_index": 3,
+          "page_no": 2,
+          "bbox": {
+            "l": 106.3828125,
+            "t": 52.59375,
+            "r": 509.203125,
+            "b": 252.140625,
+            "coord_origin": "TOPLEFT"
+          },
+          "num_annotations": 0,
+          "num_captions": 1,
+          "is_chart": true,
+          "chart_type": "box_plot + bar_chart",
+          "title": "Contributions of PDF backend and AI models to the conversion time of a page (in seconds per page)",
+          "x_axis_label": "",
+          "y_axis_label": "sec/page",
+          "legends": [
+            "x86 CPU",
+            "M3 Max",
+            "L4 GPU"
+          ],
+          "categories": [
+            "Pdf Parse",
+            "OCR",
+            "Layout",
+            "Table Structure",
+            "Page Total"
+          ],
+          "chart_table_rows": 11,
+          "chart_table_cols": 5
+        },
+        {
+          "picture_index": 4,
+          "page_no": 2,
+          "bbox": {
+            "l": 78.890625,
+            "t": 327.9375,
+            "r": 267.75,
+            "b": 516.65625,
+            "coord_origin": "TOPLEFT"
+          },
+          "num_annotations": 0,
+          "num_captions": 1,
+          "is_chart": true,
+          "chart_type": "bar_chart",
+          "title": "Conversion time in seconds per page on our dataset in three scenarios, across all assets and system configurations",
+          "x_axis_label": "",
+          "y_axis_label": "sec/page",
+          "legends": [
+            "x86 CPU",
+            "M3 Max",
+            "L4 GPU"
+          ],
+          "categories": [
+            "Docling",
+            "Marker",
+            "Mineru",
+            "Unstructured"
+          ],
+          "chart_table_rows": 5,
+          "chart_table_cols": 4
+        },
+        {
+          "picture_index": 5,
+          "page_no": 2,
+          "bbox": {
+            "l": 322.734375,
+            "t": 331.03125,
+            "r": 553.4296875,
+            "b": 431.578125,
+            "coord_origin": "TOPLEFT"
+          },
+          "num_annotations": 0,
+          "num_captions": 1,
+          "is_chart": false,
+          "chart_type": "network_diagram",
+          "title": "Ecosystem of Docling integrations",
+          "x_axis_label": "",
+          "y_axis_label": "",
+          "legends": [],
+          "categories": [
+            "Docling",
+            "InstructLab",
+            "LlamaIndex",
+            "LangChain",
+            "Bee Agent Framework",
+            "spaCy",
+            "DataPrepKit"
+          ],
+          "chart_table_rows": 7,
+          "chart_table_cols": 3
+        }
+      ],
+      "charts_with_details": 4,
+      "reading_order_items": 24,
+      "embedded_text_word_recall": 0.9209,
+      "embedded_text_seq_similarity": 0.3217
+    },
+    {
+      "doc_stem": "sample2_arch_layout_scanned",
+      "pdf_type": "scanned",
+      "raw_doclang_validations": [
+        {
+          "file_path": "P:\\Granite Docling v2\\data\\output\\scanned\\sample2_arch_layout_scanned\\raw_doclang\\page_001.doclang.xml",
+          "valid": true,
+          "warnings": [
+            "No DocLang version declared; validating against the latest schema (0.10)."
+          ],
+          "errors": []
+        }
+      ],
+      "assembled_doclang_validation": {
+        "file_path": "P:\\Granite Docling v2\\data\\output\\scanned\\sample2_arch_layout_scanned\\raw_doclang\\document_assembled.doclang.xml",
+        "valid": true,
+        "warnings": [],
+        "errors": []
+      },
+      "markdown_chars": 5559,
+      "markdown_words": 682,
+      "heading_count": 2,
+      "headings_preview": [
+        "3 Design and Architecture",
+        "3.1 Docling Document"
+      ],
+      "table_count": 0,
+      "table_summaries": [],
+      "picture_count": 1,
+      "picture_summaries": [
+        {
+          "picture_index": 1,
+          "page_no": 1,
+          "bbox": {
+            "l": 89.6484375,
+            "t": 52.59375,
+            "r": 512.7890625,
+            "b": 252.140625,
+            "coord_origin": "TOPLEFT"
+          },
+          "num_annotations": 0,
+          "num_captions": 0,
+          "is_chart": false,
+          "chart_type": "flow_chart",
+          "title": "Docling Document Processing Pipeline",
+          "x_axis_label": "",
+          "y_axis_label": "",
+          "legends": [],
+          "categories": [
+            "PDF / images",
+            "PDF Pipeline (Parse PDF pages -> OCR -> Layout Analysis -> Table Structure -> Assemble Document)",
+            "Input formats (md, html, AsciiDoc, docx, pptx, xlsx)",
+            "Simple Pipeline (Parse Markup Format -> Assemble Document)",
+            "Docling Document",
+            "Export JSON, Markdown, HTML, Figures, ...",
+            "Chunking for RAG"
+          ],
+          "chart_table_rows": 7,
+          "chart_table_cols": 3
+        }
+      ],
+      "charts_with_details": 0,
+      "reading_order_items": 17,
+      "embedded_text_word_recall": 0.9201,
+      "embedded_text_seq_similarity": 0.7733
+    },
+    {
+      "doc_stem": "sample_scanned_report",
+      "pdf_type": "scanned",
+      "raw_doclang_validations": [
+        {
+          "file_path": "P:\\Granite Docling v2\\data\\output\\scanned\\sample_scanned_report\\raw_doclang\\page_001.doclang.xml",
+          "valid": true,
+          "warnings": [
+            "No DocLang version declared; validating against the latest schema (0.10)."
+          ],
+          "errors": []
+        },
+        {
+          "file_path": "P:\\Granite Docling v2\\data\\output\\scanned\\sample_scanned_report\\raw_doclang\\page_002.doclang.xml",
+          "valid": true,
+          "warnings": [
+            "No DocLang version declared; validating against the latest schema (0.10)."
+          ],
+          "errors": []
+        },
+        {
+          "file_path": "P:\\Granite Docling v2\\data\\output\\scanned\\sample_scanned_report\\raw_doclang\\page_003.doclang.xml",
+          "valid": true,
+          "warnings": [
+            "No DocLang version declared; validating against the latest schema (0.10)."
+          ],
+          "errors": []
+        }
+      ],
+      "assembled_doclang_validation": {
+        "file_path": "P:\\Granite Docling v2\\data\\output\\scanned\\sample_scanned_report\\raw_doclang\\document_assembled.doclang.xml",
+        "valid": true,
+        "warnings": [],
+        "errors": []
+      },
+      "markdown_chars": 3124,
+      "markdown_words": 378,
+      "heading_count": 9,
+      "headings_preview": [
+        "Road Network Assessment",
+        "1. Executive Summary",
+        "2. Site Photograph",
+        "Survey Observations",
+        "3. Road Segment Inventory",
+        "Notes",
+        "Connectivity and Performance",
+        "4. Road Condition Distribution",
+        "5. Simplified Network Sketch"
+      ],
+      "table_count": 1,
+      "table_summaries": [
+        {
+          "table_index": 1,
+          "num_rows": 6,
+          "num_cols": 4,
+          "num_cells": 24,
+          "sample_cells": [
+            "Segment ID",
+            "Road Class",
+            "Width (m)",
+            "Condition",
+            "RD-001",
+            "Arterial"
+          ]
+        }
+      ],
+      "picture_count": 3,
+      "picture_summaries": [
+        {
+          "picture_index": 1,
+          "page_no": 1,
+          "bbox": {
+            "l": 54.64443984375001,
+            "t": 363.393839453125,
+            "r": 570.8599992187501,
+            "b": 748.163787109375,
+            "coord_origin": "TOPLEFT"
+          },
+          "num_annotations": 0,
+          "num_captions": 1,
+          "is_chart": false,
+          "chart_type": "illustration",
+          "title": "Typical two-lane access road (illustrative)",
+          "x_axis_label": "",
+          "y_axis_label": "",
+          "legends": [],
+          "categories": [],
+          "chart_table_rows": null,
+          "chart_table_cols": null
+        },
+        {
+          "picture_index": 2,
+          "page_no": 3,
+          "bbox": {
+            "l": 88.36122187500001,
+            "t": 184.16339375,
+            "r": 594.1129523437501,
+            "b": 486.717540625,
+            "coord_origin": "TOPLEFT"
+          },
+          "num_annotations": 0,
+          "num_captions": 1,
+          "is_chart": true,
+          "chart_type": "bar_chart",
+          "title": "Count of surveyed segments by condition",
+          "x_axis_label": "",
+          "y_axis_label": "",
+          "legends": [
+            "Value"
+          ],
+          "categories": [
+            "Good",
+            "Fair",
+            "Poor",
+            "Very poor"
+          ],
+          "chart_table_rows": 5,
+          "chart_table_cols": 2
+        },
+        {
+          "picture_index": 3,
+          "page_no": 3,
+          "bbox": {
+            "l": 54.64443984375001,
+            "t": 613.3298738281251,
+            "r": 584.81177109375,
+            "b": 777.761475390625,
+            "coord_origin": "TOPLEFT"
+          },
+          "num_annotations": 0,
+          "num_captions": 1,
+          "is_chart": false,
+          "chart_type": "network_diagram",
+          "title": "Technical Review Report | Page 3",
+          "x_axis_label": "",
+          "y_axis_label": "",
+          "legends": [],
+          "categories": [
+            "J1",
+            "J2",
+            "J3",
+            "J4",
+            "J5",
+            "J6",
+            "J7"
+          ],
+          "chart_table_rows": 10,
+          "chart_table_cols": 3
+        }
+      ],
+      "charts_with_details": 1,
+      "reading_order_items": 26,
+      "embedded_text_word_recall": null,
+      "embedded_text_seq_similarity": null
+    }
+  ],
+  "pairwise_comparisons": [
+    {
+      "pair_name": "sample1_charts_tables",
+      "native_stem": "sample1_charts_tables",
+      "scanned_stem": "sample1_charts_tables_scanned",
+      "native_time_sec": 212.225,
+      "scanned_time_sec": 347.979,
+      "time_delta_sec": 135.754,
+      "time_ratio_scanned_vs_native": 1.64,
+      "native_peak_rss_mb": 2805.67,
+      "scanned_peak_rss_mb": 2372.16,
+      "markdown_char_similarity": 0.9048,
+      "markdown_word_f1": 0.9318,
+      "native_headings": 3,
+      "scanned_headings": 3,
+      "native_tables": 1,
+      "scanned_tables": 1,
+      "native_pictures": 5,
+      "scanned_pictures": 5,
+      "native_embedded_word_recall": 0.9102,
+      "scanned_embedded_word_recall": 0.9209
+    },
+    {
+      "pair_name": "sample2_arch_layout",
+      "native_stem": "sample2_arch_layout",
+      "scanned_stem": "sample2_arch_layout_scanned",
+      "native_time_sec": 1230.492,
+      "scanned_time_sec": 354.827,
+      "time_delta_sec": -875.665,
+      "time_ratio_scanned_vs_native": 0.288,
+      "native_peak_rss_mb": 2317.84,
+      "scanned_peak_rss_mb": 1772.69,
+      "markdown_char_similarity": 0.8461,
+      "markdown_word_f1": 0.9409,
+      "native_headings": 2,
+      "scanned_headings": 2,
+      "native_tables": 0,
+      "scanned_tables": 0,
+      "native_pictures": 1,
+      "scanned_pictures": 1,
+      "native_embedded_word_recall": 0.9164,
+      "scanned_embedded_word_recall": 0.9201
+    }
+  ],
+  "notes": [
+    "Execution ran on CPU-only hardware (no NVIDIA CUDA GPU; torch 2.15.0+cpu with bfloat16).",
+    "Granite-Docling V2 500M processes rendered page images directly via Docling VlmPipeline (images_scale=2.0), so both native and scanned PDFs pass through vision-language decoding into DocLang.",
+    "Structured graph/chart details (chart_type, title, axis labels, legends, categories, numerical values) are extracted identically from cropped native and scanned chart images via ChartDetailEnrichmentModel (RapidOCR PyTorch + OpenCV geometry) and stored in DoclingDocument meta (tabular_chart, description, graph__details).",
+    "Raw per-page DocLang XML outputs and assembled DocLang XML outputs (with chart tabular OTSL and graph__details) all pass doclang XSD 0.10 validation."
+  ]
+}

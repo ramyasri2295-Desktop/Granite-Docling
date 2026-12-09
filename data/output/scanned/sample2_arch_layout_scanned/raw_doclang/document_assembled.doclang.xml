@@ -1,0 +1,640 @@
+<doclang version="0.10">
+  <picture class="chart">
+    <label value="flow_chart"/>
+    <location value="75"/>
+    <location value="34"/>
+    <location value="429"/>
+    <location value="163"/>
+    <description><![CDATA[Chart Type: flow_chart | Title: Docling Document Processing Pipeline | Categories: PDF / images, PDF Pipeline (Parse PDF pages -> OCR -> Layout Analysis -> Table Structure -> Assemble Document), Input formats (md, html, AsciiDoc, docx, pptx, xlsx), Simple Pipeline (Parse Markup Format -> Assemble Document), Docling Document, Export JSON, Markdown, HTML, Figures, ..., Chunking for RAG | Nodes: PDF / images, PDF Pipeline (Parse PDF pages -> OCR -> Layout Analysis -> Table Structure -> Assemble Document), Input formats (md, html, AsciiDoc, docx, pptx, xlsx), Simple Pipeline (Parse Markup Format -> Assemble Document), Docling Document, Export JSON, Markdown, HTML, Figures, ..., Chunking for RAG | Relationships: PDF and images flow into the PDF Pipeline (Build stage), which includes parsing pages, OCR, layout analysis, table structure, and document assembly.; Markup formats (md, html, AsciiDoc, docx, pptx, xlsx) flow into the Simple Pipeline (Build stage), which includes parsing markup and assembling the document.; Both pipelines feed into the Docling Document (Enrich stage).; The Docling Document feeds into the Use stage for export and RAG chunking. | Confidence: 0.962]]></description>
+    <custom>
+      <graph__details>
+        <is_chart/>
+        <is_diagram>True</is_diagram>
+        <is_general_image/>
+        <chart_type>flow_chart</chart_type>
+        <title>Docling Document Processing Pipeline</title>
+        <description>A workflow diagram showing the Docling processing pipeline, illustrating input formats (PDF, images, md, html, docx, etc.), building/parsing stages (PDF Pipeline, Simple Pipeline), enrichment (Docling Document), and output/usage (Export JSON, Markdown, HTML, Figures, Chunking for RAG).</description>
+        <x_axis_label/>
+        <y_axis_label/>
+        <categories>PDF / images</categories>
+        <categories><![CDATA[PDF Pipeline (Parse PDF pages -> OCR -> Layout Analysis -> Table Structure -> Assemble Document)]]></categories>
+        <categories>Input formats (md, html, AsciiDoc, docx, pptx, xlsx)</categories>
+        <categories><![CDATA[Simple Pipeline (Parse Markup Format -> Assemble Document)]]></categories>
+        <categories>Docling Document</categories>
+        <categories>Export JSON, Markdown, HTML, Figures, ...</categories>
+        <categories>Chunking for RAG</categories>
+        <confidence>0.962</confidence>
+        <extraction_sources>rapidocr</extraction_sources>
+        <extraction_sources>opencv</extraction_sources>
+        <extraction_sources>gemini_vlm</extraction_sources>
+        <diagram_type>flow_chart</diagram_type>
+        <extracted_text>PDF Pipeline</extracted_text>
+        <extracted_text>##</extracted_text>
+        <extracted_text>Adobe</extracted_text>
+        <extracted_text>Layout</extracted_text>
+        <extracted_text>Export JSON,</extracted_text>
+        <extracted_text>pdf</extracted_text>
+        <extracted_text>Table</extracted_text>
+        <extracted_text>Structure</extracted_text>
+        <extracted_text>Assemble</extracted_text>
+        <extracted_text>Markdown,</extracted_text>
+        <extracted_text>images</extracted_text>
+        <extracted_text>pages</extracted_text>
+        <extracted_text>Document</extracted_text>
+        <extracted_text>Simple Pipeline</extracted_text>
+        <extracted_text>Docling</extracted_text>
+        <extracted_text>md</extracted_text>
+        <extracted_text>AsciiDoc</extracted_text>
+        <extracted_text>Parse Markup</extracted_text>
+        <extracted_text>...</extracted_text>
+        <extracted_text>docx</extracted_text>
+        <extracted_text>pptx</extracted_text>
+        <extracted_text>xlsx</extracted_text>
+        <extracted_text>Build</extracted_text>
+        <extracted_text>Enrich</extracted_text>
+        <extracted_text>Use</extracted_text>
+        <extracted_text>PDF</extracted_text>
+        <extracted_text>Node 7</extracted_text>
+        <extracted_text>pdf Adobe</extracted_text>
+        <extracted_text>DE</extracted_text>
+        <extracted_text>OCR</extracted_text>
+        <extracted_text>Node 8</extracted_text>
+        <extracted_text>Export JSON, Markdown, HTML, Figures,</extracted_text>
+        <extracted_text>pages Parse PDF</extracted_text>
+        <extracted_text>Layout Analysis</extracted_text>
+        <extracted_text>Table Structure</extracted_text>
+        <extracted_text>Assemble Document</extracted_text>
+        <extracted_text>M↓</extracted_text>
+        <extracted_text><![CDATA[<1>]]></extracted_text>
+        <extracted_text>ascii</extracted_text>
+        <extracted_text>Docling Document</extracted_text>
+        <extracted_text>[110] 000 [ioi]</extracted_text>
+        <extracted_text>html AsciiDoc</extracted_text>
+        <extracted_text>Chunking for RAG</extracted_text>
+        <extracted_text>W docx</extracted_text>
+        <extracted_text>P pptx</extracted_text>
+        <extracted_text>Parse Markup Build Format</extracted_text>
+        <extracted_text>进</extracted_text>
+        <extracted_text>{;}</extracted_text>
+        <extracted_text>Parse PDF</extracted_text>
+        <extracted_text>Analysis</extracted_text>
+        <extracted_text>Figures,</extracted_text>
+        <extracted_text>HTML,</extracted_text>
+        <extracted_text>html</extracted_text>
+        <extracted_text>Chunking</extracted_text>
+        <extracted_text>for RAG</extracted_text>
+        <extracted_text>W</extracted_text>
+        <extracted_text>P</extracted_text>
+        <extracted_text>X</extracted_text>
+        <extracted_text>Format</extracted_text>
+        <extracted_text>[110]</extracted_text>
+        <extracted_text>000</extracted_text>
+        <extracted_text>[ioi]</extracted_text>
+        <extracted_text>Parse PDF pages</extracted_text>
+        <extracted_text>Parse Markup Format</extracted_text>
+        <extracted_text>Export JSON, Markdown, HTML, Figures, ...</extracted_text>
+        <shapes>
+          <shape_type>box</shape_type>
+          <text>PDF Pipeline</text>
+        </shapes>
+        <shapes>
+          <shape_type>box</shape_type>
+          <text>Simple Pipeline</text>
+        </shapes>
+        <shapes>
+          <shape_type>box</shape_type>
+          <text>Docling Document</text>
+        </shapes>
+        <nodes>
+          <node_id>N1</node_id>
+          <node_text>PDF / images</node_text>
+          <node_shape>icon</node_shape>
+          <confidence>0.95</confidence>
+        </nodes>
+        <nodes>
+          <node_id>N2</node_id>
+          <node_text><![CDATA[PDF Pipeline (Parse PDF pages -> OCR -> Layout Analysis -> Table Structure -> Assemble Document)]]></node_text>
+          <node_shape>box</node_shape>
+          <confidence>0.95</confidence>
+        </nodes>
+        <nodes>
+          <node_id>N3</node_id>
+          <node_text>Input formats (md, html, AsciiDoc, docx, pptx, xlsx)</node_text>
+          <node_shape>icon</node_shape>
+          <confidence>0.95</confidence>
+        </nodes>
+        <nodes>
+          <node_id>N4</node_id>
+          <node_text><![CDATA[Simple Pipeline (Parse Markup Format -> Assemble Document)]]></node_text>
+          <node_shape>box</node_shape>
+          <confidence>0.95</confidence>
+        </nodes>
+        <nodes>
+          <node_id>N5</node_id>
+          <node_text>Docling Document</node_text>
+          <node_shape>box</node_shape>
+          <confidence>0.95</confidence>
+        </nodes>
+        <nodes>
+          <node_id>N6</node_id>
+          <node_text>Export JSON, Markdown, HTML, Figures, ...</node_text>
+          <node_shape>box</node_shape>
+          <confidence>0.95</confidence>
+        </nodes>
+        <nodes>
+          <node_id>N7</node_id>
+          <node_text>Chunking for RAG</node_text>
+          <node_shape>box</node_shape>
+          <confidence>0.95</confidence>
+        </nodes>
+        <connections>
+          <source_id>N1</source_id>
+          <source_text>PDF / images</source_text>
+          <target_id>N2</target_id>
+          <target_text>PDF Pipeline</target_text>
+          <directed>True</directed>
+          <relation>leads_to</relation>
+          <connector_type>arrow</connector_type>
+          <confidence>0.95</confidence>
+        </connections>
+        <connections>
+          <source_id>N3</source_id>
+          <source_text>Input formats</source_text>
+          <target_id>N4</target_id>
+          <target_text>Simple Pipeline</target_text>
+          <directed>True</directed>
+          <relation>leads_to</relation>
+          <connector_type>arrow</connector_type>
+          <confidence>0.95</confidence>
+        </connections>
+        <connections>
+          <source_id>N2</source_id>
+          <source_text>PDF Pipeline</source_text>
+          <target_id>N5</target_id>
+          <target_text>Docling Document</target_text>
+          <directed>True</directed>
+          <relation>leads_to</relation>
+          <connector_type>arrow</connector_type>
+          <confidence>0.95</confidence>
+        </connections>
+        <connections>
+          <source_id>N4</source_id>
+          <source_text>Simple Pipeline</source_text>
+          <target_id>N5</target_id>
+          <target_text>Docling Document</target_text>
+          <directed>True</directed>
+          <relation>leads_to</relation>
+          <connector_type>arrow</connector_type>
+          <confidence>0.95</confidence>
+        </connections>
+        <connections>
+          <source_id>N5</source_id>
+          <source_text>Docling Document</source_text>
+          <target_id>N6</target_id>
+          <target_text>Export JSON, Markdown, HTML, Figures</target_text>
+          <directed>True</directed>
+          <relation>leads_to</relation>
+          <connector_type>arrow</connector_type>
+          <confidence>0.95</confidence>
+        </connections>
+        <connections>
+          <source_id>N6</source_id>
+          <source_text>Export JSON, Markdown, HTML, Figures</source_text>
+          <target_id>N7</target_id>
+          <target_text>Chunking for RAG</target_text>
+          <directed>True</directed>
+          <relation>leads_to</relation>
+          <connector_type>arrow</connector_type>
+          <confidence>0.95</confidence>
+        </connections>
+        <relationships>PDF and images flow into the PDF Pipeline (Build stage), which includes parsing pages, OCR, layout analysis, table structure, and document assembly.</relationships>
+        <relationships>Markup formats (md, html, AsciiDoc, docx, pptx, xlsx) flow into the Simple Pipeline (Build stage), which includes parsing markup and assembling the document.</relationships>
+        <relationships>Both pipelines feed into the Docling Document (Enrich stage).</relationships>
+        <relationships>The Docling Document feeds into the Use stage for export and RAG chunking.</relationships>
+        <notes>The diagram is structured into columns representing phases: Build, Enrich, and Use.</notes>
+        <labels_detected>PDF Pipeline</labels_detected>
+        <labels_detected>##</labels_detected>
+        <labels_detected>Adobe</labels_detected>
+        <labels_detected>Layout</labels_detected>
+        <labels_detected>Export JSON,</labels_detected>
+        <labels_detected>pdf</labels_detected>
+        <labels_detected>Table</labels_detected>
+        <labels_detected>Structure</labels_detected>
+        <labels_detected>Assemble</labels_detected>
+        <labels_detected>Markdown,</labels_detected>
+        <labels_detected>images</labels_detected>
+        <labels_detected>pages</labels_detected>
+        <labels_detected>Document</labels_detected>
+        <labels_detected>Simple Pipeline</labels_detected>
+        <labels_detected>Docling</labels_detected>
+        <labels_detected>md</labels_detected>
+        <labels_detected>AsciiDoc</labels_detected>
+        <labels_detected>Parse Markup</labels_detected>
+        <labels_detected>...</labels_detected>
+        <labels_detected>docx</labels_detected>
+        <labels_detected>pptx</labels_detected>
+        <labels_detected>xlsx</labels_detected>
+        <labels_detected>Build</labels_detected>
+        <labels_detected>Enrich</labels_detected>
+        <labels_detected>Use</labels_detected>
+        <labels_detected>PDF</labels_detected>
+        <labels_detected>Node 7</labels_detected>
+        <labels_detected>pdf Adobe</labels_detected>
+        <labels_detected>DE</labels_detected>
+        <labels_detected>OCR</labels_detected>
+        <labels_detected>Node 8</labels_detected>
+        <labels_detected>Export JSON, Markdown, HTML, Figures,</labels_detected>
+        <labels_detected>pages Parse PDF</labels_detected>
+        <labels_detected>Layout Analysis</labels_detected>
+        <labels_detected>Table Structure</labels_detected>
+        <labels_detected>Assemble Document</labels_detected>
+        <labels_detected>M↓</labels_detected>
+        <labels_detected><![CDATA[<1>]]></labels_detected>
+        <labels_detected>ascii</labels_detected>
+        <labels_detected>Docling Document</labels_detected>
+        <labels_detected>[110] 000 [ioi]</labels_detected>
+        <labels_detected>html AsciiDoc</labels_detected>
+        <labels_detected>Chunking for RAG</labels_detected>
+        <labels_detected>W docx</labels_detected>
+        <labels_detected>P pptx</labels_detected>
+        <labels_detected>Parse Markup Build Format</labels_detected>
+        <labels_detected>进</labels_detected>
+        <labels_detected>{;}</labels_detected>
+        <labels_detected>Parse PDF</labels_detected>
+        <labels_detected>Analysis</labels_detected>
+        <labels_detected>Figures,</labels_detected>
+        <labels_detected>HTML,</labels_detected>
+        <labels_detected>html</labels_detected>
+        <labels_detected>Chunking</labels_detected>
+        <labels_detected>for RAG</labels_detected>
+        <labels_detected>W</labels_detected>
+        <labels_detected>P</labels_detected>
+        <labels_detected>X</labels_detected>
+        <labels_detected>Format</labels_detected>
+        <labels_detected>[110]</labels_detected>
+        <labels_detected>000</labels_detected>
+        <labels_detected>[ioi]</labels_detected>
+        <labels_detected>Parse PDF pages</labels_detected>
+        <labels_detected>Parse Markup Format</labels_detected>
+        <labels_detected>Export JSON, Markdown, HTML, Figures, ...</labels_detected>
+      </graph__details>
+    </custom>
+    <tabular>
+      <ched/>
+      Source
+      <ched/>
+      Relationship
+      <ched/>
+      Target
+      <nl/>
+      <rhed/>
+      PDF / images
+      <fcel/>
+      leads_to
+      <fcel/>
+      PDF Pipeline
+      <nl/>
+      <rhed/>
+      Input formats
+      <fcel/>
+      leads_to
+      <fcel/>
+      Simple Pipeline
+      <nl/>
+      <rhed/>
+      PDF Pipeline
+      <fcel/>
+      leads_to
+      <fcel/>
+      Docling Document
+      <nl/>
+      <rhed/>
+      Simple Pipeline
+      <fcel/>
+      leads_to
+      <fcel/>
+      Docling Document
+      <nl/>
+      <rhed/>
+      Docling Document
+      <fcel/>
+      leads_to
+      <fcel/>
+      Export JSON, Markdown, HTML, Figures
+      <nl/>
+      <rhed/>
+      Export JSON, Markdown, HTML, Figures
+      <fcel/>
+      leads_to
+      <fcel/>
+      Chunking for RAG
+      <nl/>
+    </tabular>
+    <text>
+      <location value="109"/>
+      <location value="39"/>
+      <location value="149"/>
+      <location value="44"/>
+      PDF Pipeline
+    </text>
+    <text>
+      <location value="391"/>
+      <location value="47"/>
+      <location value="414"/>
+      <location value="53"/>
+      ##
+    </text>
+    <text>
+      <location value="128"/>
+      <location value="53"/>
+      <location value="153"/>
+      <location value="58"/>
+      Adobe
+    </text>
+    <text>
+      <location value="301"/>
+      <location value="53"/>
+      <location value="320"/>
+      <location value="58"/>
+      Layout
+    </text>
+    <text>
+      <location value="382"/>
+      <location value="64"/>
+      <location value="419"/>
+      <location value="70"/>
+      Export JSON,
+    </text>
+    <text>
+      <location value="127"/>
+      <location value="58"/>
+      <location value="135"/>
+      <location value="63"/>
+      pdf
+    </text>
+    <text>
+      <location value="210"/>
+      <location value="78"/>
+      <location value="233"/>
+      <location value="84"/>
+      Table
+    </text>
+    <text>
+      <location value="210"/>
+      <location value="85"/>
+      <location value="233"/>
+      <location value="90"/>
+      Structure
+    </text>
+    <text>
+      <location value="283"/>
+      <location value="78"/>
+      <location value="307"/>
+      <location value="84"/>
+      Assemble
+    </text>
+    <text>
+      <location value="391"/>
+      <location value="70"/>
+      <location value="408"/>
+      <location value="76"/>
+      Markdown,
+    </text>
+    <text>
+      <location value="122"/>
+      <location value="82"/>
+      <location value="140"/>
+      <location value="88"/>
+      images
+    </text>
+    <text>
+      <location value="174"/>
+      <location value="82"/>
+      <location value="183"/>
+      <location value="85"/>
+      pages
+    </text>
+    <text>
+      <location value="226"/>
+      <location value="82"/>
+      <location value="233"/>
+      <location value="85"/>
+      Document
+    </text>
+    <text>
+      <location value="243"/>
+      <location value="105"/>
+      <location value="291"/>
+      <location value="110"/>
+      Simple Pipeline
+    </text>
+    <text>
+      <location value="341"/>
+      <location value="112"/>
+      <location value="369"/>
+      <location value="118"/>
+      Docling
+    </text>
+    <text>
+      <location value="169"/>
+      <location value="121"/>
+      <location value="181"/>
+      <location value="126"/>
+      md
+    </text>
+    <text>
+      <location value="206"/>
+      <location value="121"/>
+      <location value="219"/>
+      <location value="126"/>
+      AsciiDoc
+    </text>
+    <text>
+      <location value="246"/>
+      <location value="141"/>
+      <location value="283"/>
+      <location value="146"/>
+      Parse Markup
+    </text>
+    <text>
+      <location value="294"/>
+      <location value="141"/>
+      <location value="321"/>
+      <location value="146"/>
+      Assemble
+    </text>
+    <text>
+      <location value="305"/>
+      <location value="146"/>
+      <location value="322"/>
+      <location value="151"/>
+      Document
+    </text>
+    <text>
+      <location value="400"/>
+      <location value="146"/>
+      <location value="407"/>
+      <location value="149"/>
+      ...
+    </text>
+    <text>
+      <location value="168"/>
+      <location value="147"/>
+      <location value="183"/>
+      <location value="152"/>
+      docx
+    </text>
+    <text>
+      <location value="192"/>
+      <location value="147"/>
+      <location value="203"/>
+      <location value="152"/>
+      pptx
+    </text>
+    <text>
+      <location value="212"/>
+      <location value="147"/>
+      <location value="224"/>
+      <location value="152"/>
+      xlsx
+    </text>
+    <text>
+      <location value="278"/>
+      <location value="156"/>
+      <location value="293"/>
+      <location value="161"/>
+      Build
+    </text>
+    <text>
+      <location value="343"/>
+      <location value="156"/>
+      <location value="365"/>
+      <location value="161"/>
+      Enrich
+    </text>
+    <text>
+      <location value="397"/>
+      <location value="156"/>
+      <location value="409"/>
+      <location value="161"/>
+      Use
+    </text>
+  </picture>
+  <text>
+    <location value="44"/>
+    <location value="171"/>
+    <location value="466"/>
+    <location value="193"/>
+    <![CDATA[Figure 1: Sketch of Docling's pipelines and usage model. Both PDF pipeline and simple pipeline build up a DoclingDocument representation, which can be further enriched. Downstream applications can utilize Docling's API to inspect, export, or chunk the document for various purposes.]]>
+  </text>
+  <text>
+    <location value="44"/>
+    <location value="207"/>
+    <location value="244"/>
+    <location value="221"/>
+    to hallucinations, conversion quality, time-to-solution, and compute resource requirements.
+  </text>
+  <text>
+    <location value="44"/>
+    <location value="221"/>
+    <location value="244"/>
+    <location value="335"/>
+    The most popular conversion tools today leverage vision-language models (VLMs), which process page images to text and markup directly. Among proprietary solutions, prominent examples include GPT-4 (OpenAI), Claude (Anthropic), and Gemini (Google). In the open-source domain, LLaVA-based models, such as LLaVA-next, are noteworthy. However, all generative AI-based models face two significant challenges. First, they are prone to hallucinations, i.e., their output may contain false information which is not present in the source document — a critical issue when faithful transcription of document content is required. Second, these models demand substantial computational resources, making the conversion process expensive. Consequently, VLM-based tools are typically offered as SaaS, with compute-intensive operations performed remotely in the cloud.
+  </text>
+  <text>
+    <location value="44"/>
+    <location value="335"/>
+    <location value="244"/>
+    <location value="427"/>
+    A second category of solutions prioritizes on-premises deployment, either as Web APIs or as libraries. Examples include Adobe Acrobat, Grobid, Maker, MinerU, Unstructured, and others. These solutions often rely on multiple specialized models, such as OCR, layout analysis, and table recognition models. Docling falls into this category, leveraging modular, task-specific models which recover document structures and features only. All text content is taken from the programmatic PDF or transcribed through OCR methods. This design ensures faithful conversion, without the risk of generating false content. However, it necessitates maintaining a diverse set of models for different document components, such as formulas or figures.
+  </text>
+  <text>
+    <location value="44"/>
+    <location value="427"/>
+    <location value="244"/>
+    <location value="456"/>
+    Within this category, Docling distinguishes itself through its permissive MIT license, allowing organizations to integrate Docling into their solutions without incurring licensing fees or adopting restrictive licenses (e.g., GPL). Addi-
+  </text>
+  <text>
+    <location value="266"/>
+    <location value="206"/>
+    <location value="466"/>
+    <location value="228"/>
+    tionally, Docling offers highly accurate, resource-efficient, and fast models, making it well-suited for integration with many standard frameworks.
+  </text>
+  <text>
+    <location value="266"/>
+    <location value="228"/>
+    <location value="466"/>
+    <location value="256"/>
+    In summary, Docling stands out as a cost-effective, accurate and transparent open-source library with a permissive license, offering a reliable and flexible solution for document conversion.
+  </text>
+  <heading level="2">
+    <location value="306"/>
+    <location value="265"/>
+    <location value="427"/>
+    <location value="274"/>
+    3 Design and Architecture
+  </heading>
+  <text>
+    <location value="266"/>
+    <location value="277"/>
+    <location value="466"/>
+    <location value="342"/>
+    Docling is designed in a modular fashion with extensibility in mind, and it builds on three main concepts: pipelines, parser backends, and the DoclingDocument data model as its centerpiece (see Figure 1). Pipelines and parser backends share the responsibility of constructing and enriching a DoclingDocument representation from any supported input format. The DoclingDocument data model with its APIs enable inspection, export, and downstream processing for various applications, such as RAG.
+  </text>
+  <heading level="2">
+    <location value="266"/>
+    <location value="349"/>
+    <location value="360"/>
+    <location value="357"/>
+    3.1 Docling Document
+  </heading>
+  <text>
+    <location value="266"/>
+    <location value="360"/>
+    <location value="466"/>
+    <location value="382"/>
+    Docling v2 introduces a unified document representation, DoclingDocument, as a Pydantic data model that can express various common document features, such as:
+  </text>
+  <list>
+    <ldiv/>
+    <location value="271"/>
+    <location value="386"/>
+    <location value="442"/>
+    <location value="394"/>
+    • Text, Tables, Pictures, Captions, Lists, and more.
+  </list>
+  <list>
+    <ldiv/>
+    <location value="271"/>
+    <location value="397"/>
+    <location value="434"/>
+    <location value="404"/>
+    • Document hierarchy with sections and groups.
+  </list>
+  <list>
+    <ldiv/>
+    <location value="271"/>
+    <location value="406"/>
+    <location value="466"/>
+    <location value="421"/>
+    • Disambiguation between main body and headers, footers (furniture).
+  </list>
+  <list>
+    <ldiv/>
+    <location value="271"/>
+    <location value="423"/>
+    <location value="466"/>
+    <location value="437"/>
+    • Layout information (i.e., bounding boxes) for all items, if available.
+  </list>
+  <list>
+    <ldiv/>
+    <location value="271"/>
+    <location value="440"/>
+    <location value="466"/>
+    <location value="455"/>
+    • Provenance information (i.e., page numbers, document origin).
+  </list>
+</doclang>
